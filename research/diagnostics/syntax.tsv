@@ -1,0 +1,120 @@
+id	case	status	proposal
+1008	.	proposed	\\N{} — { } Hutlhlu'.
+1021	.	proposed	Qavbe' chuvbogh Dochmey Hoch HevmeH pong.
+1022	.	proposed	nobmeH pong wIvlu'bogh tlha' nobmeH pong poQlu'bogh.
+1036	.	proposed	lughbe' tammeH ghantoH chovlu'pu'bogh.
+1061	.	proposed	tlhoy tIq naDev ghItlh chevmeH Degh.
+1064	.	proposed	tlhoy tIq <> SImmeH Degh.
+1069	.	proposed	rInbe' glob.
+1070	.	proposed	tlhoy tIq pong.
+1076	.	proposed	$ Hutlh gho De' polmeH Daq.
+1090	.	proposed	rInbe' nab ghantoH.
+1099	.	proposed	rInbe' SammeH ghantoH.
+1103	.	proposed	rInbe' tammeH ghantoH.
+1104	.	proposed	rInbe' tammeH De' chu'.
+1106	.	proposed	rInbe' ngutlh tammeH ghantoH.
+1107	.	proposed	rInbe' ngutlh tammeH De' chu'.
+1109	.	proposed	rInbe' <> SImmeH Degh.
+1110	.	proposed	DI'on tetlh — rInbe' DI'onvaD Doch noblu'bogh.
+1111	.	proposed	rInbe' naDev ghItlh chevmeH Degh.
+1113	.	proposed	<<"" 'oSmeH << mob lo' net tuch.
+1146	.	proposed	nab nobmeH tetlh — SIbI' Segh Degh tlha'laHbe' '#'.
+1147	.	proposed	nab ponglu'pu'chugh :const lo' net tuch.
+1148	.	proposed	require mu'tlhegh — <> tIlo'Qo'. mu'mey DechmeH Deghmey tIlo'.
+1149	.	proposed	pong ghajbogh nobmeH tetlh 'ay' taghnIS '$'.
+1150	.	proposed	chuvbogh Dochmey Hoch HevmeH pongvaD De' 'ay' motlh nob net tuch.
+1151	.	proposed	$ Qav — \\$ pagh $name yIlo'.
+1152	.	proposed	nab nobmeH tetlh — Segh Degh tlha'bogh ngutlh tuchlu'.
+1153	.	proposed	lughbe' nab ponglu'be'bogh maqmeH mIw.
+1154	.	proposed	nab nobmeH tetlh — nobmeH pong tlha'bogh SImmeH Degh tuchlu'.
+1155	.	proposed	\\c — SeHmeH ngutlh pong tu'lu'be'.
+1156	.	proposed	\\N{} — } tu'lu'be'.
+1158	.	proposed	pong ghajnIS pong lo'bogh nobmeH tetlh 'ay'.
+1159	.	proposed	Seghmey SeHmeH pat — tlhochchuqbogh choHmey perbogh Degh tu'lu'.
+1160	.	proposed	catch ngoq 'ay' — (VAR) poQlu'.
+1161	.	proposed	dispatch qoD patlh wa'DIchDaq neH dispatch-on 'ay' lo' net chaw'.
+1162	.	proposed	dispatch qoD patlh wa'DIchDaq dispatch-on 'ay' neH lo' net chaw'.
+1164	.	proposed	pab Qagh
+1208	.	proposed	naDev ghItlh — pIm tlhegh %{arg1} taghbogh logh chIm chevmeH Degh taghbogh logh chIm je.
+1212	filehandle	proposed	ta SeHwI' tlha'laHbe' ','.
+1212	subroutine	proposed	nab pong tlha'laHbe' ','.
+1255	.	proposed	De' SIqwI' DalaHbe' vay'pu'.
+1256	.	proposed	De' SIqwI' DalaHbe' vay'mey.
+1261	.	proposed	qaStaHvIS latlh use VERSION ngoq Sep, use VERSION choH net tuch.
+1264	.	proposed	use VERSION — v5.11 bIngDaq Segh mI' ghurHa'moH net tuch.
+1289	.	proposed	magic ghajbogh tetlh SIrlopmey lo'laHbe' Perl.
+1294	.	proposed	SIrlop 'oHnIS ngoq bobcho' pong'e'.
+1307	.	proposed	declared_refs waHlu'taH. chu'lu'pu'be'.
+1347	.	proposed	DI'on tetlh chIm 'oSmeH := lo' net tuch.
+1348	.	proposed	SIrlop 'oHnIS Segh mI''e'.
+1354	.	proposed	exists — nab pong 'oHbe' Doch'e' noblu'bogh.
+1382	.	proposed	latlh use VERSION ngoq SepDaq Segh mI' >= 5.39 lo'lu'chugh, use VERSION lo' net tuch.
+1383	.	proposed	latlh use VERSION ngoq SepDaq use VERSION lo' net tuch Segh mI' >= 5.39 wIvlu'chugh.
+1387	.	proposed	nobmeH tetlh 'ay' taghnIS '$', '@' pagh '%%'.
+1389	.	proposed	nab nobmeH pong lo'qa'lu'pu'.
+1391	.	proposed	return — Doch wa'DIch noblu'bogh tlha'be' ','.
+1392	.	proposed	vay'pu' nejmeH roDSer law' lo'meH mIw chu'lu'be'.
+1393	.	proposed	chuvbogh Dochmey Hoch HevmeH wa' pong neH chaw'lu'.
+1394	.	proposed	nobmeH pong wIvlu'bogh — De' 'ay' motlh SImmeH ngoq tu'lu'be'.
+1395	.	proposed	pong lo'bogh nobmeH tetlh 'ay' tlha' Daq lo'bogh 'ay'.
+1397	.	proposed	} nungnISbogh { tu'lu'be'.
+1398	.	proposed	] nungnISbogh [ tu'lu'be'.
+1399	.	proposed	s///r tlhejDI' !~ ram mIw.
+1400	.	proposed	tr///r tlhejDI' !~ ram mIw.
+1406	.	proposed	%{function} — Doch wa'DIch noblu'bogh tlha'be' ','.
+1410	.	proposed	chorgh mI' pat — mI' ngutlh '%{digit}' lo' net tuch.
+1411	.	proposed	cha' mI' pat — mI' ngutlh '%{digit}' lo' net tuch.
+1412	.	proposed	%{base} — mI' ngutlh tu'lu'be'.
+1414	subroutine	proposed	"our" — nab %{name}vaD package pong nob net tuch.
+1414	variable	proposed	"our" — De' polmeH Daq %{name}vaD package pong nob net tuch.
+1415	.	proposed	catch De' polmeH Daq maqmeH "%{name}" lo'qa' net tuch.
+1416	.	proposed	"%{scope}" — "%{name}" maqqa' net tuch.
+1418	.	proposed	DaH tetlhDaq state De' polmeH Daqmey tagh net tuch.
+1420	.	proposed	"%{scope}" — %{target} maq net tuch.
+1426	catch	proposed	"catch" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1426	field	proposed	"field" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1426	my	proposed	"my" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1426	our	proposed	"our" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1426	state	proposed	"state" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1426	subroutine_signature	proposed	nab nobmeH tetlh — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1426	unknown	proposed	??? — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1427	catch	proposed	"catch" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1427	field	proposed	"field" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1427	my	proposed	"my" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1427	our	proposed	"our" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1427	state	proposed	"state" — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1427	subroutine_signature	proposed	nab nobmeH tetlh — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1427	unknown	proposed	??? — HochvaD De' polmeH Daq %{var_name} lo' net tuch.
+1428	.	proposed	ngutlh tammeH SImmeH Degh — mIr ponglu'bogh 'oHlaHbe' %{sequence}'e'.
+1429	.	proposed	SImmeH ngoqDaq "%{keyword}" lo' net tuch.
+1430	.	proposed	chevmeH ngutlh mI' wIvlu'pu'be'bogh pagh ghItlhmeH Degh moblaHbe'bogh lo' net tuch.
+1434	.	proposed	class %{name} tu'lu'be'.
+1437	alpha_without_decimal	proposed	lughbe' Segh mI' ghantoH. alpha tu'lu'. vI' tu'lu'be'.
+1437	component_too_long	proposed	lughbe' Segh mI' ghantoH. cha' vI'mey jojDaq 'aqroS 3 mI' ngutlh.
+1437	dotted_decimal_needs_v	proposed	lughbe' Segh mI' ghantoH. vI'mey lo'lu'chugh, 'v' lo'nISlu' taghmeH.
+1437	dotted_decimal_parts	proposed	lughbe' Segh mI' ghantoH. vI'mey lo'lu'chugh, rav 3 'ay'.
+1437	fractional_part_required	proposed	lughbe' Segh mI' ghantoH. vI' tlha'nIS mI' 'ay'.
+1437	leading_zero	proposed	lughbe' Segh mI' ghantoH. 0 lo' net tuch taghmeH.
+1437	misplaced_underscore	proposed	lughbe' Segh mI' ghantoH. lughbe' '_' Daq.
+1437	multiple_underscores	proposed	lughbe' Segh mI' ghantoH. 'Iq '_' Deghmey.
+1437	negative_version	proposed	lughbe' Segh mI' ghantoH. Dop mI'.
+1437	non_numeric_data	proposed	lughbe' Segh mI' ghantoH. mI' 'oHbe' De''e'.
+1437	trailing_decimal	proposed	lughbe' Segh mI' ghantoH. Qav vI'.
+1437	underscore_before_decimal	proposed	lughbe' Segh mI' ghantoH. vI' nung '_'.
+1437	underscore_not_allowed	proposed	lughbe' Segh mI' ghantoH. '_' lo' net tuch.
+1437	version_required	proposed	lughbe' Segh mI' ghantoH. Segh mI' poQlu'.
+1437	zero_before_decimal	proposed	lughbe' Segh mI' ghantoH. vI' nungnIS 0.
+1439	invalid_separator	proposed	lughbe' DI'on tetlh chevmeH Degh: %{separator}
+1439	unterminated	proposed	rInbe' DI'on tetlh.
+1440	format_not_terminated	proposed	rInbe' muchmeH ghantoH.
+1440	missing_right_bracket	proposed	} pagh ] tu'lu'be'.
+1448	.	proposed	tlhoy tIq mI'.
+1542	.	proposed	ngutlh tammeH SImmeH Degh — lughbe' veHmey "%{arg2}-%{arg3}".
+1543	.	proposed	"%{arg2}" — pong tu'lu'be'.
+1599	.	proposed	lughbe' nab %{PL_subname} maqmeH mIw.
+1643	.	proposed	teHbe'bogh ghu' waHlu'DI', DaH my() lo' net tuch mIwvam lo'lu'taHvIS.
+1644	.	proposed	delete — HASH ARRAY ghap 'ay' 'oHbe' Doch'e' noblu'bogh. 'ay'mey wIvlu'bogh bIHbe' je.
+1645	.	proposed	exists — HASH ARRAY ghap 'ay' 'oHbe' Doch'e' noblu'bogh. nab 'oHbe' je.
+1646	.	proposed	'defined(@array)' lo' net tuch. (chaq defined() DateqnIS.)
+1647	.	proposed	'defined(%%hash)' lo' net tuch. (chaq defined() DateqnIS.)
+1648	.	proposed	ngoq Sep De' polmeH Daq choHlaHchugh vay' latlh DaqDaq, DaH pa'vo' SIrlop Suq net tuch.
