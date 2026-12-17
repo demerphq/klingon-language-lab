@@ -1,0 +1,61 @@
+id	case	status	proposal
+1071	.	proposed	vec — lughbe' San'onmey mI'.
+1080	.	proposed	vec — lvalue poQlu'taHvIS Dop Daq mI'.
+1142	.	proposed	De' mIr HurDaq substr lo'lu'.
+2005	.	proposed	DB::DB nab ngoq cherlu'be'.
+2046	.	proposed	DB::sub nab ngoq cherlu'be'.
+2073	.	proposed	vay' mob poQlu'taHvIS lI'be' %{arg1}.
+2092	.	proposed	Qapbe' glob (puq Qu' taghlaHbe' Perl: %{arg1})
+2093	.	proposed	San'on mIr — 32 juSchugh San'onmey mI', chaq latlh patDaq Qapbe'.
+2098	.	proposed	De' polmeH Daq "%{var_name}" qemlu'be'.
+2099	.	proposed	\t(&%{arg1} Dalo' DaneH'a'?)\n
+2101	.	proposed	wa'logh neH pong "%{arg1}::%{arg2}" lo'lu'. chaq bIghItlhtaHvIS bIQagh.
+2109	.	proposed	SIG%{arg1} — QInvetlh tu'lu'be'.
+2111	.	proposed	De' mIr HurDaq substr lo'lu'.
+2113	.	proposed	SIG%{arg1} jangmeH nab "%{arg2}" ngoq cherlu'be'.\n
+2114	.	proposed	SIG%{arg1} jangmeH nab "__ANON__" ngoq cherlu'be'.\n
+2115	.	proposed	%{arg1} — chaq latlh patDaq Qapbe'.
+2123	.	proposed	nabvamvaD prototype(%{arg1}) lo'lu'DI', prototype De' ngu'lu'pu'bogh woDlu'.
+2125	*	proposed	%{arg2}vaD %{arg1} Dalo'chugh, scalar(%{arg3})Daq vang.
+2125	match	proposed	%{arg2}vaD m// Dalo'chugh, scalar(%{arg3})Daq vang.
+2125	subst	proposed	%{arg2}vaD s/// Dalo'chugh, scalar(%{arg3})Daq vang.
+2125	trans	proposed	%{arg2}vaD tr/// Dalo'chugh, scalar(%{arg3})Daq vang.
+2125	transr	proposed	%{arg2}vaD tr/// Dalo'chugh, scalar(%{arg3})Daq vang.
+2126	*	proposed	%{arg2}vaD %{arg1} Dalo'chugh, scalar(%{arg3})Daq vang.
+2126	match	proposed	%{arg2}vaD m// Dalo'chugh, scalar(%{arg3})Daq vang.
+2126	subst	proposed	%{arg2}vaD s/// Dalo'chugh, scalar(%{arg3})Daq vang.
+2126	trans	proposed	%{arg2}vaD tr/// Dalo'chugh, scalar(%{arg3})Daq vang.
+2126	transr	proposed	%{arg2}vaD tr/// Dalo'chugh, scalar(%{arg3})Daq vang.
+2130	.	proposed	ngutlhmey tammeH mIwDaq lI'be' /d.
+2131	.	proposed	tammeH tetlh tIq law' nejmeH tetlh tIq puS.
+2133	*	proposed	"0" noblaH %{operation}. vaj undef 'oH 'e' yIpIHQo'. defined() yIlo' 'ej yI'ol.
+2133	aeach	proposed	vay'meyDaq each lo'lu'DI' "0" noblaH each. vaj undef 'oH 'e' yIpIHQo'. defined() yIlo' 'ej yI'ol.
+2135	.	proposed	nab ngoq cherlu'pu'DI' lvalue De' buSHa'lu'.
+2162	subroutine	proposed	nab "%{name}" lo'laHbe' Perl.
+2162	variable	proposed	De' polmeH Daq "%{name}" lo'laHbe' Perl.
+2163	subroutine	proposed	nab "%{lexical_name}" lulo'be'choH Hoch.
+2163	variable	proposed	De' polmeH Daq "%{lexical_name}" lulo'be'choH Hoch.
+2176	.	proposed	CHLD buSHa'laHbe' Perl. mIw motlh cherqa'.
+2195	.	proposed	%{arg2} lo'lu'DI' %{arg1} mejlu'.
+2196	.	proposed	\t(Say'moHlu'taHvIS) %{arg1}
+2201	.	proposed	ru'bogh De' polmeH DaqvaD De' noblu'. lI'be'.
+2202	core_dumped	proposed	Qapbe' glob (mej puq Qu'. Dotlh %{status}. qawHaq velqa' ghItlhlu'.)
+2202	normal	proposed	Qapbe' glob (mej puq Qu'. Dotlh %{status}.)
+2205	.	proposed	tlhoy rIt'eghqa'taH nab pongbe'lu'bogh.
+2206	.	proposed	tlhoy rIt'eghqa'taH nab "%{arg1}".
+2218	.	proposed	San'onmey wIvmeH De' mIr 'oHbe'bogh Doch noblu'.
+2228	.	proposed	alarm() — Dop mI' noblu'bogh.
+2229	.	proposed	sleep() — Dop mI' noblu'bogh.
+2243	.	proposed	%{arg1}vaD 1 chellu'DI' qarHa'choH mI'.
+2244	.	proposed	%{arg1}vo' 1 teqlu'DI' qarHa'choH mI'.
+2249	.	proposed	%{arg1} — Doch poQlu'be'bogh noblu'.
+2250	named	proposed	%{operation} — taghlu'pu'be'bogh De' 'ay' %{name} lo'lu'.
+2250	unnamed	proposed	%{operation} — taghlu'pu'be'bogh De' 'ay' lo'lu'.
+2251	.	proposed	taghlu'pu'be'bogh De' 'ay' lo'lu'.
+2259	.	proposed	\\%{arg1} ghovbe' Perl. choHbe' 'ej ngeH.
+2262	.	proposed	lI'be' \\E.
+2336	.	proposed	CLI Degh "%{arg1}" — tIqqu' De' 'ay'.
+2340	.	proposed	logical "%{arg1}" — tIqqu' De' 'ay'. %{arg2} Hut'on veHDaq pe' Perl.
+2396	.	proposed	ngutlh mI' 0x%{arg1} ngaSbe' Unicode. Perl latlh mIw poQlu'mo', Hoch patDaq QaplaHbe'.
+2479	*	proposed	nobmeH pongmey bopbogh latlh QInmey muchbe' Perl.
+2479	one	proposed	nobmeH pongmey bopbogh wa' latlh QIn muchbe' Perl.
