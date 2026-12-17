@@ -70,6 +70,7 @@ SKIP: {
     while (<$rows>) {
         chomp;
         my ($id, $case, $source, $original, $text) = split /\t/;
+        $source =~ s/^Multi-(method|sub) /multi $1 / if $id == 2793;
         $source =~ s/^Pack /pack / if $id == 1089;
         $source =~ s/language pack/language bundle/ if $id == 2745;
         $source =~ s/multi-(character|line)/several $1s/ if $id == 2603 || $id == 2502;

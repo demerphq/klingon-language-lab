@@ -1,7 +1,7 @@
 id	case	status	proposal
 1019	.	proposed	-%{option} — Doch nobnISlu'bogh tu'lu'be'.
 1020	.	proposed	-I — ta tetlh pong noblu'be'.
-1105	.	proposed	Perl_hv_rand_set() rItpu' vay'. 'ach Perlvam chenmoHlu'DI', vay'pu' ngaQHa'moHwI'mey tlha'meH mIw wIvmeH mI' jan chellu'be'.
+1105	.	proposed	Perl_hv_rand_set() rItpu' vay'. 'ach Perlvam chenmoHlu'DI', vay'pu' ngaQHa'moHwI'mey nuDmeH mIw Haw chellu'be'.
 1175	.	proposed	-%{option} joqwI' — ngoq bobcho' pong poQlu'.
 1176	.	proposed	-%{option} — ngoq noblu'be'.
 1177	.	proposed	PERL5OPT — joqwI' -%{option} lo' net tuch.
