@@ -146,7 +146,8 @@ Add batches to `research/diagnostics/*.tsv` using the header in
 `research/data.tsv`. Write `proposed` for new wording. Use `retain`
 only after reviewing an existing case and copying it verbatim. Escape
 tabs, carriage returns, line feeds and backslashes as `\t`, `\r`,
-`\n` and `\\`. An absent decision leaves the diagnostic pending.
+`\n` and `\\`. Use `\x20` for a trailing space.
+An absent decision leaves the diagnostic pending.
 The exporter rejects incomplete sets, duplicate decisions and stale
 retained text. Case counts refer to stored paths, not runtime branches.
 

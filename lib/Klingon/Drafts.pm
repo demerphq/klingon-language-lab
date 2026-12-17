@@ -18,7 +18,7 @@ sub read_cases {
                 unless $id =~ /^\d+$/ && length $case && $status =~ /^(?:proposed|retain)$/
                     && length $text && !@extra;
             die "Duplicate $id/$case\n" if exists $cases{$id}{$case};
-            $text =~ s/\\([nrt\\])/$1 eq 'n' ? "\n" : $1 eq 'r' ? "\r" : $1 eq 't' ? "\t" : "\\"/ge;
+            $text =~ s/\\(x20|[nrt\\])/$1 eq 'x20' ? ' ' : $1 eq 'n' ? "\n" : $1 eq 'r' ? "\r" : $1 eq 't' ? "\t" : "\\"/ge;
             $cases{$id}{$case} = { text => $text, status => $status };
         }
     }

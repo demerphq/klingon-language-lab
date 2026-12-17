@@ -77,6 +77,11 @@ SKIP: {
             if index($source, 'm/%{before} <-- HERE %{after}/') >= 0;
         $source =~ s/^ =>accept_blessed /:accept_blessed / if $id == 2957;
         is_deeply protected($text), protected($source), "$id/$case literals and placeholders";
+        my @tails = ($source, $text);
+        for (@tails) {
+            s/.*?((?:\\[nt]| )*)\z/$1/;
+        }
+        is $tails[1], $tails[0], "$id/$case final spacing";
         next unless $id == 1404 || $id == 1405 || $id == 1500 || $id == 2431;
         like $text, ($source =~ /^Too many/ ? qr/'Iq/ : qr/yapbe'/), "$id/$case direction";
         next unless $id == 2431;

@@ -1,0 +1,100 @@
+id	case	status	proposal
+1623	absent	proposed	vay' qawHaq nIjbogh nejmeH puq Qu' Qapbe'. errno %{errno}: %{error}
+1623	present	proposed	vay' qawHaq nIjbogh nejmeH puq Qu' Qapbe'. De' lablu'bogh %{output}, errno %{errno}: %{error}
+1627	.	proposed	Qugh: aassign — nIH 'ay' %{arg1} lumuvmo' cha' Dop, velqa' chenmoHnISlu'pu'. chenmoHlu'be'.
+1628	.	proposed	Qugh: stack_grow() — Dop mI' (%{arg1}).
+1629	.	proposed	Qugh: save_alloc — veHmey (%{arg2}-%{arg3}) HurDaq 'oH elems %{arg1}'e'.
+1630	.	proposed	Qugh: sv_setpvn — Dop strlen %{arg1}.
+1631	.	proposed	Qugh: sv_setpvn_fresh — Dop strlen %{arg1}.
+1632	.	proposed	Qugh: magic_killbackrefs (flags=%{arg1})
+1633	.	proposed	Qugh: sv_replace() — lughbe' nsv De' SIqwI' mI' (%{arg1} != 1).
+1634	.	proposed	Qugh: sv_pos_b2u: lughbe' Hut'on Daq mI', blen=%{arg1}, byte=%{arg2}
+1636	.	proposed	Qugh: ss_dup — tlhochchuq De'mey (%{arg1}).
+1637	.	proposed	Qugh: qawHaq noblu'bogh veH juS SIrlop, %{arg1} >= %{arg2}
+1639	.	proposed	Qugh: qaSpu'DI' Qagh, utf16_textfilter rItlu' (status=%{arg1}).
+1640	.	proposed	Qugh: calloc, size=%{arg1}, count=%{arg2}
+1656	.	proposed	Qugh: Qagh tu'lu'DI' neH force_out_malformed_utf8_message_ rIt net chaw'.
+1658	.	proposed	Qugh: sysopen — 'Iq Dochmey lunoblu'bogh, num_svs=%{arg2}
+1661	.	proposed	%{arg2} %{arg3} — Qapbe' mprotect: %{arg4}
+1662	.	proposed	%{arg2} %{arg3} — Qapbe' mprotect RW: %{arg4}
+1663	.	proposed	Qugh: allocmy — joqwI' San'onmey 0x%{arg1} lo' net tuch.
+1664	.	proposed	Qugh: op_contextualize — lughbe' ghu' %{arg2}.
+1665	.	proposed	Qugh: ck_entersub_args_proto — proto Hutlh CV, flags=%{arg2}
+1666	.	proposed	Qugh: pad_swipe po=%{arg2}, fill=%{arg3}
+1667	.	proposed	exit %{arg2} pIHbe' Perl.
+1668	.	proposed	Qapbe' exit 'e' pIHbe' Perl: %{arg2}
+1671	.	proposed	Qugh: reg_scan_name — lughbe' joqwI' %{arg2}.
+1672	.	proposed	Qugh: sv_upgrade — Segh %{arg2} Sovbe' Perl.
+1673	.	proposed	COW De' mIr %{arg2} %{arg3} — Qapbe' mprotect: %{arg4}
+1674	.	proposed	COW De' mIr %{arg2} %{arg3} — Qapbe' mprotect RW: %{arg4}
+1675	.	proposed	Qugh: newSV_type() — Segh %{arg2} Sovbe' Perl.
+1676	.	proposed	Qugh: INTERPCONCAT, lex_brackets=%{arg2}
+1682	.	proposed	hv_%{operation} — De' mIr tetlh lulo'bogh Qu'mey law' choHlaHbe' Perl.
+1725	.	proposed	Qugh: magic_setdbline len=%{length}, ptr='%{pointer}'
+1726	.	proposed	Qugh: yoymoHmeH tetlh 'o'Daq chel 'e' nIDlu', 'ach pa' 'oHbe' Daq'e', final = %{final}, start = %{start}, match = %{match}
+1727	.	proposed	Qugh: re_op_compile — Qapbe' reg, flags: %{flags}
+1728	.	proposed	Qugh: paren_elems_to_push — veHmey (%{open}-%{floor}) HurDaq 'oH Daq mI' %{offset}'e'.
+1731	.	proposed	%{type} (%{old}) DublaHbe' Perl. %{new} mojlaHbe'.
+1732	.	proposed	Qugh: end_shift: %{shift} ghantoH:\n%{pattern}\n\x20
+1734	.	proposed	Qugh: del_backref, *svp=%{pointer} phase=%{phase} refcnt=%{count}
+1735	.	proposed	Qugh: %{function} — %{value}: %{cached} ngeqlu'pu'. %{real} 'oHbej.
+1736	.	proposed	Qugh: realloc %{pointer} , size=%{size}
+1737	.	proposed	Qugh: utf16_to_utf8%{direction}: mob bytelen %{length}.
+1738	.	proposed	Qugh: utf8_to_uv_msgs() — case %{problem} pIHbe' Perl.
+1742	.	proposed	Qugh: vay' %{destination} jonHa'lu'pu'. pa' %{source} velqa' pol 'e' nIDlu'.
+1745	.	proposed	Qugh: lvalue entersub — Dochmey lunoblu'bogh pIHbe' Perl: type/targ %{type}:%{targ}
+1746	.	proposed	Qugh: type/targ %{type}:%{targ} lo'taHvIS SIrlop lvalue entersub 'el 'e' pIHbe' Perl.
+1750	.	proposed	Qugh: %{file}, tlhegh %{line} — switch — case %{value} pIHbe' Perl.
+1756	.	retain	%{message}
+1760	.	proposed	%{condition} maq ngoq, 'ach teHbe': ta "%{file}", tlhegh %{line}
+1761	.	proposed	Qugh: %{file}: %{line}: Qu' %{thread}: Mutex '%{name}' (%{mutex}): DaH ngaQmoHwI' lulo'laH Qu'mey law'. wa' Qu' neHvaD choH 'e' nIDlu'. laDmeH 'oH lungaQmoHtaH %{reliable}%{readers} Qu', xcounter=%{xcounter}, rcounter=%{rcounter}\n
+1762	.	proposed	Qugh: %{file}: %{line}: Qu' %{thread}: Mutex '%{name}' (%{mutex}): Qu'vam laDmeH ngaQmoHwI' mI' < 0. laDmeH 'oH lungaQmoHtaH %{reliable}%{readers} Qu', xcounter=%{xcounter}, rcounter=%{rcounter}\n
+1763	.	proposed	Qugh: %{file}: %{line}: Qu' %{thread}: Mutex '%{name}' (%{mutex}): teHmo' %{condition}, mI' ghurmoHlaHbe' Perl. laDmeH 'oH lungaQmoHtaH %{reliable}%{readers} Qu', xcounter=%{xcounter}, rcounter=%{rcounter}\n
+1764	.	proposed	Qugh: %{file}: %{line}: Qu' %{thread}: Mutex '%{name}' (%{mutex}): Qu'vam ghItlhmeH ngaQmoHwI' mI' < 0. laDmeH 'oH lungaQmoHtaH %{reliable}%{readers} Qu', xcounter=%{xcounter}, rcounter=%{rcounter}\n
+1765	.	proposed	Qugh: %{file}: %{line}: Qu' %{thread}: Mutex '%{name}' (%{mutex}): mutex ghajbe'bogh ngaQHa'moH 'e' nID Qu'vam. laDmeH 'oH lungaQmoHtaH %{reliable}%{readers} Qu', xcounter=%{xcounter}, rcounter=%{rcounter}\n
+1766	.	proposed	Qugh: %{file}: %{line}: Qu' %{thread}: Mutex '%{name}' (%{mutex}): Qu'vam xcounter < 0. laDmeH 'oH lungaQmoHtaH %{reliable}%{readers} Qu', xcounter=%{xcounter}, rcounter=%{rcounter}\n
+1767	.	proposed	Qugh: %{file}: %{line}: Qu' %{thread}: Mutex '%{name}' (%{mutex}): Qu'vam rcounter <= 0. laDmeH 'oH lungaQmoHtaH %{reliable}%{readers} Qu', xcounter=%{xcounter}, rcounter=%{rcounter}\n
+1768	.	proposed	Qugh: %{file}: %{line}: '%{location}' — ghuH pIHbe'lu'DI' ghuHmoH 'e' nIDlu'.
+1770	.	proposed	Qugh: %{file}: %{line}: ghantoH %{pattern} DelmeH QIn lablu'DI' Dop Daq mI': %{offset}
+1783	.	proposed	Qugh: (?{...}) — ngoq 'ay' tu'lu'be'\nregex m/%{arg1}%{arg2}/
+1785	.	proposed	Qugh: regex m/%{arg2}%{arg3}/ — Qapbe' regbranch, flags: %{arg1}
+1787	.	proposed	regex m/%{arg1}%{arg2}/ — regexp 'o'Daq De' 'utbe' tu'lu'.
+1788	.	proposed	Qugh: regex m/%{arg2}%{arg3}/ — Qapbe' regpiece, flags: %{arg1}
+1789	.	proposed	Qugh: regex m/%{arg2}%{arg3}/ — Qapbe' regatom, flags: %{arg1}
+1790	.	proposed	Qugh: regex m/%{arg2}%{arg3}/ — grok_bslash_N — Qapbe' reg, flags: %{arg1}
+1791	.	proposed	Qugh: regex m/%{arg2}%{arg3}/ — regatom — Qapbe' regclass, flags: %{arg1}
+1792	.	proposed	Qugh: regex m/%{arg2}%{arg3}/ — regatom — Qapbe' reg, flags: %{arg1}
+1794	.	proposed	Qugh: regex m/%{arg1}%{arg2}/ — NEED_UTF8 cher grok_bslash_N.
+1795	.	proposed	Qugh: regex m/%{arg2}%{arg3}/ — loc_correspondence[%{arg1}] = 0
+1796	.	proposed	Qugh: regex m/%{arg2}%{arg3}/ — handle_sets — Qapbe' regclass, flags: %{arg1}
+1799	.	proposed	Qugh: regex m/%{arg3}%{arg4}/ — regexp opcode QIHlu'pu': %{arg1} > %{arg2}
+1811	.	proposed	Qugh: %{api} — qawHaq ru' veH juSlu'.
+1814	.	proposed	Qugh: setjmp() De'vam pIHbe' Perl.\n
+1816	*	proposed	Qugh: tlhopDaq SupmeH Daq (0x%{arg1}) — %{arg2} Hut'onmo' veH (0x%{arg3}) juSlu'pu'.
+1816	one	proposed	Qugh: tlhopDaq SupmeH Daq (0x%{arg1}) — 1 Hut'onmo' veH (0x%{arg3}) juSlu'pu'.
+1817	.	proposed	Qugh: pthread_getspecific, error=%{arg1}
+1818	.	proposed	Qugh: malloc
+1820	.	proposed	free() — lughbe' qawHaq Daq lISlu'bogh.
+1821	.	proposed	Qugh: realloc
+1822	.	proposed	Qugh: %{arg1} — pad tuchlu': 0x%{arg2}[0x%{arg3}]
+1823	.	proposed	Qugh: %{arg1} — lughbe' pad: 0x%{arg2}[0x%{arg3}]
+1827	.	proposed	dispatch — vay'vaD De' nobbe' DoS ponglu'bogh.
+1828	.	proposed	dispatch — ngoq Sep vay' 'oHnIS DoS'e'.
+1864	.	proposed	dispatch — ghantoH gherlu'pu'bogh tu'lu'be'.
+1866	.	proposed	Qugh: %{operation} (%{error}) [%{file}:%{line}]
+1867	.	proposed	Qugh: MUTEX_INIT [%{arg1}:%{arg2}]
+1868	.	proposed	Qugh: COND_INIT [%{arg1}:%{arg2}]
+1885	.	proposed	Qugh: malloc, size=%{arg1}
+1887	.	proposed	Qugh: quadmath lo'lu'DI', my_vsnprintf tu'lu'be'.
+1888	.	proposed	Qugh: my_vsnprintf — qawHaq ru' veH juSlu'.
+1890	.	proposed	Qugh: rarmeH mIw — veH juSlu'.
+1891	.	proposed	Qugh: '%{arg1}' — vI' perbogh '.' pIH Perl. Sambe'.
+1898	.	proposed	Qugh: join — Huj Qu' patlh mI' %{arg1}.
+1900	.	proposed	Qugh: join — tid lo'qa' 'e' nIDlu'mo', vanglaHbe' Qu' (state='%{arg1}').
+1901	.	proposed	Qugh: join — Qu' Dotlh '%{arg1}' Sovbe' Perl.
+1902	.	proposed	Qugh: mevDI' Qu', Dotlh '%{arg1}' pIHbe' Perl.
+1903	.	proposed	Qugh: detach — Huj Qu' patlh mI' %{arg1}.
+1905	.	proposed	Qugh: detach — tid lo'qa' 'e' nIDlu'mo', vanglaHbe' Qu' (state='%{arg1}').
+1906	.	proposed	Qugh: detach — Qu' Dotlh '%{arg1}' Sovbe' Perl.
+1909	.	proposed	loadOrdinals vay'mey — lughbe' mI'. %{arg1} pIH Perl. %{arg2} tu'.
+1912	.	proposed	Qugh: queryaddr
