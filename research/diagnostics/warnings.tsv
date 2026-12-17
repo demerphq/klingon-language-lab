@@ -24,7 +24,7 @@ id	case	status	proposal
 2265	.	proposed	chaq qw() tetlhDaq QIjmeH mu'mey chel 'e' nIDlu'.
 2266	.	proposed	chaq qw() tetlhDaq logh chIm nungmeH \\ lo' 'e' nIDlu'.
 2267	.	proposed	';' tu'lu'be'law'.
-2268	.	proposed	Qugh: =~ DaqDaq !~ yIghItlh.
+2268	.	proposed	!=~ DaqDaq !~ yIghItlh.
 2270	.	proposed	SImmeH ngoqDaq $%{arg2} 'oSmeH \\%{arg1} lo' net tuch.
 2271	.	proposed	%{arg1}%{arg2} nungnIS SImmeH Degh pagh ';'.
 2272	.	proposed	%{arg1} yajchu'be' Perl. SImmeH Degh %{arg2} wIv.

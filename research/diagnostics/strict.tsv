@@ -1,0 +1,35 @@
+id	case	status	proposal
+1747	array	proposed	"strict refs" lo'lu'taHvIS ARRAY De' SIqwI' DalaHbe' mu' mob ("%{word}").
+1747	hash	proposed	"strict refs" lo'lu'taHvIS HASH De' SIqwI' DalaHbe' mu' mob ("%{word}").
+1747	scalar	proposed	"strict refs" lo'lu'taHvIS SCALAR De' SIqwI' DalaHbe' mu' mob ("%{word}").
+2043	complete	proposed	"strict refs" lo'lu'taHvIS nab De' SIqwI' DalaHbe' De' mIr ("%{value}").
+2043	truncated	proposed	"strict refs" lo'lu'taHvIS nab De' SIqwI' DalaHbe' De' mIr ("%{value}"...).
+2245	.	proposed	%{arg1} — Doch nobnISlu'bogh tu'lu'be'.
+2307	complete	proposed	package %{package_name} lo'taHvIS, method %{method_name} rIt 'e' nIDlu' (%{argument_preview}). method tu'lu'be'. (chaq package DalI' 'e' DalIjpu'?)
+2307	truncated	proposed	package %{package_name} lo'taHvIS, method %{method_name} rIt 'e' nIDlu' (%{argument_preview} ...). method tu'lu'be'. (chaq package DalI' 'e' DalIjpu'?)
+2425	array/complete	proposed	"strict refs" lo'lu'taHvIS ARRAY De' SIqwI' DalaHbe' De' mIr ("%{value}").
+2425	array/truncated	proposed	"strict refs" lo'lu'taHvIS ARRAY De' SIqwI' DalaHbe' De' mIr ("%{value}"...).
+2425	hash/complete	proposed	"strict refs" lo'lu'taHvIS HASH De' SIqwI' DalaHbe' De' mIr ("%{value}").
+2425	hash/truncated	proposed	"strict refs" lo'lu'taHvIS HASH De' SIqwI' DalaHbe' De' mIr ("%{value}"...).
+2425	scalar/complete	proposed	"strict refs" lo'lu'taHvIS SCALAR De' SIqwI' DalaHbe' De' mIr ("%{value}").
+2425	scalar/truncated	proposed	"strict refs" lo'lu'taHvIS SCALAR De' SIqwI' DalaHbe' De' mIr ("%{value}"...).
+2425	symbol/complete	proposed	"strict refs" lo'lu'taHvIS Degh De' SIqwI' DalaHbe' De' mIr ("%{value}").
+2425	symbol/truncated	proposed	"strict refs" lo'lu'taHvIS Degh De' SIqwI' DalaHbe' De' mIr ("%{value}"...).
+2440	.	proposed	HochvaD Degh "%{var_name}" lo'meH package pong ghItlhnISlu' ("my %{var_name}" Damaq 'e' DalIj'a'?)
+2615	.	proposed	"strict subs" lo'lu'taHvIS mu' mob "%{word}" lo' net tuch.
+2631	*/parser	proposed	 %{file}, tlhegh %{line}.\n
+2631	*/source	proposed	 %{file}, tlhegh %{line}
+2631	empty_near/parser	proposed	 %{file}, tlhegh %{line}, \n
+2631	end_of_line/parser	proposed	 %{file}, tlhegh %{line}, tlhegh 'o'Daq\n
+2631	eof/parser	proposed	 %{file}, tlhegh %{line}, EOF\n
+2631	near/parser	proposed	 %{file}, tlhegh %{line}, "%{value}" retlhDaq\n
+2631	next_char/parser	proposed	 %{file}, tlhegh %{line}, tlha'bogh ngutlh %{value}\n
+2631	next_token/parser	proposed	 %{file}, tlhegh %{line}, tlha'bogh ngoq 'ay' ???\n
+2631	within_pattern/parser	proposed	 %{file}, tlhegh %{line}, ghantoH qoDDaq\n
+2631	within_string/parser	proposed	 %{file}, tlhegh %{line}, De' mIr qoDDaq\n
+2632	.	proposed	 (ghu' DelmeH De' tu'lu'be')
+2633	.	proposed	 Hoch laghlu'taHvIS
+2634	*	proposed	, <%{handle}> 'ay' %{line}
+2634	line	proposed	, <%{handle}> tlhegh %{line}
+2754	.	proposed	pab Qagh
+2755	.	proposed	 "%{value}" retlhDaq %{file}, tlhegh %{line}.\n

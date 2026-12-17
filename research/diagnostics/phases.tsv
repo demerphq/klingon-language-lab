@@ -3,7 +3,7 @@ id	case	status	proposal
 1245	.	proposed	Qaghmeymo' Qob BEGIN. ngoq gher 'e' mev Perl.
 1502	.	proposed	%{arg2} — 'Iq Qaghmey.\n
 1548	.	proposed	%{arg2} gherlu'taHvIS qaS Qaghmey.\n
-1549	.	proposed	ngoq gherlu'taHvIS qaSmo' Qaghmey, %{arg2} QapmoH 'e' mev Perl.\n
+1549	.	proposed	ngoq gherlu'taHvIS qaS Qaghmey. vaj %{arg2} chu'be' Perl.\n
 1551	.	retain	%{arg2}
 1592	.	retain	%{errsv}
 1594	.	retain	%{err}
@@ -98,6 +98,6 @@ id	case	status	proposal
 2513	.	proposed	chaq "%{name}" Dalo'pa' DamaqnIS.
 2514	.	proposed	chaq "%{context}" nungnIS SImmeH Degh.
 2522	.	proposed	tIrbogh De' teqmeH mIw lumlu'.
-2636	missing_operator	proposed	 ("%{value}" nungnIS SImmeH Degh 'e' DalIj'a'?)
+2636	missing_operator	proposed	 ("%{value}" nungnIS'a' SImmeH Degh?)
 2636	predeclare	proposed	 ("%{value}" Dalo'pa' DamaqnIS'a'?)
 2790	.	proposed	multi waHlu'taH.

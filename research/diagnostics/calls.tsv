@@ -1,0 +1,98 @@
+id	case	status	proposal
+1014	.	proposed	nab HurDaq return lo' net tuch.
+1032	.	proposed	$[ — DaH 0 neH noblaH vay'.
+1038	.	proposed	"defer" ngoq 'ay' 'elmeH "goto" lo' net tuch.
+1046	.	proposed	vangtaHvIS nab, undef lo' net tuch nab teqmeH.
+1054	.	proposed	vay'mey motlh mojlaHbe'chugh, tie lo'laHbe' Perl.
+1108	.	proposed	nab rItlu'. nabvetlh tu'lu'be'.
+1112	.	proposed	ngoq qach 'elmeH DaH "goto" lo' net tuch.
+1184	.	proposed	&CORE::%{arg1} rItmeH latlh nab lo'nISlu'.
+1191	.	proposed	GLOBvaD %{arg1} De' SIqwI' nob net tuch.
+1193	readonly	proposed	De' 'ay' laD neH net chaw'chugh, noblaHbe' lvalue nab.
+1193	temporary	proposed	De' 'ay' ru' noblaHbe' lvalue nab.
+1193	undef	proposed	undef noblaHbe' lvalue nab.
+1194	array	proposed	lvalue vay' poQlu'DI', vay'mey nob net tuch.
+1194	hash	proposed	lvalue vay' poQlu'DI', vay'pu' nob net tuch.
+1246	.	proposed	"given" ngoq 'ay' 'elmeH "goto" lo' net tuch.
+1247	.	proposed	cha' Dochmey lo'bogh SImmeH ngoq pagh tetlh 'elmeH "goto" lo' net tuch.
+1248	.	proposed	foreach gho botlh 'elmeH "goto" lo' net tuch.
+1250	.	proposed	tetlh noblu'DI', vay'mey Daq mI' De' 'ay' je chang'engmey wIvlu'bogh choH net tuch.
+1251	.	proposed	tetlh noblu'DI', keys choH net tuch.
+1252	.	proposed	tetlh noblu'DI', vay'mey keys choH net tuch.
+1253	.	proposed	lvalue vay' poQlu'DI', vay'mey nob net tuch.
+1254	.	proposed	lvalue vay' poQlu'DI', vay'pu' nob net tuch.
+1267	.	proposed	De' SIqwI' lo'taHvIS latlh pong nobmeH mIw waHlu'taH. chu'lu'pu'be'.
+1305	.	proposed	tie — rar'eghlaHbe' vay'mey. rar'eghlaHbe' vay'pu' je.
+1314	.	proposed	lo'meH mIw: %{signature}
+1388	.	proposed	tetlhvaD vay'vaD je De' noblu'.
+1407	.	proposed	vay' lo'taHvIS %{feature} waHlu'taH. DaH tuchlu'.
+1417	array_ref	proposed	%{function} — Doch %{number}DIch noblu'DI', vay'mey poQlu'. %{actual} lajlu'be'.
+1417	block_or_sub	proposed	%{function} — Doch %{number}DIch noblu'DI', ngoq 'ay' pagh sub {} poQlu'. %{actual} lajlu'be'.
+1417	filehandle	proposed	%{function} — Doch %{number}DIch noblu'DI', HANDLE poQlu'. %{actual} lajlu'be'.
+1417	hash_or_array_ref	proposed	%{function} — Doch %{number}DIch noblu'DI', vay'pu' pagh vay'mey poQlu'. %{actual} lajlu'be'.
+1417	hash_ref	proposed	%{function} — Doch %{number}DIch noblu'DI', vay'pu' poQlu'. %{actual} lajlu'be'.
+1417	scalar	proposed	%{function} — Doch %{number}DIch noblu'DI', vay' poQlu'. %{actual} lajlu'be'.
+1417	sigil_set	proposed	%{function} — Doch %{number}DIch noblu'DI', %{sigils} — wa' Segh poQlu'. %{actual} lajlu'be'.
+1417	sub	proposed	%{function} — Doch %{number}DIch noblu'DI', sub {} poQlu'. %{actual} lajlu'be'.
+1417	subroutine	proposed	%{function} — Doch %{number}DIch noblu'DI', nab poQlu'. %{actual} lajlu'be'.
+1417	symbol	proposed	%{function} — Doch %{number}DIch noblu'DI', Degh poQlu'. %{actual} lajlu'be'.
+1419	.	proposed	%{context} — %{target} choH net tuch.
+1421	.	proposed	tetlh noblu'DI', ( ) luDechbogh vay'mey ru' De' SIqwI' choH net tuch.
+1422	.	proposed	tetlh noblu'DI', ( ) luDechbogh vay'pu' De' SIqwI' choH net tuch.
+1423	.	proposed	%{context} — %{target} De' SIqwI' choH net tuch.
+1424	.	proposed	vay' noblu'DI', %{target} De' SIqwI' choH net tuch.
+1425	.	proposed	%{context} — lvalue 'oHbe'mo' &%{subroutine} rItmeH ngoq'e', choH net tuch.
+1446	.	proposed	tlhoy law' goto DoS luDechbogh patlhmey.
+1447	.	proposed	De' ru'moHmeH De' SIqwI' lo' net tuch.
+1452	.	proposed	"%{block}" ngoq 'ay' mejmeH "%{operation}" lo' net tuch.
+1453	.	proposed	nab &%{name} rItlu'. nabvetlh tu'lu'be'.
+1454	.	proposed	per '%{label}' retlhDaq nab &%{name} rItlu'. nabvetlh tu'lu'be'.
+1474	.	proposed	%{arg3} mejmeH "%{arg2}" lo' net tuch.
+1499	.	proposed	%{arg2} noblu'DI', vay'pu' ngaQHa'moHwI' De' 'ay' je chang'engmey wIvlu'bogh choH net tuch.
+1503	.	proposed	gho ngoq 'ay' HurDaq "%{arg2}" lo' net tuch.
+1683	.	proposed	vay'mey Daq mI' %{index} — De' 'ay' chenmoHlaHbe'bogh Perl choH 'e' nIDlu'.
+1684	.	proposed	vay'pu' ngaQHa'moHwI' "%{key}" — De' 'ay' chenmoHlaHbe'bogh Perl choH 'e' nIDlu'.
+1691	.	proposed	ngoq Sep De' polmeH Daq %{arg1} ru'moH net tuch.
+1729	.	proposed	"%{op} %{label}" — per SamlaHbe' Perl.
+1744	.	proposed	vay'pu' vuSlu'bogh — ngaQHa'moHwI' '%{key}' teq 'e' nIDlu'. laD neH net chaw'.
+1774	.	proposed	method 'oHbe'mo' %{arg1}::%{arg2}()'e', DaH AUTOLOAD 'atlu'bogh lo' net tuch.
+1882	.	proposed	lo'meH mIw: %{arg1}::%{arg2}(%{arg3})
+1883	.	proposed	lo'meH mIw: %{arg1}(%{arg2})
+1884	.	proposed	lo'meH mIw: CODE(0x%{arg1})(%{arg2})
+1994	.	proposed	"%{arg1}" — mIw mI' SamlaHbe' Perl.
+2000	.	proposed	&CORE::%{arg2} — Doch %{arg1}DIch noblu'DI', vay'mey De' SIqwI' poQlu'.
+2001	hash_only	proposed	&CORE::%{operation_description} — Doch %{argument_number}DIch noblu'DI', vay'pu' De' SIqwI' poQlu'.
+2001	hash_or_array	proposed	&CORE::%{operation_description} — Doch %{argument_number}DIch noblu'DI', vay'pu' De' SIqwI' pagh vay'mey De' SIqwI' poQlu'.
+2002	reference_with_code	proposed	&CORE::%{operation_name} — Doch %{argument_number}DIch noblu'DI', Seghmeyvam wa' SIqbogh De' SIqwI' poQlu': [$@%%&*]
+2002	reference_without_code	proposed	&CORE::%{operation_name} — Doch %{argument_number}DIch noblu'DI', Seghmeyvam wa' SIqbogh De' SIqwI' poQlu': [$@%%*]
+2002	scalar_reference	proposed	&CORE::%{operation_name} — Doch %{argument_number}DIch noblu'DI', vay' De' SIqwI' poQlu'.
+2007	.	proposed	goto — nab &%{arg1} tu'lu'be'.
+2008	.	proposed	goto — nab tu'lu'be'.
+2009	.	proposed	nab HurDaq latlh nab ghoSmeH goto lo' net tuch.
+2010	.	proposed	eval De' mIrvo' nab ghoSmeH goto lo' net tuch.
+2011	.	proposed	eval ngoq 'ay'vo' nab ghoSmeH goto lo' net tuch.
+2012	.	proposed	sort sub (pagh nab rurbogh) mejmeH latlh nab ghoSmeH je goto lo' net tuch.
+2013	.	proposed	ngoq 'ay' ngeb mejmeH "goto" lo' net tuch.
+2015	.	proposed	per %{arg1} SamlaHbe' Perl.
+2031	.	proposed	qech wIvmeH mIw HurDaq "%{arg1}" lo' net tuch.
+2032	.	proposed	dispatch HurDaq dispatch-on 'ay' tu'lu'.
+2033	.	proposed	when ngoq 'ay' HurDaq "continue" lo' net tuch.
+2034	.	proposed	given ngoq 'ay' HurDaq "break" lo' net tuch.
+2035	.	proposed	gho qech wIvmeH mIwDaq "break" lo' net tuch.
+2045	.	proposed	De' poltaHbogh nab ghantoH rItlu'.
+2047	.	proposed	lvalue 'oHbe'mo' &%{arg1} rItmeH ngoq'e', choH net tuch.
+2048	.	proposed	sort nab "%{arg1}" rItlu'. nabvetlh tu'lu'be'.
+2049	.	proposed	sort — nab tu'lu'be'.
+2432	.	proposed	nab '%{arg1}' — mob pongmey De' 'ay'mey je mI'.
+2433	.	proposed	nab '%{function}' — nobmeH pong '%{parameter}' ghovbe' Perl.
+2434	.	proposed	nab '%{function}' — nobmeH pong '%{parameter}' poQlu', 'ach tu'lu'be'.
+2608	.	proposed	goto — per poQlu'.
+2609	.	proposed	De' 'ay' laD neH net chaw'. 'oH choH 'e' nIDlu'.
+2630	*/*	proposed	nab '%{function}' — nobmeH pongmey %{names} ghovbe' Perl.
+2630	*/missing	proposed	nab '%{function}' — nobmeH pongmey %{names} poQlu', 'ach lutu'lu'be'.
+2630	one/*	proposed	nab '%{function}' — nobmeH pong %{names} ghovbe' Perl.
+2630	one/missing	proposed	nab '%{function}' — nobmeH pong %{names} poQlu', 'ach tu'lu'be'.
+2796	.	proposed	dispatch — Qapbogh 'ay' tu'lu'be'.
+2914	*	proposed	ngaSlu'bogh sub mejmeH "%{op}" lo' net tuch.
+2914	fork_hook	proposed	fork vangmeH nab mejmeH "%{op}" lo' net tuch.
+2914	fork_sub_body	proposed	fork_sub ngoq 'ay' mejmeH "%{op}" lo' net tuch.
