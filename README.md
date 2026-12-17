@@ -1,87 +1,109 @@
-# Klingon–English dictionary
+# Klingon Language Lab
 
-Run these commands from the project directory with Perl 5.20 or later.
-
-```sh
-bin/lookup tlh "mu'ghom"
-bin/lookup tlh Qap
-bin/lookup en dictionary
-bin/lookup list
-```
-
-`tlh` looks up a whole word or phrase. Case matters in Klingon. A curly
-apostrophe also works. `en` finds a substring anywhere in the English
-gloss, ignoring case. A search with no matches exits with status 1.
-
-## Adding a sense
-
-Edit [data/local.tsv](data/local.tsv) as UTF-8 text. Separate the four
-fields with tabs. Use a straight apostrophe in the Klingon spelling.
+How would you tell a programmer in Klingon that a function received
+too few arguments? What if it received too many?
 
 ```text
-Klingon	part	English	source
-Qap	v	work, function, succeed	KLI/Q • TKD
-Qap	v.t.	win a competition	KLI/Q • HolQeD 2(4) p. 18, TKW p. 211
+copy - yapbe' Dochmey lunoblu'bogh.
+copy - 'Iq Dochmey lunoblu'bogh.
 ```
 
-Keep distinct senses on separate lines so each can cite its own evidence.
-Give the source you consulted and, where available, the publication or
-event it cites. Label proposed vocabulary as such in the source field.
+The first says that the things supplied are insufficient. The second
+says there are too many. Counting the things matters here. A single
+argument could contain a great deal of data.
 
-* [Wild](https://klingonska.org/academic/okrand%2Badams%2Bother-2011-wild_and_whirling_words.pdf#page=12)
-  refers to the vocabulary examples in *Wild and Whirling Words*.
-* [KLI](https://www.kli.org/about-klingon/new-klingon-words/) refers to
-  the Klingon Language Institute's list of additions and clarifications.
-  [KLI/Q](https://www.kli.org/about-klingon/new-klingon-words/Q/) points
-  to its capital Q section. TKD is *The Klingon Dictionary* and TKW is
-  *The Klingon Way*.
-* The [Klingon Corpus](https://korpus.klingonia.fi/en) is useful for
-  checking usage. Check the attribution of each example before citing it.
+This is a place to try out Klingon vocabulary and grammar on problems
+like that one. We keep a small dictionary, compare translations of
+Perl diagnostics across 21 languages and test what happens when
+[XPerl](https://github.com/demerphq/xperl) prints the result.
 
-## Expanding the dictionary locally
+**The translations are drafts.** Try the
+[reading exercise](research/review.md) before looking at the English.
+If you read a message differently, we'd like to hear how.
 
-With Git and Perl's `XML::Parser` installed, you can import the numbered
-XML fragments from [boQwI'](https://github.com/De7vID/klingon-assistant-data).
-The following Bash commands select the main vocabulary and suffixes,
-leaving out the extra entries and examples.
+## Look up a word
+
+The lookup tool needs Perl 5.20 or later. Run these commands from a
+checkout. The small dictionary and the computing glossary come with it.
+
+```sh
+git clone https://github.com/demerphq/klingon-language-lab.git
+cd klingon-language-lab
+bin/lookup tlh "mu'ghom"
+bin/lookup en vocabulary
+bin/lookup --computing tlh "Hut'on mIr"
+bin/lookup perl 'defined()'
+```
+
+`tlh` looks up a whole word or phrase. Case matters. Straight and
+curly apostrophes both work. `en` finds a substring of the English
+gloss, ignoring case. `bin/lookup list` shows the entries in Klingon
+alphabetical order. A search with no matches exits with status 1.
+
+The source column tells you how to interpret a result. For example,
+the [local dictionary](data/local.tsv) cites `Hut'on` for *byte* and
+`mI' mIr` for *sequence of numbers*. We propose `Hut'on mIr` for
+*byte string*. You need `--computing` to include that proposal.
+[What does a Perl string contain?](research/data.md) explains the
+evidence and the limits of the analogy.
+
+The [Perl glossary](data/perl.tsv) works in the other direction.
+Look up a spelling such as `defined()` or `$/` to see a proposed
+explanation. The spelling stays intact in the diagnostic.
+
+## Explore the translations
+
+* [The study](research/README.md) explains the examples above, the
+  source snapshot and how to reproduce the comparison.
+* [The worksheets](research/diagnostics/) group messages by subject.
+  Together with [arity](research/arity.tsv) and [data](research/data.tsv)
+  they cover all 1,749 fixed diagnostics in the snapshot. A message
+  may have several forms, for a total of 2,058 cases. Four other
+  diagnostics take their text from the caller.
+* [Operation names](research/operations.tsv) supply 209 labels that
+  XPerl can insert into messages. [Iteration and dispatch](research/iteration.md)
+  shows how the behaviour of the code affects the choice of words.
+
+## Add a larger dictionary locally
+
+This optional step needs Git, Bash and the Perl module
+[XML::Parser](https://metacpan.org/pod/XML::Parser). The example uses
+the [boQwI' data](https://github.com/De7vID/klingon-assistant-data)
+revision we studied because its XML format is changing.
 
 ```bash
-git clone --depth 1 https://github.com/De7vID/klingon-assistant-data.git upstream
+git clone https://github.com/De7vID/klingon-assistant-data.git upstream
+git -C upstream checkout --detach 62007fec5d29cb13d9189cb2a406287c131bcf56
 bin/import-boqwi upstream/mem-{01..26}-*.xml
+bin/lookup tlh Qap
 ```
 
-Each import replaces `data/boqwi.tsv`. Lookup searches both files and
-shows overlapping entries so you can compare sources. The import keeps
-the original tags and inline references. Consult the upstream files for
-usage notes and other translations. Upstream is changing its schema.
-The importer expects the XML format with one table per entry.
+Each import replaces `data/boqwi.tsv`. The lookup tool shows matching
+entries from both dictionaries so you can compare senses and sources.
+The upstream checkout and the generated file stay out of Git.
 
-## Perl resources
+## Help with a reading
 
-The [Klingon Pocket Dictionary](https://klingonska.org/dict/) uses a
-flat text database and [Perl tools](https://klingonska.org/dict/about.html).
-Its [alphabet](https://klingonska.org/dict/intro.html) gives the order
-used here. The lookup script treats `ch`, `gh`, `ng` and `tlh` as single
-letters. It does not analyse morpheme boundaries. CPAN also has
-[Lingua::Klingon::Collate](https://metacpan.org/release/PNE/Lingua-Klingon-Collate-1.03).
+[Open an issue](https://github.com/demerphq/klingon-language-lab/issues)
+with the diagnostic number, the Klingon line and what you think it
+asks the programmer to do. A different reading is useful even if you
+have no replacement to suggest. For a term you have seen before,
+please include a source and enough context to check the sense.
 
-Run `prove t` to test lookup and import in a temporary directory.
+For a dictionary change, add one sense per line in UTF-8, with tabs
+between the four fields. Use straight apostrophes in the file. Put
+proposed computing senses in [computing.tsv](data/computing.tsv).
+Keep citations with the rows and leave imported files out of patches.
+Run `prove -j4 t` with XML::Parser installed. The corpus and runtime
+checks run when their [optional inputs](research/README.md) are present.
 
-## XPerl diagnostics
+## Credits and reuse
 
-The [comparative study](research/README.md) describes the multilingual
-corpus, the [word counts](research/terms.tsv) and the first proposed
-translations. These drafts are separate from the dictionary.
+This work draws on Marc Okrand's Klingon, the Klingon Language
+Institute's word lists, boQwI', Damian Conway's yIghun and the
+work of Perl and XPerl contributors. [Sources and credits](CREDITS.md)
+identifies the people, publications and upstream terms.
 
-Use `bin/lookup --computing en "byte string"` to include the
-[programming vocabulary](data/computing.tsv). The source column marks
-proposed senses separately from terminology used by
-[yIghun](https://metacpan.org/release/MSCHWERN/Lingua-tlhInganHol-yIghun-20090601/view/lib/Lingua/tlhInganHol/yIghun.pm).
-The KLI letter codes in the local dictionary refer to sections of its
-[combined word list](https://www.kli.org/about-klingon/new-klingon-words/all/).
-See also the [qep'a' 26 notes on arithmetic](https://www.kli.org/about-klingon/new-language-information/qepa-chamah-javdich-new-words/).
-
-For a Perl spelling, use `bin/lookup perl pack` or `bin/lookup perl '$/'`.
-This prints an optional parenthesized explanation and its English sense.
-The [literal glossary](data/perl.tsv) preserves case and punctuation.
-The explanations are proposals and stay out of the diagnostic text.
+The project's original work is dedicated to the public domain under
+[CC0 1.0](LICENSE). Third-party material keeps its own terms.
+Please submit only work you can share on that basis.

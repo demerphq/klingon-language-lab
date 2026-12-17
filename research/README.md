@@ -107,13 +107,20 @@ It leaves the source catalogue untouched.
 
 ## Corpus and method
 
-This analysis uses XPerl revision
-`edbff653281d7ab75fc70c70df553202a8c396c8`. Both source files were clean.
-Run from the Klingon directory with a trusted checkout. The extractor
-executes XPerl's two Perl configuration files.
+The original analysis used XPerl revision
+`edbff653281d7ab75fc70c70df553202a8c396c8`. The public revision below
+has the same templates and operation labels. The severity of notes
+2479 and 2522 differs. Use the same checkout for extraction and export
+because the exporter checks the hashes of both source files.
+
+Run from the dictionary directory with a trusted checkout. The
+extractor executes XPerl's two Perl configuration files. Keep this
+source checkout separate from the build used to test translations.
 
 ```sh
-bin/extract-xperl ~/git_tree/perldev/xperl > research/xperl.jsonl
+git clone --no-checkout https://github.com/demerphq/xperl.git ../xperl-source
+git -C ../xperl-source checkout --detach 4e51f0f0c62b20d2238145f7aa95c89a0e4d6b6c
+bin/extract-xperl ../xperl-source > research/xperl.jsonl
 bin/compare-xperl summary
 bin/compare-xperl queue > /tmp/xperl-review.tsv
 bin/compare-xperl groups > /tmp/xperl-groups.tsv
@@ -164,7 +171,7 @@ three and distinguish Perl references from references to documentation.
 Use a trusted checkout at the same revision as the extracted corpus.
 
 ```sh
-bin/export-xperl ~/git_tree/perldev/xperl > /tmp/perldiag_trans_tlh.json
+bin/export-xperl ../xperl-source > /tmp/perldiag_trans_tlh.json
 ```
 
 The exporter checks the hashes of both source catalogues and uses
@@ -192,7 +199,7 @@ the Klingon profile. Use `bin/compare-xperl show aelemfast i_equ` to see
 the parallel forms. To create a separate vocabulary worksheet run
 
 ```sh
-bin/export-xperl --words ~/git_tree/perldev/xperl > /tmp/perldiag_words_tlh.json
+bin/export-xperl --words ../xperl-source > /tmp/perldiag_words_tlh.json
 ```
 
 The exporter computes source fingerprints with XPerl's vocabulary
