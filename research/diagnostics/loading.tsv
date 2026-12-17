@@ -1,0 +1,81 @@
+id	case	status	proposal
+1102	.	proposed	Hut'on ghoqchuy neH luQIblaH ngoq QIbwI'mey.
+1292	.	proposed	rapbe' ngoq mughwI' SIqwI' pIHlu'bogh libperl SIqwI' je.
+1310	.	proposed	pagh ngeH UNIVERSAL.
+1560	.	proposed	libperl ngoq mughwI' qach — rapbe' qawHaq poQlu'bogh (%{arg2}) qawHaq tu'lu'bogh (%{arg3}) je.
+1561	.	proposed	libperl API — rapbe' Segh mI' pIHlu'bogh (%{arg2}) Segh mI' tu'lu'bogh (%{arg3}) je.
+1614	.	proposed	%%{^HOOK} — vangmeH nab '%{arg1}' Sovbe'lu'bogh cher 'e' nIDlu'.
+1615	.	proposed	${^HOOK}{%{arg1}} — CODE De' SIqwI' pagh undef neH chaw'lu'.
+1720	.	proposed	De' 'ay' teH nobbe' %{name}.
+1721	.	proposed	%{error}require — ngoq gherlaHbe' Perl.
+1754	array_object_hook	proposed	@INC ARRAY vangmeH nab Dol — package %{package} lo'taHvIS Perl, Dol method "INC", "INCDIR" pagh De' mIr overload SamlaHbe'.
+1754	object_hook	proposed	@INC Dol vangmeH nab — package %{package} lo'taHvIS Perl, Dol method "INC", "INCDIR" pagh De' mIr overload SamlaHbe'.
+1889	.	proposed	rapbe' %{arg2} Perl API Segh mI' %{arg1} latlh mI' %{arg3} je.
+1894	.	proposed	patvamDaq %{arg1} lI'taHvIS Perl, HochvaD Deghmey lI'lu'pu'bogh noblaHbe'.
+1992	.	proposed	require — mu' mob taghlaHbe' :: Degh: "%{arg1}"\n
+1993	.	proposed	require — ta pong chIm 'oS mu' mob.
+2017	.	proposed	Perl %{arg1} taghlu'DI', tlhoy chu' Perl. %{arg2} 'oH Perl'e'. mev Perl.
+2018	.	proposed	Perl %{arg1} poQlu'. %{arg2} neH tu'lu'. mev Perl.
+2019	.	proposed	Perl %{arg1} poQlu'. (%{arg2} DaHech'a'?) %{arg3} neH tu'lu'. mev Perl.
+2020	.	proposed	%{arg1} — pagh noblu' pagh undef noblu'.
+2021	.	proposed	%%{^HOOK}{require__before} lo'lu'DI', %{arg1}vaD pagh noblu' pagh undef noblu'.
+2022	.	proposed	%{arg1} SamlaHbe' Perl:   %{arg2}
+2023	.	proposed	%{arg1} lI'qa' 'e' nIDlu' 'ach mevlu'.\nrequire — ngoq gherlaHbe' Perl.
+2024	.	proposed	require — ta pong tuchlu'bogh "%{arg1}" 'oS mu' mob.
+2025	.	proposed	require — "\\0" ngaS mu' mob.
+2026	.	proposed	require — "/." ngaS mu' mob.
+2027	.	proposed	require — "\\." ngaS mu' mob.
+2028	.	proposed	%{arg1} SamlaHbe' Perl:   %{arg2}: %{arg3}
+2029	.	proposed	@INC lo'taHvIS Perl, %{arg1} SamlaHbe'.
+2030	.	proposed	%{arg1} SamlaHbe' Perl.
+2069	.	proposed	vay'mey rarlu'pu'bogh lo'taHvIS av_reify rItlu'.
+2070	.	proposed	vay'mey teqlu'pu'bogh chImmoH 'e' nIDlu'.
+2081	.	proposed	<> — ram fork lo'bogh open '%{arg1}'.
+2082	.	proposed	%{arg1} — ta motlh 'oHbe'mo', DaqDajDaq choHlaHbe' Perl.
+2083	.	proposed	%{arg1} — latlh rurmo' pongvam, DaqDajDaq ta choHlaHbe' Perl.
+2084	.	proposed	%{arg1} — DaqDajDaq ta choHlaHbe' Perl. pong ru' chenmoHlaHbe': %{arg2}
+2085	.	proposed	%{arg1} poSmoHlaHbe' Perl: %{arg2}
+2095	.	proposed	RUN — NULL OP tu'lu'.
+2100	.	proposed	%{arg1} chenmoHnIS Perl. pIHbe'.
+2105	.	proposed	free() lo'qa'lu'pu'. buSHa' Perl.
+2106	.	proposed	lughbe' free(). buSHa' Perl.
+2107	.	proposed	qawHaq jonHa'lu'pu'mo' realloc() buSHa' Perl.
+2108	.	proposed	lughbe' realloc(). buSHa' Perl.
+2143	.	proposed	toH: oopsAV
+2144	.	proposed	toH: oopsHV
+2164	.	proposed	not %{arg1} lIHlu'.
+2170	negative	proposed	ngoq Sepmey — LEAVE > ENTER. pImmeH mI': %{magnitude}\n
+2170	positive	proposed	ngoq Sepmey — ENTER > LEAVE. pImmeH mI': %{magnitude}\n
+2171	negative	proposed	polmeH tIrwI' — cheghmoHmeH mI' > polmeH mI'. pImmeH mI': %{magnitude}\n
+2171	positive	proposed	polmeH tIrwI' — polmeH mI' > cheghmoHmeH mI'. pImmeH mI': %{magnitude}\n
+2172	.	proposed	tIrwI' ru' rav — lughbe' Daq mI': %{arg1}\n
+2173	negative	proposed	ghu' tIrwI' — POP > PUSH. pImmeH mI': %{magnitude}\n
+2173	positive	proposed	ghu' tIrwI' — PUSH > POP. pImmeH mI': %{magnitude}\n
+2174	.	proposed	De' mIr tetlh — lughbe' De' SIqwI' mI' (%{arg1}): "%{arg2}"
+2175	.	proposed	mevDI' Perl, SVvaD qawHaq nobmeH mI': %{arg1}\n
+2177	.	proposed	lughbe' wIv -D%{arg1}. wIvmey DaleghmeH -D'' yIlo'.\n
+2178	.	proposed	-D Dalo'laHmeH -DDEBUGGING yIlo' 'ej perl yIgherqa'. (-d DaHech'a'?)\n
+2179	.	proposed	-i lo'lu' 'ach ra'meH tlheghDaq ta pong tu'lu'be'. STDIN laD Perl.
+2240	.	proposed	QughHom: De' mIr jonHa'lu'pu'bogh velqa' chenmoH 'e' nIDlu'.
+2246	.	proposed	chaq pIq tlhochchuq qoD %%<num>p printf latlh mIwmey je.
+2337	.	proposed	lughbe' CRTL environ De' 'ay' "%{arg1}".\n
+2338	.	proposed	prime_env_iter — qawHaq ru' veH juSlu': %{arg1}
+2339	.	proposed	prime_env_iter — lughbe' QIn: |%{arg1}|
+2347	.	proposed	glob SIqwI'mey SIqbe'bogh vay' jonHa' 'e' nIDlu'.
+2348	.	proposed	vay'pu'Daq chellu'pu'DI', DuvwI' taghqa'moHlu'be'chugh, each() vangmeH mIw Delbe'lu'.
+2349	absent	proposed	De' mIr '%{key}' lulo'bogh Qu'mey law' jonHa' 'e' nIDlu'. mIrvetlh tu'lu'be'.
+2349	present	proposed	De' mIr '%{key}' lulo'bogh Qu'mey law' jonHa' 'e' nIDlu'. mIrvetlh tu'lu'be' (utf8).
+2353	.	proposed	qawHaq ghom HurDaq SV jonHa' 'e' nIDlu': 0x%{arg1}
+2354	.	proposed	wej poH 'oH, 'ach De' ru' jonHa' 'e' nIDlu': SV 0x%{arg1}
+2355	.	proposed	vay' SIqbe'bogh vay' jonHa' 'e' nIDlu': SV 0x%{arg1}
+2374	.	proposed	patvamDaq %{arg1} lI'taHvIS Perl, HochvaD Deghmey lI'lu'pu'bogh noblaHbe'.
+2429	.	proposed	DaH teqmeH patlh yIchoH. QavwI' teqnIS filter_del wa'DIch.
+2435	.	proposed	%{arg1}: rapbe' ngoq paq lI'laHbogh Perl perl ngoq ta je (%{arg2} — rarmeH ngaQHa'moHwI' %{arg3} tu'lu'. %{arg4} poQlu').\n
+2449	method	proposed	Qaghmo' mev %{hook} method vangmeH nab. @INC Hotlh 'e' mev Perl.\n
+2449	sub	proposed	Qaghmo' mev %{hook} sub vangmeH nab. @INC Hotlh 'e' mev Perl.\n
+2457	.	proposed	 (h2ph Dachu'pu''a'?)
+2458	.	proposed	 (chaq .h DaqDaq .ph Dalo'nIS?)
+2459	.	proposed	 (@INC ghu'lISmey nuDlu'pu'bogh:%{entries})
+2460	.	proposed	 (chaq ngoq bobcho' %{module} DajomnIS.)
+2480	.	proposed	rapbe' %{module} Dol Segh mI' %{object_version} $%{module}::%{version_name} %{perl_version} je.
+2481	.	proposed	rapbe' %{module} Dol Segh mI' %{object_version} bootstrapvaD De' noblu'bogh %{perl_version} je.
