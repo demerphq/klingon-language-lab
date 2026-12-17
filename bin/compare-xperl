@@ -1,0 +1,116 @@
+#!/usr/bin/env perl
+use v5.20;
+use warnings;
+use FindBin qw($Bin);
+use JSON::PP;
+use open ':std', ':encoding(UTF-8)';
+
+my $mode = shift // 'summary';
+my %want = map { $_ => 1 } @ARGV;
+die "Usage: $0 [summary|queue|terms|groups|show ID ...]\n"
+    unless $mode =~ /\A(?:summary|queue|terms|groups|show)\z/
+        && ($mode eq 'show' ? keys %want : !keys %want);
+my $file = "$Bin/../research/xperl.jsonl";
+open my $in, '<:raw', $file or die "$file: $! (run bin/extract-xperl first)\n";
+my $source = decode_json(scalar <$in>);
+my $json = JSON::PP->new->canonical->allow_nonref;
+my (%count, %terms, %groups);
+
+sub flatten {
+    my ($node, @path) = @_;
+    return (join('/', @path) || '.', $node) unless ref $node;
+    return map { flatten($node->{$_}, @path, $_) } sort keys %$node;
+}
+
+sub tokens {
+    my ($text) = @_;
+    $text =~ s/%\{[^}]+\}/ /g;
+    return map { lc($_) => 1 } $text =~ /(?<![\w'])[A-Za-z][a-z]{2,}(?![\w'])/g;
+}
+
+sub cell {
+    my ($s) = @_;
+    $s =~ s/\\/\\\\/g;
+    $s =~ s/\n/\\n/g;
+    $s =~ s/\r/\\r/g;
+    $s =~ s/\t/\\t/g;
+    return $s;
+}
+
+say join "\t", qw(id case status shared_words English Klingon) if $mode eq 'queue';
+while (<$in>) {
+    my $d = decode_json($_);
+    my $op = $d->{type} eq 'operation';
+    my $id = $d->{number} // $d->{code};
+    my $templates = $op ? {map { $_ => $d->{words}{$_}{forms} } keys %{$d->{words}}}
+                        : $d->{message}{templates};
+    if ($mode eq 'show') {
+        next unless delete $want{$id};
+        say "$id $d->{code}";
+        say "$_\t", $json->encode($templates->{$_}) for sort keys %$templates;
+        say 'dynamic' unless $templates;
+        next;
+    }
+    ++$count{$d->{type}};
+    if (!$templates) { ++$count{dynamic}; next }
+    ++$count{missing_language} unless exists $templates->{tlh};
+    my %rows;
+    for my $lang (keys %$templates) {
+        my %cases = flatten($templates->{$lang});
+        $rows{$_}{$lang} = $cases{$_} for keys %cases;
+    }
+    for my $case (sort keys %rows) {
+        next if $op && $case ne 'default';
+        my $row = $rows{$case};
+        my ($en, $tlh) = @$row{qw(en tlh)};
+        next unless defined $en || defined $tlh;
+        my %english = defined $en ? tokens($en) : ();
+        my $state = !defined $en ? 'tlh-only-path'
+                  : !defined $tlh ? 'en-only-path'
+                  : $en ne $tlh ? 'different'
+                  : keys %english ? 'identical-words' : 'identical-other';
+        ++$count{"$d->{type}.$state"};
+        my @shared;
+        if ($state eq 'different' && ($mode eq 'terms' || $mode eq 'queue')) {
+            my %klingon = tokens($tlh);
+            @shared = sort grep { $english{$_} } keys %klingon;
+            my @others = grep { $_ ne 'en' && $_ ne 'tlh' } keys %$row;
+            if ($mode eq 'terms' && @shared && @others >= 10) {
+                my %seen;
+                for my $lang (@others) {
+                    my %words = tokens($row->{$lang});
+                    ++$seen{$_} for keys %words;
+                }
+                for my $word (@shared) {
+                    ++$terms{$word}{total};
+                    ++$terms{$word}{rare} if ($seen{$word} // 0) <= 1;
+                }
+            }
+        }
+        if ($mode eq 'queue') {
+            say join "\t", $id, $case, $state, join(' ', @shared),
+                map { cell($_ // '') } ($en, $tlh);
+        }
+        if ($mode eq 'groups' && defined $en && !$op) {
+            $en =~ s/%\{[^}]+\}/%{_}/g;
+            push @{$groups{$en}}, ["$id/$case", $tlh // ''];
+        }
+    }
+}
+die "Unknown IDs: " . join(' ', sort keys %want) . "\n" if %want;
+if ($mode eq 'summary') {
+    say "revision $source->{revision}";
+    say "$_ $count{$_}" for sort keys %count;
+} elsif ($mode eq 'terms') {
+    say "word\trare_in_peers\tshared_with_English";
+    for my $word (sort { ($terms{$b}{rare} // 0) <=> ($terms{$a}{rare} // 0)
+                         || $a cmp $b } keys %terms) {
+        say join "\t", $word, $terms{$word}{rare} // 0, $terms{$word}{total};
+    }
+} elsif ($mode eq 'groups') {
+    say "English_pattern\tid/case\tKlingon";
+    for my $key (sort keys %groups) {
+        next if @{$groups{$key}} < 2;
+        say join "\t", map { cell($_) } $key, @$_ for @{$groups{$key}};
+    }
+}

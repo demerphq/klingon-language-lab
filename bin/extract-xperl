@@ -1,0 +1,53 @@
+#!/usr/bin/env perl
+use v5.20;
+use warnings;
+use Cwd qw(abs_path);
+use Digest::SHA;
+use JSON::PP;
+
+die "Usage: $0 XPERL_DIRECTORY\n" unless @ARGV == 1;
+my $root = abs_path(shift) or die $!;
+my $json = JSON::PP->new->canonical->utf8;
+sub emit { print $json->encode(shift), "\n" or die $! }
+sub git {
+    open my $cmd, '-|', 'git', '-C', $root, @_ or die $!;
+    local $/;
+    my $text = <$cmd>;
+    close $cmd or die "git @_ failed\n";
+    $text =~ s/\n\z//;
+    return $text;
+}
+my @files = qw(diag_conf.pl diag_op_conf.pl);
+my %sha;
+for my $file (@files) {
+    open my $fh, '<:raw', "$root/$file" or die "$file: $!";
+    $sha{$file} = Digest::SHA->new(256)->addfile($fh)->hexdigest;
+}
+my ($diag, $ops) = map {
+    my $data = do "$root/$_";
+    die "$_: " . ($@ || $!) unless ref $data eq 'HASH';
+    $data
+} @files;
+my @langs = sort keys %{$ops->{languages}};
+emit({type => 'source', revision => git('rev-parse', 'HEAD'),
+      changes => git('status', '--porcelain', '--', @files),
+      sha256 => \%sha, languages => \@langs});
+my @diagnostics;
+for my $severity (values %{$diag->{diagnostics}}) {
+    push @diagnostics, values %$_ for values %$severity;
+}
+for my $d (sort { $a->{number} <=> $b->{number} } @diagnostics) {
+    emit({type => 'diagnostic', map { $_ => $d->{$_} }
+        grep { exists $d->{$_} } qw(number code severity kind source_files tags
+            message operation_words translation_review)});
+}
+my %words;
+for my $lang (@langs) {
+    my $profile = $ops->{languages}{$lang};
+    for my $op (keys %{$profile->{words}}) {
+        $words{$op}{$lang} = $profile->{words}{$op};
+    }
+}
+for my $op (sort keys %words) {
+    emit({type => 'operation', code => $op, words => $words{$op}});
+}
