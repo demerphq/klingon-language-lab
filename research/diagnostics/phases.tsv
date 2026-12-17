@@ -1,0 +1,101 @@
+id	case	status	proposal
+1237	.	proposed	qay'be'meH BEGIN ngoq 'ay' Da %{arg1}::INIT ngoq 'ay'.
+1245	.	proposed	Qaghmeymo' Qob BEGIN. ngoq gher 'e' mev Perl.
+1502	.	proposed	%{arg2} — 'Iq Qaghmey.\n
+1548	.	proposed	%{arg2} gherlu'taHvIS qaS Qaghmey.\n
+1549	.	proposed	ngoq gherlu'taHvIS qaSmo' Qaghmey, %{arg2} QapmoH 'e' mev Perl.\n
+1551	.	retain	%{arg2}
+1592	.	retain	%{errsv}
+1594	.	retain	%{err}
+1597	.	retain	%{exsv}
+1618	.	proposed	BEGIN ngoq 'ay'mey ngaSbogh 'ay'mey — jaQqu'. 'aqroS %{arg1}.
+2071	.	proposed	Perl qoD nab 'builtin::%{arg1}' waHlu'taH.
+2072	*	proposed	%{arg1} — gher'ID lo'be'lu'mo' lI'be'.
+2072	anonymous_array	proposed	vay'mey pongbe'lu'bogh ([]) — gher'ID lo'be'lu'mo' lI'be'.
+2072	anonymous_hash	proposed	vay'pu' pongbe'lu'bogh ({}) — gher'ID lo'be'lu'mo' lI'be'.
+2072	constant	proposed	SIrlop (%{arg1}) — gher'ID lo'be'lu'mo' lI'be'.
+2072	constant_undef	proposed	SIrlop (undef) — gher'ID lo'be'lu'mo' lI'be'.
+2072	negative_pattern_binding	proposed	ghantoH meybe'meH mIw (!~) — gher'ID lo'be'lu'mo' lI'be'.
+2072	non_destructive_substitution	proposed	mung choHbe'bogh tammeH mIw (s///r) — gher'ID lo'be'lu'mo' lI'be'.
+2072	non_destructive_transliteration	proposed	mung choHbe'bogh ngutlh tammeH mIw (tr///r) — gher'ID lo'be'lu'mo' lI'be'.
+2072	variable	proposed	De' polmeH Daq — gher'ID lo'be'lu'mo' lI'be'.
+2119	*	proposed	%{arg1} — gher'ID lo'be'lu'mo' lI'be'.
+2119	anonymous_array	proposed	vay'mey pongbe'lu'bogh ([]) — gher'ID lo'be'lu'mo' lI'be'.
+2119	anonymous_hash	proposed	vay'pu' pongbe'lu'bogh ({}) — gher'ID lo'be'lu'mo' lI'be'.
+2119	constant	proposed	SIrlop (%{arg1}) — gher'ID lo'be'lu'mo' lI'be'.
+2119	constant_undef	proposed	SIrlop (undef) — gher'ID lo'be'lu'mo' lI'be'.
+2119	negative_pattern_binding	proposed	ghantoH meybe'meH mIw (!~) — gher'ID lo'be'lu'mo' lI'be'.
+2119	non_destructive_substitution	proposed	mung choHbe'bogh tammeH mIw (s///r) — gher'ID lo'be'lu'mo' lI'be'.
+2119	non_destructive_transliteration	proposed	mung choHbe'bogh ngutlh tammeH mIw (tr///r) — gher'ID lo'be'lu'mo' lI'be'.
+2119	variable	proposed	De' polmeH Daq — gher'ID lo'be'lu'mo' lI'be'.
+2120	.	proposed	De' SIqwI' lo'taHvIS vay', latlh pong nobmeH mIw waHlu'taH.
+2121	.	proposed	De' SIqwI' maqmeH mIw waHlu'taH.
+2138	.	proposed	SIrlop nab %{arg1} chenmoHqa'lu'.
+2139	.	proposed	CHECK ngoq 'ay' QapmoHmeH paSqu'.
+2140	.	proposed	INIT ngoq 'ay' QapmoHmeH paSqu'.
+2141	.	proposed	format %{arg1} chenmoHqa'lu'.
+2142	.	proposed	format STDOUT chenmoHqa'lu'.
+2158	.	proposed	nab nobmeH tetlhDaq pong ghajbogh nobmeH Daqmey luwaHlu'taH.
+2159	subroutine/scope	proposed	ngoq SepvamDaq pong maqpu' vay'. pongvetlh So' "%{declaration}" nab %{prior_name}.
+2159	subroutine/statement	proposed	mu'tlheghvamDaq pong maqpu' vay'. pongvetlh So' "%{declaration}" nab %{prior_name}.
+2159	variable/scope	proposed	ngoq SepvamDaq pong maqpu' vay'. pongvetlh So' "%{declaration}" De' polmeH Daq %{prior_name}.
+2159	variable/statement	proposed	mu'tlheghvamDaq pong maqpu' vay'. pongvetlh So' "%{declaration}" De' polmeH Daq %{prior_name}.
+2160	.	proposed	"our" — %{arg1} maqqa'lu'.
+2161	.	retain	\t("our" Dalo'pu'; "local" Dalo' DaneH'a'?)\n
+2165	.	proposed	%{arg1} — nab nobmeH tetlh ghajlu'DI', pong ghItlhbe'lu'taHvIS @_ lo'meH mIw waHlu'taH.
+2166	.	proposed	%{arg1} — nab nobmeH tetlh ghajlu'DI', @_ lo'meH mIw waHlu'taH.
+2197	.	proposed	luj do "%{arg1}". DaH @INC tetlhDaq '.' tu'lu'be'. do "./%{arg2}" DaghItlh DaneH'a'?
+2231	.	proposed	Unicode DI'onmey SammeH Hoch 'oSbogh ngutlhmey luwaHlu'taH.
+2232	*	proposed	\\p{} pagh \\P{} — notlh '%{property}' lo'meH mIw. meq: %{detail}
+2233	.	proposed	private_use waHlu'taH.
+2269	.	proposed	'!==' waHlu'taH.
+2276	.	proposed	__CLASS__ waHlu'taH.
+2277	.	proposed	ADJUST waHlu'taH.
+2278	.	proposed	all waHlu'taH.
+2279	.	proposed	any waHlu'taH.
+2280	.	proposed	class waHlu'taH.
+2281	.	proposed	defer waHlu'taH.
+2282	.	proposed	'equ' waHlu'taH.
+2283	.	proposed	field waHlu'taH.
+2284	.	proposed	try/catch/finally waHlu'taH.
+2286	.	proposed	'neu' waHlu'taH.
+2288	.	proposed	role waHlu'taH.
+2289	.	proposed	method waHlu'taH.
+2290	.	proposed	'===' waHlu'taH.
+2297	.	proposed	enhanced_xx waHlu'taH.
+2299	.	proposed	De' mIr veH permeH '%{arg1}' lo'meH mIw waHlu'taH.
+2300	.	proposed	notlh De' mIr veH permeH '%{arg1}' lo'meH mIw.
+2361	.	proposed	method %{arg1} chenmoHqa'lu'.
+2362	.	proposed	nab %{arg1} chenmoHqa'lu'.
+2403	.	proposed	/xx — notlh [] qoDDaq tlhegh choHbogh logh chIm ngutlh ghItlhmeH mIw.
+2404	.	proposed	/xx — notlh [] qoDDaq '#' ghItlhmeH mIw ('#' nungbe'chugh '\\').
+2414	.	proposed	%{arg1} — chuq pIm juSlaHbogh 'ej 'ay' jonbogh lookbehind waHlu'taH.
+2415	.	proposed	%{message} — notlh.
+2416	.	proposed	%{message} — notlh. Perl %{when} lo'lu'DI' ngab.
+2417	.	proposed	%{message} — notlh. Perl %{when} lo'lu'DI' Qaghmo' mevchoH mIw.
+2437	.	retain	%{message}
+2438	.	retain	%{text}
+2439	.	retain	%{text}
+2446	.	proposed	\t...%{file}, tlhegh %{line}: Qaylu'.\n
+2447	.	proposed	luj BEGIN. ngoq gher 'e' mev Perl.
+2448	.	proposed	%{text}\t...%{file}, tlhegh %{line}: jonlu'.\n
+2450	.	proposed	luj %{phase}. latlh nabmey rI' 'e' mev Perl.
+2451	.	proposed	Qaylu'
+2452	.	retain	%{text}
+2453	.	proposed	ngoq gherlu'taHvIS qaS Qagh.
+2454	.	proposed	ngoq 'ay' nuDlu'taHvIS qaS Qagh.
+2482	.	proposed	Qagh DelmeH De' SIqwI' Qaylu'.
+2501	end_of_line	proposed	%{message} — %{file}, tlhegh %{line}, rInDI' tlhegh\n
+2501	eof	proposed	%{message} — %{file}, tlhegh %{line}, EOF\n
+2501	near	proposed	%{message} — %{file}, tlhegh %{line}, "%{context_value}" retlh\n
+2501	next_char	proposed	%{message} — %{file}, tlhegh %{line}, ngutlh veb: %{context_value}\n
+2501	next_token	proposed	%{message} — %{file}, tlhegh %{line}, ngoq 'ay' veb: ???\n
+2501	within_pattern	proposed	%{message} — %{file}, tlhegh %{line}, ghantoH qoDDaq\n
+2501	within_string	proposed	%{message} — %{file}, tlhegh %{line}, De' mIr qoDDaq\n
+2512	.	proposed	chaq tlhegh vorghDaq ';' tu'lu'be'.
+2513	.	proposed	chaq "%{name}" Dalo'pa' DamaqnIS.
+2514	.	proposed	chaq "%{context}" nungnIS SImmeH Degh.
+2522	.	proposed	tIrbogh De' teqmeH mIw lumlu'.
+2636	missing_operator	proposed	 ("%{value}" nungnIS SImmeH Degh 'e' DalIj'a'?)
+2636	predeclare	proposed	 ("%{value}" Dalo'pa' DamaqnIS'a'?)
+2790	.	proposed	multi waHlu'taH.

@@ -179,3 +179,27 @@ subroutine as lexical, which motivates `ngoq Sep nab` throughout
 the related pad operations. For the meaning of `equ` and `neu`, see
 the equality operators in XPerl's `pod/perlop.pod`. In particular
 `equ` compares strings while `===` compares numbers.
+
+## Diagnostics that describe other diagnostics
+
+For 2720 the Spanish translation makes the list of children explicit.
+The container must be an array reference. In 2721 each child must
+itself be a diagnostic object. A derived diagnostic has the same
+distinction in 2723 and 2724. We avoid implying that a reader should
+call a method named `children`. XPerl's `pod/perlexcept.pod` documents
+`contents` for that purpose.
+
+The French 2738 spells out that zero is allowed. The previous Klingon
+says the number lacks one, which does not express a lower bound. We
+name the actual `context_follows_index` field, require an integer and
+forbid negative values. See `lib/XPerl/Diagnostic.pm` for the older
+fields `light` and `context_follows_index`. In 2745 `pack` is part of
+the phrase “language pack”. It denotes a bundle, so the draft uses
+`Hol vey` and the literal test excludes this particular use.
+
+In the [phase and feature notices](diagnostics/phases.tsv),
+`waHlu'taH` means that something is still being tried out. Compare
+`notlh` for a deprecated use. Diagnostics 2416 and 2417 also say
+what happens in the named Perl release. In the first the feature
+disappears. In the second the error stops execution. Pass-through
+messages such as 2437 only forward text supplied by their caller.

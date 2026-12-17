@@ -17,3 +17,7 @@ raS'IS	n	seed for a random number generator	Proposed • XPerl 1056
 taHqa'meH Dotlh	n	continuation (state used to resume execution)	Proposed • XPerl 1127
 De' polmeH Daq	n	variable (place to keep data)	Proposed • XPerl 1195
 mI' chuv	n	remainder after division	Proposed • XPerl 1002
+ghu' DelmeH QIn	n	diagnostic (message describing a situation)	Proposed • XPerl 2720
+nab nobmeH tetlh	n	subroutine signature	Proposed • XPerl 2166
+muchmeH ghantoH	n	format template	Proposed • XPerl 1082, 2742
+vangqa'meH mI'	n	repeat count	Proposed • XPerl 1133
