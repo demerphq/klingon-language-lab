@@ -147,3 +147,35 @@ tabs, carriage returns, line feeds and backslashes as `\t`, `\r`,
 `\n` and `\\`. An absent decision leaves the diagnostic pending.
 The exporter rejects incomplete sets, duplicate decisions and stale
 retained text. Case counts refer to stored paths, not runtime branches.
+
+## Operation labels
+
+[Operation decisions](operations.tsv) cover the default forms used by
+the Klingon profile. Use `bin/compare-xperl show aelemfast i_equ` to see
+the parallel forms. To create a separate vocabulary worksheet run
+
+```sh
+bin/export-xperl --words ~/git_tree/perldev/xperl > /tmp/perldiag_words_tlh.json
+```
+
+The exporter computes source fingerprints with XPerl's vocabulary
+code. It leaves the translated words at draft status for independent
+review. Each worksheet can be tested in a separate disposable copy of
+XPerl with `LOAD_TRANS_TABLE=/absolute/path/to/file.json perl regen/diag.pl`.
+That command **rewrites the checkout** including generated files.
+
+We use short noun phrases because a label may be inserted into a
+sentence that already has a verb. A common pattern is a purpose clause
+followed by `mIw` (procedure). For example `boqmeH mIw (+)` names
+addition. In the [boQwI' snapshot](data.md#scope-of-the-evidence),
+`boq`, `boqHa'`, `boq'egh` and `boqHa''egh` cite *HolQeD* 9(3).
+Other useful vocabulary includes `San'on` (bit, qep'a' 26), `Dol mI'`
+(integer, qep'a' 29) and `Day` (compare, qep'a' 30).
+
+French and German both specify a constant index for `aelemfast`.
+`SIrlop 'oH Daq mI''e'` makes that distinction explicit. The value
+at the index can change. French `introcv` identifies the private
+subroutine as lexical, which motivates `ngoq Sep nab` throughout
+the related pad operations. For the meaning of `equ` and `neu`, see
+the equality operators in XPerl's `pod/perlop.pod`. In particular
+`equ` compares strings while `===` compares numbers.

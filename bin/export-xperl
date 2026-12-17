@@ -7,7 +7,8 @@ use Klingon::Drafts;
 use Digest::SHA;
 use JSON::PP;
 
-die "Usage: $0 XPERL_DIRECTORY\n" unless @ARGV == 1;
+my $words_mode = @ARGV && $ARGV[0] eq '--words' ? shift : undef;
+die "Usage: $0 [--words] XPERL_DIRECTORY\n" unless @ARGV == 1;
 my $root = "$Bin/../research";
 my $cases = Klingon::Drafts::read_cases($root);
 open my $snapshot, '<:raw', "$root/xperl.jsonl" or die "Run bin/extract-xperl first: $!";
@@ -21,6 +22,43 @@ for my $name (qw(diag_conf.pl diag_op_conf.pl)) {
 require './regen/diag_lib.pm';
 my $conf = do './diag_conf.pl' or die $@ || $!;
 my $catalog = Diag::Migration::diagnostics($conf);
+sub operation_document {
+    my ($catalog) = @_;
+    require './regen/diag_translate.pm';
+    require './regen/diag_word_translate.pm';
+    my $data = Diag::Words::catalog();
+    my $roles = Diag::Translation::Words::usages($catalog, 'tlh');
+    my $words = $data->{languages}{tlh}{words};
+    open my $fh, '<:encoding(UTF-8)', "$root/operations.tsv" or die $!;
+    scalar <$fh>;
+    my (%hash, @sets, %cache);
+    while (<$fh>) {
+        chomp;
+        my ($op, $english, $status, $word, @extra) = split /\t/, $_, -1;
+        die "Invalid operation on line $.\n"
+            unless exists $words->{$op} && !exists $hash{$op} && length $word && !@extra
+                && $status =~ /^(retain|proposed)$/;
+        die "$op English changed\n"
+            unless $english eq $data->{languages}{en}{words}{$op}{forms}{default};
+        die "$op retention mismatch\n"
+            unless ($status eq 'retain') == ($word eq $words->{$op}{forms}{default});
+        my $deps = Diag::Translation::Words::source_dependencies(
+            $data, 'tlh', $op, $roles->{$op} || [], $catalog, \%cache);
+        $hash{$op} = Diag::Translation::fingerprint($deps);
+        push @sets, { code => $op, forms => [{name => 'default', value => $word}],
+                      tags => [], changes => [] };
+    }
+    die "Incomplete operation vocabulary\n" unless @sets == keys %$words;
+    say STDERR scalar(@sets) . " operation labels";
+    return { target_language => 'tlh', vocabulary_version => 1,
+             workflow => 'repair', reviewed => JSON::PP::false,
+             source_fingerprints => \%hash, vocabulary_sets => \@sets };
+}
+
+if ($words_mode) {
+    print JSON::PP->new->canonical->pretty->utf8->encode(operation_document($catalog));
+    exit;
+}
 my (@sets, $static, $dynamic, $total, $reviewed, $complete, $retained);
 for my $d (sort { $a->{number} <=> $b->{number} } @$catalog) {
     my $id = $d->{number};

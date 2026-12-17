@@ -1,0 +1,210 @@
+opcode	English	decision	Klingon
+aassign	list assignment	proposed	tetlh nobmeH mIw
+add	addition (+)	proposed	boqmeH mIw (+)
+aeach	each on array	proposed	vay'mey each
+aelem	array element	proposed	vay'mey ghu'lIS
+aelemfast	constant array element	proposed	vay'mey ghu'lIS (SIrlop 'oH Daq mI''e')
+aelemfast_lex	constant lexical array element	proposed	ngoq Sep vay'mey ghu'lIS (SIrlop 'oH Daq mI''e')
+aelemfastlex_store	const lexical array element store	proposed	ngoq Sep vay'mey ghu'lIS polmeH mIw (SIrlop 'oH Daq mI''e')
+akeys	keys on array	proposed	vay'mey keys
+and	logical and (&&)	proposed	meq mIw (&&)
+andassign	logical and assignment (&&=)	proposed	meq mIw (&&=)
+anoncode	anonymous subroutine	proposed	nab pongbe'lu'bogh
+anonconst	anonymous constant	proposed	SIrlop pongbe'lu'bogh
+anonhash	anonymous hash ({})	proposed	vay'pu' pongbe'lu'bogh ({})
+anonlist	anonymous array ([])	proposed	vay'mey pongbe'lu'bogh ([])
+anywhile	any/all iterator	proposed	any/all DuvwI'
+argcheck	check subroutine arguments	proposed	nabvaD Dochmey lunoblu'bogh nuDmeH mIw
+argdefelem	subroutine argument default value	proposed	nabvaD Doch nobbe'lu'DI' De' 'ay' motlh
+argelem	subroutine argument	proposed	nabvaD Doch noblu'bogh
+aslice	array slice	proposed	vay'mey 'ay'
+av2arylen	array length	proposed	vay'mey ghu'lIS mI'
+avalues	values on array	retain	vay'mey values
+avhvswitch	Array/hash switch	proposed	vay'mey vay'pu' joq wIvmeH mIw
+backtick	quoted execution (``, qx)	proposed	ra'meH mu'tlhegh turmeH mIw (``, qx)
+bit_and	bitwise and (&)	proposed	San'onmey qelbogh mIw (&)
+bit_or	bitwise or (|)	proposed	San'onmey qelbogh mIw (|)
+bit_xor	bitwise xor (^)	proposed	San'onmey qelbogh mIw (^)
+catch	catch {} block	proposed	catch {} ngoq 'ay'
+classname	class name	retain	class pong
+clonecv	private subroutine	proposed	ngoq Sep nab
+cmpchain_and	comparison chaining	proposed	DaymeH mIw mIr
+cmpchain_dup	comparand shuffling	proposed	Dochmey luDaylu'bogh lanqa'meH mIw
+complement	1's complement (~)	proposed	San'on yoymoHmeH mIw (~)
+concat	concatenation (.) or string	proposed	De' mIrmey rarmeH mIw (.) pagh De' mIr
+cond_expr	conditional expression	proposed	ghu' chovmeH ngoq 'ay'
+const	constant item	proposed	SIrlop
+coreargs	CORE:: subroutine	proposed	CORE:: nab
+dbstate	debug next statement	proposed	Qagh nejlu'taHvIS mu'tlhegh veb
+defined	defined operator	proposed	defined mIw
+dispatch	dispatch constant selection	proposed	dispatch SIrlop wIvmeH mIw
+dispatch_on	dispatch pattern match	proposed	dispatch ghantoH meymeH mIw
+dispatchcoerce	dispatch pattern marker	proposed	dispatch ghantoH per
+divide	division (/)	proposed	boqHa''eghmeH mIw (/)
+do_block	do block	proposed	do ngoq 'ay'
+does	role composition test	proposed	role ghajbogh Dol ngu'meH mIw
+dor	defined or (//)	proposed	undef qelbogh or (//)
+dorassign	defined or assignment (//=)	proposed	undef qelbogh or (//=)
+emptyavhv	empty anon hash/array	proposed	vay'pu' chIm pongbe'lu'bogh pagh vay'mey chIm pongbe'lu'bogh
+enter	block entry	proposed	ngoq 'ay' 'elmeH mIw
+enterdispatchon	dispatch-on clause()	proposed	dispatch-on clause() 'elmeH mIw
+enteriter	foreach loop entry	proposed	foreach gho 'elmeH mIw
+enterloop	loop entry	proposed	gho 'elmeH mIw
+entersub	subroutine entry	proposed	nab 'elmeH mIw
+eq	numeric eq (==)	proposed	mI'mey DaymeH mIw (==)
+equ	undef-aware numeric eq (===)	proposed	mI'mey DaymeH mIw (===) (undef qellu')
+flip	range (or flip)	proposed	mI' mIr (flip)
+flop	range (or flop)	proposed	mI' mIr (flop)
+ge	numeric ge (>=)	proposed	mI'mey DaymeH mIw (>=)
+gelem	glob elem	proposed	glob 'ay'
+grepwhile	grep iterator	proposed	grep DuvwI'
+gt	numeric gt (>)	proposed	mI'mey DaymeH mIw (>)
+gv	glob value	proposed	glob De' 'ay'
+gvsv	scalar variable	proposed	vay' polmeH Daq
+helem	hash element	proposed	vay'pu' ghu'lIS
+helemexistsor	hash element exists or	proposed	vay'pu' ghu'lIS exists or
+hintseval	eval hints	proposed	eval qechmey
+hslice	hash slice	proposed	vay'pu' 'ay'
+i_add	integer addition (+)	proposed	Dol mI' boqmeH mIw (+)
+i_divide	integer division (/)	proposed	Dol mI' boqHa''eghmeH mIw (/)
+i_eq	integer eq (==)	proposed	Dol mI'mey DaymeH mIw (==)
+i_equ	undef-aware integer eq (===)	proposed	Dol mI'mey DaymeH mIw (===) (undef qellu')
+i_ge	integer ge (>=)	proposed	Dol mI'mey DaymeH mIw (>=)
+i_gt	integer gt (>)	proposed	Dol mI'mey DaymeH mIw (>)
+i_le	integer le (<=)	proposed	Dol mI'mey DaymeH mIw (<=)
+i_lt	integer lt (<)	proposed	Dol mI'mey DaymeH mIw (<)
+i_modulo	integer modulus (%)	proposed	Dol mI' chuv SImmeH mIw (%)
+i_multiply	integer multiplication (*)	proposed	Dol mI' boq'eghmeH mIw (*)
+i_ncmp	integer comparison (<=>)	proposed	Dol mI'mey DaymeH mIw (<=>)
+i_ne	integer ne (!=)	proposed	Dol mI'mey DaymeH mIw (!=)
+i_negate	integer negation (-)	proposed	Dol mI' DopmoHmeH mIw (-)
+i_neu	undef-aware integer ne (!==)	proposed	Dol mI'mey DaymeH mIw (!==) (undef qellu')
+i_postdec	integer postdecrement (--)	proposed	Dol mI' lo'lu'pu'DI' nupmoHmeH mIw (--)
+i_postinc	integer postincrement (++)	proposed	Dol mI' lo'lu'pu'DI' ghurmoHmeH mIw (++)
+i_predec	integer predecrement (--)	proposed	Dol mI' lo'lu'pa' nupmoHmeH mIw (--)
+i_preinc	integer preincrement (++)	proposed	Dol mI' lo'lu'pa' ghurmoHmeH mIw (++)
+i_subtract	integer subtraction (-)	proposed	Dol mI' boqHa'meH mIw (-)
+initfield	initialise field	proposed	field chermeH mIw
+introcv	private subroutine	proposed	ngoq Sep nab
+is_bool	boolean type test	proposed	teH pagh ngeb Segh nuDmeH mIw
+is_weak	weakref type test	proposed	De' SIqwI' puj nuDmeH mIw
+isa	derived class test	proposed	class no' nuDmeH mIw
+iter	foreach loop iterator	proposed	foreach gho DuvwI'
+iterlist	iterate a source as a list	proposed	Hal ghu'lISmey tetlh nuDmeH mIw
+join	join or string	proposed	join pagh De' mIr
+kvaslice	index/value array slice	proposed	vay'mey 'ay' (Daq mI'mey, De' 'ay'mey je)
+kvhslice	key/value hash slice	proposed	vay'pu' 'ay' (ngaQHa'moHwI'mey, De' 'ay'mey je)
+le	numeric le (<=)	proposed	mI'mey DaymeH mIw (<=)
+leave	block exit	proposed	ngoq 'ay' mejmeH mIw
+leavedispatch	leave dispatch block	proposed	dispatch ngoq 'ay' mejmeH mIw
+leavedispatchon	leave dispatch-on clause	proposed	dispatch-on 'ay' mejmeH mIw
+leaveeval	eval "string" exit	proposed	eval "De' mIr" mejmeH mIw
+leavegiven	leave given block	proposed	given ngoq 'ay' mejmeH mIw
+leaveloop	loop exit	proposed	gho mejmeH mIw
+leavesub	subroutine exit	proposed	nab mejmeH mIw
+leavesublv	lvalue subroutine return	proposed	lvalue nabvo' cheghmeH mIw
+leavetry	eval {block} exit	proposed	eval {ngoq 'ay'} mejmeH mIw
+leavetrycatch	try {block} exit	proposed	try {ngoq 'ay'} mejmeH mIw
+leavewhen	leave when block	proposed	when ngoq 'ay' mejmeH mIw
+leavewrite	write exit	proposed	write mejmeH mIw
+left_shift	left bitshift (<<)	proposed	San'onmey poSDaq vIHmoHmeH mIw (<<)
+lineseq	line sequence	proposed	tlhegh mIr
+lslice	list slice	proposed	tetlh 'ay'
+lt	numeric lt (<)	proposed	mI'mey DaymeH mIw (<)
+lvavref	lvalue array reference	proposed	lvalue vay'mey De' SIqwI'
+lvref	lvalue ref assignment	proposed	lvalue De' SIqwI' nobmeH mIw
+lvrefslice	lvalue ref assignment	proposed	lvalue De' SIqwI' nobmeH mIw
+mapwhile	map iterator	proposed	map DuvwI'
+match	pattern match (m//)	proposed	ghantoH meymeH mIw (m//)
+method	method lookup	proposed	method SammeH mIw
+method_named	method with known name	proposed	method pong Sovlu'bogh
+method_redir	redirect method with known name	proposed	method pong Sovlu'bogh Devqa'meH mIw
+method_redir_super	redirect super method with known name	proposed	SUPER method pong Sovlu'bogh Devqa'meH mIw
+method_super	super with known name	proposed	SUPER method pong Sovlu'bogh
+methstart	method start	proposed	method taghmeH mIw
+modulo	modulus (%)	proposed	mI' chuv SImmeH mIw (%)
+multiconcat	concatenation (.) or string	proposed	De' mIrmey rarmeH mIw (.) pagh De' mIr
+multideref	array or hash lookup	proposed	vay'meyDaq vay'pu'Daq ghap nejmeH mIw
+multiparam	signature processing	proposed	nab nobmeH pongmey vu'meH mIw
+multiply	multiplication (*)	proposed	boq'eghmeH mIw (*)
+nbit_and	numeric bitwise and (&)	proposed	mI' San'onmey qelbogh mIw (&)
+nbit_or	numeric bitwise or (|)	proposed	mI' San'onmey qelbogh mIw (|)
+nbit_xor	numeric bitwise xor (^)	proposed	mI' San'onmey qelbogh mIw (^)
+ncmp	numeric comparison (<=>)	proposed	mI'mey DaymeH mIw (<=>)
+ncomplement	numeric 1's complement (~)	proposed	mI' San'on yoymoHmeH mIw (~)
+ne	numeric ne (!=)	proposed	mI'mey DaymeH mIw (!=)
+negate	negation (-)	proposed	DopmoHmeH mIw (-)
+neu	undef-aware numeric ne (!==)	proposed	mI'mey DaymeH mIw (!==) (undef qellu')
+nextstate	next statement	proposed	mu'tlhegh veb
+null	null operation	proposed	pagh ta'bogh mIw
+or	logical or (||)	proposed	meq mIw (||)
+orassign	logical or assignment (||=)	proposed	meq mIw (||=)
+padany	private value	proposed	ngoq Sep De' 'ay'
+padav	private array	proposed	ngoq Sep vay'mey
+padcv	private subroutine	proposed	ngoq Sep nab
+padhv	private hash	proposed	ngoq Sep vay'pu'
+padrange	list of private variables	proposed	ngoq Sep choHlaHbogh De' Daqmey tetlh
+padsv	private variable	proposed	ngoq Sep De' polmeH Daq
+padsv_store	padsv scalar assignment	proposed	padsv vay' nobmeH mIw
+paramstore	signature parameter default expression	proposed	nabvaD Doch nobbe'lu'DI' De' 'ay' SImmeH ngoq
+paramtest	signature argument value test	proposed	nabvaD De' 'ay' noblu'bogh nuDmeH mIw
+poptry	pop try	proposed	try teqmeH mIw
+pos	match position	proposed	ghantoH meybogh Daq
+postdec	postdecrement (--)	proposed	lo'lu'pu'DI' nupmoHmeH mIw (--)
+postinc	postincrement (++)	proposed	lo'lu'pu'DI' ghurmoHmeH mIw (++)
+pow	exponentiation (**)	proposed	SepmeH mIw (**)
+predec	predecrement (--)	proposed	lo'lu'pa' nupmoHmeH mIw (--)
+preinc	preincrement (++)	proposed	lo'lu'pa' ghurmoHmeH mIw (++)
+prototype	subroutine prototype	proposed	nab ghantoH
+pushdefer	push defer {} block	proposed	defer {} ngoq 'ay' chelmeH mIw
+qr	pattern quote (qr//)	proposed	ghantoH ghItlhmeH mIw (qr//)
+range	flipflop	proposed	Dotlh choHmeH mIw (flipflop)
+rcatline	append I/O operator	proposed	tlhegh laDmeH 'ej chelmeH I/O mIw
+ref	reference-type operator	proposed	De' SIqwI' Segh ngu'meH mIw
+ref_cmp	reference-type comparison	proposed	De' SIqwI' Seghmey DaymeH mIw
+refassign	lvalue ref assignment	proposed	lvalue De' SIqwI' nobmeH mIw
+refgen	reference constructor	proposed	De' SIqwI' chenmoHwI'
+regcmaybe	regexp internal guard	proposed	regexp qoD 'avwI'
+regcomp	regexp compilation	proposed	regexp ghermeH mIw
+regcreset	regexp internal reset	proposed	regexp qoD cherqa'meH mIw
+repeat	repeat (x)	proposed	vangqa'meH mIw (x)
+reset	symbol reset	proposed	Degh cherqa'meH mIw
+right_shift	right bitshift (>>)	proposed	San'onmey nIHDaq vIHmoHmeH mIw (>>)
+rv2av	array dereference	proposed	vay'mey De' SIqwI' DoS naw'meH mIw
+rv2cv	subroutine dereference	proposed	nab De' SIqwI' DoS naw'meH mIw
+rv2gv	ref-to-glob cast	proposed	De' SIqwI'vo' glob chenmoHmeH mIw
+rv2hv	hash dereference	proposed	vay'pu' De' SIqwI' DoS naw'meH mIw
+rv2sv	scalar dereference	proposed	vay' De' SIqwI' DoS naw'meH mIw
+sassign	scalar assignment	proposed	vay' nobmeH mIw
+sbit_and	string bitwise and (&.)	proposed	De' mIr San'onmey qelbogh mIw (&.)
+sbit_or	string bitwise or (|.)	proposed	De' mIr San'onmey qelbogh mIw (|.)
+sbit_xor	string bitwise xor (^.)	proposed	De' mIr San'onmey qelbogh mIw (^.)
+schomp	scalar chomp	retain	vay' chomp
+schop	scalar chop	retain	vay' chop
+scmp	string comparison (cmp)	proposed	De' mIrmey DaymeH mIw (cmp)
+scomplement	string 1's complement (~)	proposed	De' mIr San'on yoymoHmeH mIw (~)
+scope	block	proposed	ngoq 'ay'
+seq	string eq	proposed	De' mIrmey DaymeH mIw (eq)
+sequ	undef-aware string eq	proposed	De' mIrmey DaymeH mIw (equ) (undef qellu')
+sge	string ge	proposed	De' mIrmey DaymeH mIw (ge)
+sgt	string gt	proposed	De' mIrmey DaymeH mIw (gt)
+sle	string le	proposed	De' mIrmey DaymeH mIw (le)
+slt	string lt	proposed	De' mIrmey DaymeH mIw (lt)
+smartmatch	smart match	proposed	smartmatch (~~)
+sne	string ne	proposed	De' mIrmey DaymeH mIw (ne)
+sneu	undef-aware string ne	proposed	De' mIrmey DaymeH mIw (neu) (undef qellu')
+srefgen	single ref constructor	proposed	wa' De' SIqwI' chenmoHwI'
+sselect	select system call	proposed	patvaD select rI'meH mIw
+stringify	string	proposed	De' mIr
+subst	substitution (s///)	proposed	De' mIr tammeH mIw (s///)
+substcont	substitution iterator	proposed	tammeH DuvwI'
+substr_left	substr left	proposed	substr poS
+subtract	subtraction (-)	proposed	boqHa'meH mIw (-)
+trans	transliteration (tr///)	proposed	ngutlhmey tammeH mIw (tr///)
+transr	transliteration (tr///)	proposed	ngutlhmey tammeH mIw (tr///)
+undef	undef operator	proposed	undef mIw
+unstack	iteration finalizer	proposed	gho mIw rInmoHwI'
+unweaken	reference unweaken	proposed	De' SIqwI' HoSmoHqa'meH mIw
+weaken	reference weaken	proposed	De' SIqwI' pujmoHmeH mIw
+xor	logical xor	proposed	meq mIw (xor)
+yield	yield values from a generator	proposed	lIngwI'vo' De' 'ay'mey nobmeH mIw (yield)
