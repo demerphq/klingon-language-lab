@@ -1,0 +1,86 @@
+id	case	status	proposal
+2155	array	proposed	%{aggregate_name} lo'taHvIS length() rItlu'. ("scalar(%{aggregate_name})" DaHech'a'?)
+2155	hash	proposed	%{aggregate_name} lo'taHvIS length() rItlu'. ("scalar(keys %{aggregate_name})" DaHech'a'?)
+2156	.	proposed	%%hash lo'taHvIS length() rItlu'. ("scalar(keys %%hash)" DaHech'a'?)
+2157	.	proposed	@array lo'taHvIS length() rItlu'. ("scalar(@array)" DaHech'a'?)
+2169	.	proposed	nab ghantoH 'ollaHpa' Perl, %{arg1}() rItlu'pu'.
+2194	.	proposed	muchmeH ghantoH — yapbe' Dochmey lunoblu'bogh.
+2198	.	proposed	dispatch-on 'ay' — jonmeH pong '%{arg1}' lulo' regex law'. ngoq Sep De' polmeH Daq lo' regex wa'DIch neH. pa' De' lujonbogh latlh tu'laHbe' vay'.
+2199	.	proposed	dispatch — SIrlop %{constant} lo'qa'lu'pu'mo' not Qapqa' ghantoH. cha'DIch: %{duplicate_file} tlhegh %{duplicate_line}, wa'DIch: %{first_file} tlhegh %{first_line}
+2247	.	proposed	alpha Seghmey — vector noblaHbe' vay'.
+2248	conversion	proposed	%{operation} — lughbe' mughmeH Degh "%{conversion}".
+2248	end_of_format	proposed	%{operation} — lughbe' mughmeH mIw. rIn De' mIr.
+2252	.	proposed	%{arg2} — '%{arg1}' tlha' nab ghantoH: %{arg3}
+2253	.	proposed	%{arg1} nab ghantoHDaq ']' tu'lu'be': %{arg2}
+2254	.	proposed	%{arg1} nab ghantoHDaq ngutlh tuchlu'bogh tu'lu': %{arg2}
+2255	.	proposed	%{arg1} nab ghantoHDaq '_' tlha' ngutlh tuchlu'bogh: %{arg2}
+2256	.	proposed	ghuH: ( ) Hutlhchugh "%{arg1}", Doch Delbogh ngu'laHchu'be' Perl.
+2257	.	proposed	regex — chaq $\\ De' chel 'e' Hechbe' ghunwI'.
+2258	.	proposed	\\%{arg1} DaqDaq $%{arg2} yIghItlh. qaq.
+2260	.	proposed	roDSer law' pab %{arg1} lo'laHbe' Perl.
+2261	.	proposed	"%{arg1}" DechmeH Deghmey tIlo'.
+2263	.	proposed	nab rItlu'DI' mIS Perl. CORE::%{arg1}() wIv. pong naQ yIlo' pagh & yIlo'.
+2264	.	proposed	chaq mu'mey chevmeH ',' lo' 'e' nIDlu'.
+2265	.	proposed	chaq qw() tetlhDaq QIjmeH mu'mey chel 'e' nIDlu'.
+2266	.	proposed	chaq qw() tetlhDaq logh chIm nungmeH \\ lo' 'e' nIDlu'.
+2267	.	proposed	';' tu'lu'be'law'.
+2268	.	proposed	Qugh: =~ DaqDaq !~ yIghItlh.
+2270	.	proposed	SImmeH ngoqDaq $%{arg2} 'oSmeH \\%{arg1} lo' net tuch.
+2271	.	proposed	%{arg1}%{arg2} nungnIS SImmeH Degh pagh ';'.
+2272	.	proposed	%{arg1} yajchu'be' Perl. SImmeH Degh %{arg2} wIv.
+2273	.	proposed	"%{arg1}" Dechbe' Deghmey. chaq tugh mu' le' moj.
+2274	.	proposed	package tu'lu'be'bogh SIq mu' mob "%{arg1}".
+2287	.	proposed	patlh Qagh — open %{arg1} DaqDaq open(%{arg2}) yIghItlh.
+2291	.	proposed	yoy %{arg1}= SImmeH Degh.
+2292	.	proposed	De' mIrDaq %{arg1} De' chel 'e' Hechbe'law' ghunwI'.
+2293	.	proposed	%{arg1} (...) — nab 'oH 'e' pIH Perl.
+2294	.	proposed	%{arg1}{%{arg2}%{arg3}} yajchu'be' Perl. %{arg4}%{arg5}%{arg6} wIv.
+2295	.	proposed	%{arg1}{%{arg2}} yajchu'be' Perl. %{arg3}%{arg4} wIv.
+2301	.	proposed	mI'Daq lughbe' _ Daq.
+2356	.	proposed	"\\c%{arg1}" DaqDaq "%{arg2}" neH yIghItlh. yajlaHchu' vay'.
+2363	.	proposed	vay' poQlu'DI', %%%{arg1}%{arg2}%{arg3}%{arg4} DaqDaq $%{arg5}%{arg6}%{arg7}%{arg8} ghItlhlu'chugh qaq.
+2364	.	proposed	vay' @%{arg1}%{arg2}%{arg3}%{arg4} DaqDaq $%{arg5}%{arg6}%{arg7}%{arg8} ghItlhlu'chugh qaq.
+2365	.	proposed	vay' poQlu'DI', %%%{arg1}%{arg2}%{arg3}%{arg4} DaqDaq $%{arg5}%{arg6}%{arg7}%{arg8} ghItlhlu'chugh qaq.
+2366	.	proposed	vay' @%{arg1}%{arg2}%{arg3}%{arg4} DaqDaq $%{arg5}%{arg6}%{arg7}%{arg8} ghItlhlu'chugh qaq.
+2442	.	proposed	dispatch chovwI'vaD SIrlopmey pagh ^ lo'bogh De' 'ay'mey neH nob net chaw'.
+2443	.	proposed	dispatch chovwI' — lughbe' Dochmey lunoblu'bogh mI'.
+2444	.	proposed	dispatch chovwI' — lughbe' Doch noblu'bogh.
+2445	.	proposed	dispatch chovwI' — Doch noblu'bogh lo'laHbe' Perl.
+2485	.	proposed	\\o{} — { } Hutlhlu'.
+2486	.	proposed	\\o{} — } tu'lu'be'.
+2487	.	proposed	chIm \\o{}.
+2488	.	proposed	chorgh mI' pat ngutlh 'oHbe'.
+2489	.	proposed	chIm \\x.
+2490	.	proposed	wa'maH jav mI' pat — cha' juSchugh ngutlh mI', \\x{...} yIlo'.
+2491	.	proposed	wa'maH jav mI' pat ngutlh 'oHbe'.
+2492	.	proposed	\\x{} — } tu'lu'be'.
+2493	.	proposed	chIm \\x{}.
+2494	.	proposed	wa'maH jav mI' pat ngutlh 'oHbe'.
+2495	.	proposed	"\\c" tlha'nIS ASCII ngutlh ghItlhlaHbogh vay'.
+2496	.	proposed	lughbe' "\\c{".
+2497	.	proposed	"\\c{" DaqDaq "%{control}" yIlo'.
+2498	.	proposed	notlh %{api}. rItlaHbe' Perl.
+2500	field/subroutine	proposed	"field" — nab %{name}vaD package pong lo' net tuch.
+2500	field/variable	proposed	"field" — De' polmeH Daq %{name}vaD package pong lo' net tuch.
+2500	my/subroutine	proposed	"my" — nab %{name}vaD package pong lo' net tuch.
+2500	my/variable	proposed	"my" — De' polmeH Daq %{name}vaD package pong lo' net tuch.
+2500	state/subroutine	proposed	"state" — nab %{name}vaD package pong lo' net tuch.
+2500	state/variable	proposed	"state" — De' polmeH Daq %{name}vaD package pong lo' net tuch.
+2502	.	proposed	  (chaq tlhegh %{line}Daq tagh %{open}%{close} De' mIr 'ej tlheghmey law' ngaSmo' rInbe')\n
+2511	array	proposed	SImmeH Degh pIH Perl. vay'mey tu'.
+2511	array_length	proposed	SImmeH Degh pIH Perl. vay'mey 'aDmeH mI' tu'.
+2511	backslash	proposed	SImmeH Degh pIH Perl. '\\' tu'.
+2511	backticks	proposed	SImmeH Degh pIH Perl. ` ` tu'.
+2511	bareword	proposed	SImmeH Degh pIH Perl. mu' mob tu'.
+2511	number	proposed	SImmeH Degh pIH Perl. mI' tu'.
+2511	scalar	proposed	SImmeH Degh pIH Perl. vay' tu'.
+2511	string	proposed	SImmeH Degh pIH Perl. De' mIr tu'.
+2605	.	proposed	\\w ngutlh 'oH \\x{%{codepoint}}'e', 'ach pongDaq lo' net tuch. Daq per <-- HERE: %{identifier_before}<-- HERE %{identifier_after}
+2606	.	proposed	mI' 'oHchugh De' polmeH Daq pong'e' 'ej wa' juSchugh ngutlh mI', '0' lo' net tuch taghmeH.
+2614	.	proposed	pab pojmeH Qagh
+2785	.	proposed	dispatch ghantoH — %{max} juS qoD patlh mI'.
+2787	.	proposed	%{name} maqmeH Seghmey DuD net tuch.
+2788	.	proposed	%{name} — wa' ngoq SepDaq Hoch nab Sar mIwmey DelnISlu'.
+2791	.	proposed	nab Sar %{name} — Qu' patlh ngoq 'ay' 'oHlaHbe'.
+2792	.	proposed	multi maqmeH sub pagh method lo'nISlu'. pong ghItlhnISlu' 'ej ghantoH tetlh DechnIS ( ).
+2794	.	proposed	wej rIn multi maqmeH mIw 'ach choHpu' pong %{name}.

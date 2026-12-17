@@ -72,7 +72,7 @@ SKIP: {
         my ($id, $case, $source, $original, $text) = split /\t/;
         $source =~ s/^Pack /pack / if $id == 1089;
         $source =~ s/language pack/language bundle/ if $id == 2745;
-        $source =~ s/multi-character/several characters/ if $id == 2603;
+        $source =~ s/multi-(character|line)/several $1s/ if $id == 2603 || $id == 2502;
         like $text, qr{\Qm/%{before} <-- HERE %{after}/\E}, "$id/$case marker"
             if index($source, 'm/%{before} <-- HERE %{after}/') >= 0;
         $source =~ s/^ =>accept_blessed /:accept_blessed / if $id == 2957;
