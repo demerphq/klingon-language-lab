@@ -1,0 +1,47 @@
+#!/usr/bin/env perl
+use v5.20;
+use warnings;
+use FindBin qw($Bin);
+use Encode qw(decode FB_CROAK);
+use open qw(:std :encoding(UTF-8));
+
+sub normalize {
+    my ($word) = @_;
+    $word =~ s/[\x{2018}\x{2019}\x{02bc}]/'/g;
+    return $word;
+}
+
+my %order;
+@order{qw(a b ch D e gh H I j l m n ng o p q Q r S t tlh u v w y ')} = 'A' .. 'Z';
+sub sort_key {
+    my $word = normalize(shift);
+    $word =~ s/(tlh|ch|gh|ng|.)/$order{$1} \/\/ $1/ge;
+    return $word;
+}
+
+my $mode = shift // '';
+die "Usage: $0 tlh WORD | en TEXT | list\n"
+    unless ($mode eq 'list' && !@ARGV)
+        || ($mode =~ /\A(?:tlh|en)\z/ && @ARGV);
+my $raw = join ' ', @ARGV;
+my $query = normalize(decode('UTF-8', $raw, FB_CROAK));
+my @matches;
+for my $file (qw(local.tsv boqwi.tsv)) {
+    my $path = "$Bin/../data/$file";
+    next if $file eq 'boqwi.tsv' && !-e $path;
+    open my $fh, '<', $path or die "$path: $!";
+    my $header = <$fh>;
+    die "$path: invalid header\n"
+        unless defined $header && $header eq "Klingon\tpart\tEnglish\tsource\n";
+    while (<$fh>) {
+        chomp;
+        my @fields = split /\t/, $_, -1;
+        die "$path line $.: expected four nonempty fields\n"
+            if @fields != 4 || grep { !/\S/ } @fields;
+        next if $mode eq 'tlh' && normalize($fields[0]) ne $query;
+        next if $mode eq 'en' && index(lc normalize($fields[2]), lc $query) < 0;
+        push @matches, [sort_key($fields[0]), $_];
+    }
+}
+say $_->[1] for sort { $a->[0] cmp $b->[0] } @matches;
+exit(@matches ? 0 : 1);

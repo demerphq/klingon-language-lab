@@ -1,0 +1,52 @@
+#!/usr/bin/env perl
+use v5.20;
+use warnings;
+use FindBin qw($Bin);
+use File::Temp;
+use File::Basename qw(basename);
+use XML::Parser;
+
+die "Usage: $0 mem-01-b.xml ...\n" unless @ARGV;
+my $dir = "$Bin/../data";
+my $out = File::Temp->new(DIR => $dir);
+binmode $out, ':encoding(UTF-8)';
+say $out "Klingon\tpart\tEnglish\tsource";
+my $count = 0;
+for my $path (@ARGV) {
+    my $name = basename($path);
+    my (%row, $column);
+    my $before = $count;
+    my $parser = XML::Parser->new(Handlers => {
+        Start => sub {
+            my ($parser, $tag, %attrs) = @_;
+            %row = () if $tag eq 'table';
+            $column = $attrs{name} if $tag eq 'column';
+        },
+        Char => sub {
+            $row{$column} .= $_[1] if defined $column;
+        },
+        End => sub {
+            my ($parser, $tag) = @_;
+            undef $column if $tag eq 'column';
+            return unless $tag eq 'table';
+            my @fields = map { $row{$_} // '' }
+                qw(entry_name part_of_speech definition source);
+            for (@fields) {
+                s/\s+/ /g;
+                s/^ | $//g;
+            }
+            die "$path: incomplete entry at line " . $parser->current_line . "\n"
+                if grep { !length } @fields[0..2];
+            $fields[3] = "boQwI' $name" . ($fields[3] ? " $fields[3]" : '');
+            say $out join "\t", @fields;
+            ++$count;
+        },
+    });
+    open my $fh, '<:raw', $path or die "$path: $!";
+    my $xml = do { local $/; <$fh> };
+    $parser->parse("<entries>$xml</entries>");
+    die "$path: no entries\n" if $count == $before;
+}
+close $out or die "$!";
+rename $out->filename, "$dir/boqwi.tsv" or die "$!";
+say "Imported $count entries";
