@@ -3,9 +3,53 @@ use warnings;
 use Test::More;
 use IPC::Open3;
 use Symbol qw(gensym);
+use Cwd qw(abs_path);
+use lib 'lib';
+use Klingon::Drafts;
 
 my $root = $ENV{XPERL_TLH_BUILD}
     or plan skip_all => 'set XPERL_TLH_BUILD to a build with both worksheets imported';
+$root = abs_path($root) or die "Cannot resolve XPERL_TLH_BUILD: $!";
+
+my $catalog = do "$root/diag_conf.pl" or die $@ || $!;
+my $words = do "$root/diag_op_conf.pl" or die $@ || $!;
+my $drafts = Klingon::Drafts::read_cases('research');
+
+sub check_cases {
+    my ($id, $node, @path) = @_;
+    if (ref $node) {
+        check_cases($id, $node->{$_}, @path, $_) for sort keys %$node;
+        return;
+    }
+    my $path = join('/', @path) || '.';
+    my $draft = delete $drafts->{$id}{$path};
+    return fail("missing diagnostic $id/$path") unless defined $node && $draft;
+    is $node, $draft->{text}, "imported diagnostic $id/$path";
+}
+
+my @diagnostics;
+for my $severity (values %{$catalog->{diagnostics}}) {
+    push @diagnostics, values %$_ for values %$severity;
+}
+for my $diag (sort { $a->{number} <=> $b->{number} } @diagnostics) {
+    next if $diag->{message}{dynamic};
+    my $id = $diag->{number};
+    check_cases($id, $diag->{message}{templates}{tlh});
+    is_deeply delete($drafts->{$id}), {}, "all cases present for $id";
+}
+is_deeply $drafts, {}, 'all diagnostic IDs present';
+
+open my $labels, '<:encoding(UTF-8)', 'research/operations.tsv' or die $!;
+scalar <$labels>;
+my %expected;
+while (<$labels>) {
+    chomp;
+    my ($code, $english, $status, $label) = split /\t/;
+    $expected{$code} = $label;
+}
+my $forms = $words->{languages}{tlh}{words};
+my %actual = map { $_ => $forms->{$_}{forms}{default} } keys %$forms;
+is_deeply \%actual, \%expected, 'all operation labels match the worksheet';
 
 sub render {
     my ($program, $fails) = @_;

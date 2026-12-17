@@ -1,5 +1,39 @@
 # Translating XPerl diagnostics into Klingon
 
+The worksheets cover all 1,749 static diagnostics in the source
+snapshot and all 209 operation labels. The 2,058 template cases
+include 28 retained translations. Four other diagnostics take their
+text from the caller. The proposals still need independent linguistic
+review.
+
+## Checking a translated build
+
+Use the original checkout for extraction and export. The source
+hashes change when XPerl imports a worksheet. To check a trusted
+build after importing both worksheets, run this from the dictionary
+directory.
+
+```sh
+XPERL_TLH_BUILD=../xperl prove -j4 t
+```
+
+The test reads the two Perl catalogues in that checkout and compares
+every Klingon template and operation label with the worksheets. It
+also runs the interpreter. For example, try this in the build tree.
+
+```sh
+PERL_DIAG_RENDER=tlh:legacy ./perl -Ilib -e 'use strict; $x + $y + + 1 1'
+```
+
+In 2440 the variable occurs twice, once in the error and once in
+the suggested declaration. Look for both `"$x"` and `"my $x"` on
+the first line and the corresponding pair for `$y` on the second.
+The operator hint quotes `1`. The source excerpt quotes `1 1`.
+
+The templates use ASCII punctuation because writing a typographic
+dash to byte-oriented standard error can itself produce a wide
+character warning. This leaves names supplied by the program alone.
+
 ## First case study
 
 What does a call supply too few of? In XPerl, the same diagnostic can
