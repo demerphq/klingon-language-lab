@@ -68,3 +68,25 @@ Turkish and Chinese use the negative. XPerl reports a match it
 cannot suspend. Retaining that restriction matters because it keeps
 the diagnostic from condemning every active match. The draft uses
 `lajlaHbe'bogh Perl` (which Perl cannot accept).
+
+## Tasks and deadlines
+
+In the [async drafts](diagnostics/async.tsv) the stream is a
+`ghoqchuy`, attested as a data stream or feed. We propose `De' 'och`
+for a channel. Keep the two separate. A stream may already have a
+reader or writer, whereas a channel can impose a limit on the bytes
+it accepts.
+
+French 2805 makes the role of the exception clear. A caller wants to
+resume execution with an exception. The German adjective could also
+mean extraordinary. In 2842 German distinguishes a run from a task,
+which the Chinese wording obscures. We keep `run` visible.
+
+XPerl's catalogue lists `pp_ctl.c` for several exceptions raised via
+a generic constructor. The conditions for 2865–2867 are in
+`lib/XPerl/Task.pm`. The return from `prepare_expiry` may be undef.
+Otherwise it must be a hash reference. Its keys must identify members
+of the current batch, and each replacement exception must be defined.
+Those checks motivate the name and the three separate failure messages.
+For 2862, `_with_progress` in `lib/XPerl/Async/IO.pm` checks the exact
+diagnostic code and rejects evidence that the exception was thrown.

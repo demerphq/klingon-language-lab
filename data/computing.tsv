@@ -21,3 +21,9 @@ ghu' DelmeH QIn	n	diagnostic (message describing a situation)	Proposed • XPerl
 nab nobmeH tetlh	n	subroutine signature	Proposed • XPerl 2166
 muchmeH ghantoH	n	format template	Proposed • XPerl 1082, 2742
 vangqa'meH mI'	n	repeat count	Proposed • XPerl 1133
+De' 'och	n	channel (conduit for data)	Proposed • XPerl 2827
+poH veH	n	deadline (time boundary)	Proposed • XPerl 2858
+wanI' pat	n	event backend	Proposed • XPerl 2863
+ngoq mughwI'	n	interpreter	Proposed • XPerl 2875
+ta SeHwI'	n	filehandle	Proposed • XPerl 2863
+Qu' nabwI'	n	task scheduler	Proposed • XPerl 2894
