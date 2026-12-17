@@ -66,7 +66,8 @@ for my $d (sort { $a->{number} <=> $b->{number} } @$catalog) {
     if (!@$en) { ++$dynamic; next }
     ++$static;
     my $tlh = Diag::Migration::template_cases($d, 'tlh');
-    my @target = @$tlh ? @$tlh : @$en;
+    my $expand = $id =~ /^(1635|1681|2088|2232|2325|2326|2618|2664)$/;
+    my @target = @$tlh && !$expand ? @$tlh : @$en;
     $total += @target;
     my $draft = delete $cases->{$id} or next;
     my @edited;
@@ -75,7 +76,7 @@ for my $d (sort { $a->{number} <=> $b->{number} } @$catalog) {
         my $new = delete $draft->{$path} or die "$id/$path has no decision\n";
         if ($new->{status} eq 'retain') {
             die "$id/$path does not match the retained text\n"
-                unless @$tlh && $row->{template} eq $new->{text};
+                unless !$expand && @$tlh && $row->{template} eq $new->{text};
             ++$retained;
         }
         push @edited, { %$row, template => $new->{text} };

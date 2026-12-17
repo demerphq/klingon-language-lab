@@ -36,6 +36,8 @@ id	case	status	proposal
 1513	.	proposed	unpack — lughbe' '%{arg2}' Segh.
 1515	.	proposed	pack — lughbe' '%{arg2}' Segh.
 1635	*	proposed	%{arg1} — %%n lo'meH Doch noblu'be'.
+1635	printf	proposed	printf — %%n lo'meH Doch noblu'be'.
+1635	sprintf	proposed	sprintf — %%n lo'meH Doch noblu'be'.
 1670	.	proposed	pack — %{arg1} HISmoHlaHbe' Perl.
 1723	.	proposed	printf — '%{format}' lo'lu'DI' %{value} muchlaHbe' Perl.
 1724	.	proposed	pack — '%{format}' lo'lu'DI' %{value} ngaSmoHlaHbe' Perl.

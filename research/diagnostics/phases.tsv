@@ -47,6 +47,8 @@ id	case	status	proposal
 2197	.	proposed	luj do "%{arg1}". DaH @INC tetlhDaq '.' tu'lu'be'. do "./%{arg2}" DaghItlh DaneH'a'?
 2231	.	proposed	Unicode DI'onmey SammeH Hoch 'oSbogh ngutlhmey luwaHlu'taH.
 2232	*	proposed	\\p{} pagh \\P{} — notlh '%{property}' lo'meH mIw. meq: %{detail}
+2232	line_break_values	proposed	\\p{} pagh \\P{} — notlh '%{property}' lo'meH mIw. DaH Line_Break De' lo'lu'. www.unicode.org/reports/tr14 yIlaD.
+2232	surrogate_line_break	proposed	\\p{} pagh \\P{} — notlh '%{property}' lo'meH mIw. lughchugh ghItlh, not surrogate tu'lu'. vaj tlhegh chevmeH surrogate lo' net chupbe'.
 2233	.	proposed	private_use waHlu'taH.
 2269	.	proposed	'!==' waHlu'taH.
 2276	.	proposed	__CLASS__ waHlu'taH.

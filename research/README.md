@@ -136,8 +136,10 @@ bin/export-xperl ~/git_tree/perldev/xperl > /tmp/perldiag_trans_tlh.json
 The exporter checks the hashes of both source catalogues and uses
 XPerl's own worksheet loader in memory. It writes JSON to standard
 output and coverage to standard error. It changes no XPerl files.
-The worksheet contains whole diagnostics, including every Klingon
-selector case. When no Klingon exists, start with the English paths.
+The worksheet contains whole diagnostics, normally using the existing
+Klingon selectors. For missing translations and the eight expansions
+listed in the exporter, use all the source paths. An English article
+change alone needs no additional Klingon case (1172 and 1206).
 Dynamic messages have no templates to translate.
 
 Add batches to `research/diagnostics/*.tsv` using the header in
@@ -203,3 +205,22 @@ In the [phase and feature notices](diagnostics/phases.tsv),
 what happens in the named Perl release. In the first the feature
 disappears. In the second the error stops execution. Pass-through
 messages such as 2437 only forward text supplied by their caller.
+
+## Handles and selector choices
+
+German describes the bit bucket in 1174 as a dummy output sink.
+`De' woDmeH He ngeb` gives its function, a simulated path for
+discarding data. The [I/O proposals](diagnostics/io.tsv) use
+`ta tetlh` for a directory and `patlh` for an I/O layer. These
+are proposed technical senses. In 2079 and 2080 the direction
+matters. A reopened output handle can now only be read, while
+STDIN can now only be written.
+
+In 2325 the original catch-all has a handle name even when the
+caller supplies none. The new cases separate named and unnamed
+handles, preserve parentheses on calls and distinguish a closed
+handle from one that has never been opened. In 2326 the second
+line asks specifically about testing a file in the operator cases.
+The one-byte cases in 2618 likewise need no count argument for
+the available byte. The worksheet can express all these distinctions
+using the source selectors.
