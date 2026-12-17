@@ -1,0 +1,77 @@
+id	case	status	proposal
+1025	.	proposed	${^ENCODING} DaH lo'laHbe' Perl.
+1074	.	proposed	lughbe' UTF-16 surrogate.
+1241	.	proposed	ngoq ta — %{encoding} lo'laHbe' Perl.
+1288	.	proposed	sv_cat_decode — lughbe' Doch noblu'bogh.
+1290	.	proposed	lughbe' UTF-8 ngutlh. mev Perl.
+1311	.	proposed	ngoq ta — UTF-32BE lo'laHbe' Perl.
+1312	.	proposed	ngoq ta — UTF-32LE lo'laHbe' Perl.
+1432	.	proposed	ngutlh mI' 0x%{code_point} lo' net tuch. 'aqroS 0x%{maximum}.
+1438	.	proposed	Constant(charnames) Sovbe' Perl.
+1652	.	proposed	Latin-1 De' HevtaHvIS ngoq pojwI', ngutlh ngaSbe'bogh Latin-1 chel 'e' nID.
+1669	.	proposed	chr %{arg1} — ngutlh chenmoHlaHbe' Perl.
+2191	.	proposed	chr — lughbe' mI' Dop (%{arg1}).
+2203	.	proposed	utf8 "\\x%{arg1}" rur pagh Unicode ngutlh.
+2235	.	proposed	Unicode DI'on ghaj ngutlh mI' 0x%{arg1} 'e' tu'lu', 'ach mI'vam ngaSbe' Unicode. chaq latlh patDaq Qapbe'.
+2309	.	proposed	%{operation} — lughbe' UTF-8 ngutlh. pay' rIn De' mIr.
+2310	.	proposed	lughbe' UTF-8 ngutlh. pay' rIn De' mIr.
+2311	none	proposed	lughbe' UTF-8 ngutlh %{bytes}. taghmeH Hut'on 0x%{start_byte} tlha' 0x%{unexpected_byte}. taHmeH Hut'on 'oHbe'. 2 poQlu'. 1 tu'lu'.
+2311	operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. taghmeH Hut'on 0x%{start_byte} tlha' 0x%{unexpected_byte}. taHmeH Hut'on 'oHbe'. 2 poQlu'. 1 tu'lu'.
+2314	.	proposed	UTF-16 surrogate U+%{arg2} HevDI' "%{arg1}", Doch Hevpu'bogh nobqa'.
+2315	.	proposed	ngutlh mI' 0x%{arg2} ngaSbe' Unicode. mI'vam HevDI' "%{arg1}", Doch Hevpu'bogh nobqa'.
+2321	.	proposed	UTF-8 — Unicode surrogate U+%{arg1} lo' net tuch.
+2350	.	proposed	0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr rar net tuch qawHaq ta SeHwI' lo'meH.\n
+2357	none	proposed	ngutlh mI' 0x%{arg1} ngaSbe' Unicode. Perl latlh mIw poQlu'mo', Hoch patDaq QaplaHbe'.
+2357	operation	proposed	%{operation} — ngutlh mI' 0x%{arg1} ngaSbe' Unicode. Perl latlh mIw poQlu'mo', Hoch patDaq QaplaHbe'.
+2358	none	proposed	ngutlh mI' 0x%{arg1} ngaSbe' Unicode. chaq latlh patDaq Qapbe'.
+2358	operation	proposed	%{operation} — ngutlh mI' 0x%{arg1} ngaSbe' Unicode. chaq latlh patDaq Qapbe'.
+2359	.	proposed	Unicode non-character U+%{arg1} — HochvaD De' ngeHmeH lo' net chupbe'.
+2360	.	retain	UTF-16 surrogate U+%{arg1}
+2462	.	retain	Qagh "%{error}"\n
+2463	.	proposed	Unicode DI'on Delbogh De' SamlaHbe' Perl.\n
+2464	.	proposed	 %{name} SachmoHlu'taHvIS
+2466	.	proposed	lughbe' lo'wI' DI'on pong.\n
+2467	.	proposed	"%{contents}" — lughbe' mI' veHmey.\n
+2468	.	proposed	Qob lo'wI' DI'on.\n
+2469	.	retain	 "%{name}"
+2470	.	proposed	"%{contents}" — tlhoy tIn ngutlh mI'.\n
+2471	.	proposed	Qob private-use choH.\n
+2472	.	proposed	lo'wI' DI'on — mevbe' nab. vangtaHvIS rItqa'lu'taH.\n
+2473	.	retain	 \\p{%{name}}
+2474	.	proposed	DI'on Del latlh Qu' 'e' loStaHvIS Perl, rIn poH chaw'lu'bogh.\n
+2475	.	proposed	lo'wI' DI'on pong Sovbe' Perl.\n
+2476	.	proposed	pagh tu' Unicode DI'on De' SammeH ghantoHHom:\n
+2477	.	proposed	rInbe' Unicode DI'on SammeH ghantoHHom.\n
+2478	.	proposed	regex — lughbe' Unicode DI'on Delbogh De'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2499	.	proposed	ngutlh mI' 0%{code_point} lo' net tuch. 'aqroS 0%{maximum}.
+2503	.	proposed	ngutlh pong '%{name}' Sovbe' Perl.
+2504	.	proposed	\\N{...} — lughbe' ngutlh. Daq per <-- HERE: %{context}
+2505	.	proposed	charnames — latlh pong DelmeH logh chIm tlha'laHbe' latlh logh chIm. Daq per <-- HERE: %{context}
+2507	.	proposed	UTF-8 lughbe' nob %{escape}. '%{value_prefix}' tlha'chu'.
+2508	.	proposed	regex — Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2509	.	proposed	ngutlh mI' 0x%{code_point} lo' net tuch. 'aqroS 0x%{maximum}.
+2510	.	proposed	regex — ngutlh mI' 0x%{code_point} lo' net tuch. 'aqroS 0x%{maximum}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2619	none	proposed	lughbe' UTF-8 ngutlh %{bytes}. taHmeH Hut'on 0x%{byte} nungbe' taghmeH Hut'on.
+2619	operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. taHmeH Hut'on 0x%{byte} nungbe' taghmeH Hut'on.
+2620	after_bytes/none	proposed	lughbe' UTF-8 ngutlh %{bytes}. 0x%{start_byte} lo'bogh %{available_bytes} Hut'on lugh tlha' 0x%{unexpected_byte}. taHmeH Hut'on 'oHbe'. %{expected_bytes} Hut'on poQlu'. lugh %{available_bytes} Hut'on wa'DIch.
+2620	after_bytes/operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. 0x%{start_byte} lo'bogh %{available_bytes} Hut'on lugh tlha' 0x%{unexpected_byte}. taHmeH Hut'on 'oHbe'. %{expected_bytes} Hut'on poQlu'. lugh %{available_bytes} Hut'on wa'DIch.
+2620	immediate/none	proposed	lughbe' UTF-8 ngutlh %{bytes}. taghmeH Hut'on 0x%{start_byte} tlha' 0x%{unexpected_byte}. taHmeH Hut'on 'oHbe'. %{expected_bytes} Hut'on poQlu'. lugh %{available_bytes} Hut'on wa'DIch.
+2620	immediate/operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. taghmeH Hut'on 0x%{start_byte} tlha' 0x%{unexpected_byte}. taHmeH Hut'on 'oHbe'. %{expected_bytes} Hut'on poQlu'. lugh %{available_bytes} Hut'on wa'DIch.
+2621	none	proposed	lughbe' UTF-8 ngutlh %{bytes}. "%{prefix}" lo'chugh UTF-8 mIr taghmeH, tlhoy tIq mIr. mIr wIl yIlo'.
+2621	operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. "%{prefix}" lo'chugh UTF-8 mIr taghmeH, tlhoy tIq mIr. mIr wIl yIlo'.
+2622	none	proposed	lughbe' UTF-8 ngutlh %{bytes}. tlhoy tIq mIr. %{codepoint} 'oSmeH %{canonical_bytes} yIlo'.
+2622	operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. tlhoy tIq mIr. %{codepoint} 'oSmeH %{canonical_bytes} yIlo'.
+2623	none	proposed	"%{prefix}" lo'chugh UTF-8 mIr taghmeH, Perl latlh mIw poQlu'. vaj Hoch patDaq QaplaHbe'.
+2623	operation	proposed	%{operation} — "%{prefix}" lo'chugh UTF-8 mIr taghmeH, Perl latlh mIw poQlu'. vaj Hoch patDaq QaplaHbe'.
+2624	none	proposed	"%{prefix}" lo'chugh UTF-8 mIr taghmeH, mI' ngaSbe'bogh Unicode 'oS. chaq latlh patDaq Qapbe'.
+2624	operation	proposed	%{operation} — "%{prefix}" lo'chugh UTF-8 mIr taghmeH, mI' ngaSbe'bogh Unicode 'oS. chaq latlh patDaq Qapbe'.
+2625	none	proposed	lughbe' UTF-8 ngutlh %{bytes}. 'aqroS juS mI'.
+2625	operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. 'aqroS juS mI'.
+2626	none	proposed	lughbe' UTF-8 ngutlh. chIm De' mIr.
+2626	operation	proposed	%{operation} — lughbe' UTF-8 ngutlh. chIm De' mIr.
+2627	none	proposed	Unicode non-character U+%{arg1} — HochvaD De' ngeHmeH lo' net chupbe'.
+2627	operation	proposed	%{operation} — Unicode non-character U+%{arg1} — HochvaD De' ngeHmeH lo' net chupbe'.
+2628	none	retain	UTF-16 surrogate U+%{arg1}
+2628	operation	proposed	%{operation} — UTF-16 surrogate U+%{arg1}
+2629	none	proposed	UTF-16 surrogate — "%{prefix}" lo'chugh UTF-8 mIr taghmeH, surrogate 'oS.
+2629	operation	proposed	%{operation} — UTF-16 surrogate — "%{prefix}" lo'chugh UTF-8 mIr taghmeH, surrogate 'oS.
