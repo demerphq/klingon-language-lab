@@ -1,0 +1,12 @@
+literal	kind	proposed_gloss	English	source
+pack	builtin	De' mIr chenmoH	build a string from a list using a template	pod/perlfunc.pod
+unpack	builtin	De' mIrvo' De' lel	extract values from a string using a template	pod/perlfunc.pod
+FETCHSIZE	method	ghu'lISmey togh	report the element count of a tied array	pod/perltie.pod
+export_lexically	builtin	pongmey chu' lIS	bind new names in the lexical scope being compiled	lib/builtin.pm
+rand_bytes()	call	Hut'onmey Haw tatlh	return a string of random bytes	lib/builtin.pm
+$/	special variable	ta chevmeH lo'lu'	input record separator	pod/perlvar.pod
+U0	format	UTF-8 Hut'onmey lo'	select UTF-8 byte mode in a pack or unpack template	pod/perlfunc.pod
+mod2fname	routine	bobcho' pongvo' ta pong chenmoH	derive an OS/2 filename from module name parts	os2/os2.c
+XSUB	term	XS nab	subroutine implemented through XS	dist/ExtUtils-ParseXS/lib/perlxs.pod
+RNG	abbreviation	mI' 'al lIngwI'	random number generator	lib/builtin.pm
+UTF-8	encoding	ngutlh ngoq	encoding of Unicode characters as bytes	pod/perlunicode.pod

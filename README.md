@@ -80,3 +80,8 @@ proposed senses separately from terminology used by
 The KLI letter codes in the local dictionary refer to sections of its
 [combined word list](https://www.kli.org/about-klingon/new-klingon-words/all/).
 See also the [qep'a' 26 notes on arithmetic](https://www.kli.org/about-klingon/new-language-information/qepa-chamah-javdich-new-words/).
+
+For a Perl spelling, use `bin/lookup perl pack` or `bin/lookup perl '$/'`.
+This prints an optional parenthesized explanation and its English sense.
+The [literal glossary](data/perl.tsv) preserves case and punctuation.
+The explanations are proposals and stay out of the diagnostic text.

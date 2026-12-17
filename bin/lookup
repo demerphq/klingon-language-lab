@@ -21,7 +21,19 @@ sub sort_key {
 
 my $computing = @ARGV && $ARGV[0] eq "--computing" ? shift : undef;
 my $mode = shift // '';
-die "Usage: $0 [--computing] tlh WORD | en TEXT | list\n"
+if ($mode eq 'perl' && @ARGV == 1) {
+    open my $fh, '<', "$Bin/../data/perl.tsv" or die $!;
+    scalar <$fh>;
+    while (<$fh>) {
+        chomp;
+        my ($name, $kind, $gloss, $meaning, $source) = split /\t/;
+        next unless $name eq $ARGV[0];
+        say "$name ($gloss)\t$kind\t$meaning\tProposed gloss \x{2022} $source";
+        exit 0;
+    }
+    exit 1;
+}
+die "Usage: $0 [--computing] tlh WORD | en TEXT | list | perl LITERAL\n"
     unless ($mode eq 'list' && !@ARGV)
         || ($mode =~ /\A(?:tlh|en)\z/ && @ARGV);
 my $raw = join ' ', @ARGV;
