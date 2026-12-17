@@ -225,3 +225,20 @@ line asks specifically about testing a file in the operator cases.
 The one-byte cases in 2618 likewise need no count argument for
 the available byte. The worksheet can express all these distinctions
 using the source selectors.
+
+## Numbers, storage and portability
+
+The boQwI' entries for `qovDa'` (qep'a' 28) and `mI' mob` supply
+the mathematical senses in 2302, 2303 and 1737. In particular
+`mob` describes parity here. The data structure uses of `Doj` and
+`tIrwI'` are proposals. In 2897 the heap compares keys. This is
+distinct from the memory pool that receives a block in 2382.
+
+Spanish and German both distinguish 2357 from 2358. For the first
+we state the dependency on a Perl extension. For the second,
+`chaq` leaves failure on another system uncertain. The UTF-8 cases
+also distinguish the byte that starts a sequence from the bytes
+that continue it. In 2619 the start byte is missing. In 2311 the
+start byte is present but the next byte cannot continue the sequence.
+
+Try the [reading exercise](review.md) before consulting the worksheet.

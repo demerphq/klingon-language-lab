@@ -27,3 +27,13 @@ wanI' pat	n	event backend	Proposed • XPerl 2863
 ngoq mughwI'	n	interpreter	Proposed • XPerl 2875
 ta SeHwI'	n	filehandle	Proposed • XPerl 2863
 Qu' nabwI'	n	task scheduler	Proposed • XPerl 2894
+Doj	n	heap data structure	Proposed • XPerl 2895–2905, from Doj (heap, qepHom'a' 2013)
+tIrwI'	n	stack of values	Proposed • XPerl 1227, from tIr (be stacked, qep'a' 26)
+ta tetlh	n	directory	Proposed • XPerl 1181, literally file list
+ta tetlh SeHwI'	n	directory handle	Proposed • XPerl 1695, 1696
+patlh	n	I/O layer	Proposed • XPerl 2180–2182, from patlh (layer, TKDA)
+Sep lISmeH De'	n	locale settings	Proposed • XPerl 2662, regional configuration data
+joqwI'	n	option flag	Proposed • XPerl 1671, figurative extension of flag
+taghmeH Hut'on	n	start byte	Proposed • XPerl 2311, 2619
+taHmeH Hut'on	n	continuation byte	Proposed • XPerl 2311, 2619
+Qu'	n	process or thread when the context identifies which	Proposed • XPerl 1761, 2343
