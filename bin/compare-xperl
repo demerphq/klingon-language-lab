@@ -7,8 +7,8 @@ use open ':std', ':encoding(UTF-8)';
 
 my $mode = shift // 'summary';
 my %want = map { $_ => 1 } @ARGV;
-die "Usage: $0 [summary|queue|terms|groups|show ID ...]\n"
-    unless $mode =~ /\A(?:summary|queue|terms|groups|show)\z/
+die "Usage: $0 [summary|queue|terms|groups|drafts|show ID ...]\n"
+    unless $mode =~ /\A(?:summary|queue|terms|groups|drafts|show)\z/
         && ($mode eq 'show' ? keys %want : !keys %want);
 my $file = "$Bin/../research/xperl.jsonl";
 open my $in, '<:raw', $file or die "$file: $! (run bin/extract-xperl first)\n";
@@ -37,6 +37,22 @@ sub cell {
     return $s;
 }
 
+my %draft;
+if ($mode eq 'drafts') {
+    for my $name (qw(arity data)) {
+        open my $fh, '<:encoding(UTF-8)', "$Bin/../research/$name.tsv" or die $!;
+        scalar <$fh>;
+        while (<$fh>) {
+            chomp;
+            my ($id, $case, $status, $text) = split /\t/, $_, -1;
+            die "$name.tsv line $.: invalid proposal\n"
+                unless $id =~ /^\d+$/ && length $case && $status eq 'proposed' && length $text;
+            die "Duplicate $id/$case\n" if exists $draft{"$id/$case"};
+            $draft{"$id/$case"} = $text;
+        }
+    }
+    say join "\t", qw(id case English XPerl proposed);
+}
 say join "\t", qw(id case status shared_words English Klingon) if $mode eq 'queue';
 while (<$in>) {
     my $d = decode_json($_);
@@ -64,6 +80,12 @@ while (<$in>) {
         my $row = $rows{$case};
         my ($en, $tlh) = @$row{qw(en tlh)};
         next unless defined $en || defined $tlh;
+        if ($mode eq 'drafts') {
+            my $text = delete $draft{"$id/$case"} // next;
+            die "$id/$case missing source\n" unless defined $en && defined $tlh;
+            say join "\t", $id, $case, map { cell($_) } $en, $tlh, $text;
+            next;
+        }
         my %english = defined $en ? tokens($en) : ();
         my $state = !defined $en ? 'tlh-only-path'
                   : !defined $tlh ? 'en-only-path'
@@ -97,6 +119,7 @@ while (<$in>) {
         }
     }
 }
+die "Unknown draft cases: " . join(' ', sort keys %draft) . "\n" if %draft;
 die "Unknown IDs: " . join(' ', sort keys %want) . "\n" if %want;
 if ($mode eq 'summary') {
     say "revision $source->{revision}";

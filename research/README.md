@@ -28,7 +28,7 @@ that the inserted text need not take a Klingon suffix.
 
 ### Proposed wording
 
-[Four draft templates](arity.tsv) use the same pair of predicates.
+[The draft templates](arity.tsv) use the same pair of predicates.
 For example, substituting `yield_from` gives
 
 | Draft | Literal reading |
@@ -55,10 +55,21 @@ zero, one and several supplied items. Can the reader tell whether to
 change the number of items or the contents of an item? Would the same
 phrase work for a subroutine call and an operator?
 
-Keep 2431 separate until the wording preserves the actual count and all
-three possible bounds. An actual count of two and an expected count of
+For 2431 the number in parentheses is the actual count. The exact
+case says how many are required. The other cases use the labels
+`rav` (minimum) and `'aqroS` (maximum), following the
+[KLI notes on ranges](https://www.kli.org/about-klingon/new-language-information/qepa-chamah-javdich-new-words/).
+An actual count of two and an expected count of
 three can mean either exactly three or at least three. Supplying four would
 fix only the latter case for a simple positional call.
+
+## Data and representation
+
+The [second study](data.md) covers references, values, strings and
+characters. Run `bin/compare-xperl drafts` for a tab-separated review
+of both studies with the English, current Klingon and proposed text.
+The report joins the exact stored paths, including literal wildcards.
+It leaves the source catalogue untouched.
 
 ## Corpus and method
 

@@ -35,31 +35,49 @@ like $summary, qr/^missing_language 1$/m, 'wildcard is not a missing language';
 like $summary, qr/^diagnostic.identical-other 1$/m, 'pure placeholder';
 like $summary, qr/^diagnostic.identical-words 1$/m, 'unchanged prose';
 
+my @literals;
+open my $glossary, '<:encoding(UTF-8)', 'data/perl.tsv' or die $!;
+scalar <$glossary>;
+while (<$glossary>) {
+    chomp;
+    my @columns = split /\t/;
+    is scalar @columns, 5, "gloss for $columns[0]";
+    push @literals, $columns[0];
+}
+my $literal = join '|', map { quotemeta } sort { length($b) <=> length($a) } @literals;
+sub protected {
+    my ($line) = @_;
+    return [sort ($line =~ /(%\{[^}]+\}|(?<!\w)(?:$literal)(?!\w))/g)];
+}
+is_deeply protected('unpack packDaq pack() $/'), [qw($/ pack unpack)], 'whole spellings only';
+is_deeply protected('FETCHSIZE %{a} %{a}'), ['%{a}', '%{a}', 'FETCHSIZE'], 'preserve repeats';
+
+for my $name (qw(arity data)) {
+    open my $fh, '>', "$tmp/research/$name.tsv" or die $!;
+    print $fh "id\tcase\tstatus\tproposal\n";
+    print $fh "1\ta/min\tproposed\t%{name} choH\n" if $name eq 'data';
+    close $fh or die $!;
+}
+like compare('drafts'), qr/^1\ta\/min\tMissing string %\{name\}\tstring Hutlh %\{name\}\t%\{name\} choH$/m,
+    'review nested case alongside its original';
+
 SKIP: {
     skip 'extract XPerl first', 1 unless -f 'research/xperl.jsonl';
-    open my $tsv, '<:encoding(UTF-8)', 'research/arity.tsv' or die $!;
-    scalar <$tsv>;
-    my %proposals;
-    while (<$tsv>) {
+    open my $rows, '-|', $^X, 'bin/compare-xperl', 'drafts' or die $!;
+    binmode $rows, ':encoding(UTF-8)';
+    scalar <$rows>;
+    while (<$rows>) {
         chomp;
-        my ($id, $case, $status, $text) = split /\t/;
-        $proposals{$id}{$case} = $text;
+        my ($id, $case, $source, $original, $text) = split /\t/;
+        is_deeply protected($text), protected($source), "$id/$case literals and placeholders";
+        next unless $id == 1404 || $id == 1405 || $id == 1500 || $id == 2431;
+        like $text, ($source =~ /^Too many/ ? qr/'Iq/ : qr/yapbe'/), "$id/$case direction";
+        next unless $id == 2431;
+        my $bound = $case =~ /minimum/ ? qr/rav %\{expected_count\}/
+                  : $case =~ /maximum/ ? qr/'aqroS %\{expected_count\}/
+                  : qr/%\{expected_count\} poQlu'/;
+        like $text, $bound, "$id/$case bound";
     }
-    open my $file, '<:raw', 'research/xperl.jsonl' or die $!;
-    while (<$file>) {
-        my $d = decode_json($_);
-        my $id = $d->{number} // next;
-        next unless exists $proposals{$id};
-        my $en = $d->{message}{templates}{en};
-        for my $case (keys %{$proposals{$id}}) {
-            my $source = $case eq '.' ? $en : $en->{$case};
-            my $text = $proposals{$id}{$case};
-            is_deeply([sort ($text =~ /%\{[^}]+\}/g)], [sort ($source =~ /%\{[^}]+\}/g)],
-                "$id/$case placeholders");
-            like $text, ($source =~ /^Too many/ ? qr/'Iq/ : qr/yapbe'/), "$id/$case direction";
-        }
-        delete $proposals{$id};
-    }
-    is_deeply \%proposals, {}, 'matched every proposed diagnostic';
+    ok close($rows), 'matched every proposed diagnostic';
 }
 done_testing;

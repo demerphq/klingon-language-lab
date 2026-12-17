@@ -10,3 +10,5 @@ mod2fname	routine	bobcho' pongvo' ta pong chenmoH	derive an OS/2 filename from m
 XSUB	term	XS nab	subroutine implemented through XS	dist/ExtUtils-ParseXS/lib/perlxs.pod
 RNG	abbreviation	mI' 'al lIngwI'	random number generator	lib/builtin.pm
 UTF-8	encoding	ngutlh ngoq	encoding of Unicode characters as bytes	pod/perlunicode.pod
+use source::encoding "ascii"	pragma	ASCII ngutlhmey neH chaw'	restrict source characters to ASCII	lib/source/encoding.pm
+vec	builtin	De' mIr 'ay' wIv	select a bit field from a string	pod/perlfunc.pod
