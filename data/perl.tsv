@@ -12,3 +12,11 @@ RNG	abbreviation	mI' 'al lIngwI'	random number generator	lib/builtin.pm
 UTF-8	encoding	ngutlh ngoq	encoding of Unicode characters as bytes	pod/perlunicode.pod
 use source::encoding "ascii"	pragma	ASCII ngutlhmey neH chaw'	restrict source characters to ASCII	lib/source/encoding.pm
 vec	builtin	De' mIr 'ay' wIv	select a bit field from a string	pod/perlfunc.pod
+step	method	DuvmoH	advance an iterator or generator	pod/perliterator.pod
+CONSTRUCT	method	Dol chenmoH	construct an instance	class.c
+:accept_blessed	attribute	De' SIqwI' le' laj	permit already blessed references	class.c
+(*ACCEPT)	regex verb	DaH laj	force a successful match	pod/perlre.pod
+$self	variable	method HevwI'	invocant in a method	pod/perlclass.pod
+$subject	variable	Dol nuDlu'bogh	name formerly used to infer predicate status	pod/perldispatchon.pod
+:predicate	attribute	chovwI' per	explicitly mark a dispatch predicate	pod/perldispatchon.pod
+multi	keyword	nab Sar wIv	select among alternative implementations	pod/perlmultitut.pod

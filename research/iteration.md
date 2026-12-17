@@ -1,0 +1,51 @@
+# Iteration, declarations and dispatch
+
+This [batch](diagnostics/iteration.tsv) covers 2942 through 2964.
+Nineteen entries had only an English template. The other four had
+Klingon drafts. Compare `bin/compare-xperl show 2947 2948 2949 2954`.
+
+## Iteration
+
+In `run.c`, the method `step` first drains the items left by an earlier
+call. At that point the iterator cannot accept additional input.
+This motivates `chuvtaH` (still left over) in 2946. An iterator that
+has failed is a separate case. French *reprendre*
+in 1053 and Chinese 恢复 both suggest checking whether
+a failed iterator can resume. XPerl's tests in `t/op/iterator_step.t`
+exercise these cases. We use `DuvwI'` (one that advances) and
+`lIngwI'` (producer) to distinguish iterators and generators.
+
+For 2947–2949 Chinese explicitly labels the failures as internal errors,
+while French preserves the panic label. We follow the existing Klingon
+`Qugh` for panic. `wa'chaw` has the tabular sense of table. In 2954
+French makes the missing observer explicit. `not ... vay'` expresses
+that no one ever noticed the failure.
+
+## Names that have to work in code
+
+The English for 2957 begins with ` =>accept_blessed`. The current
+XPerl binary prints that spelling for this input.
+
+```sh
+./perl -Ilib -e 'use feature "class"; no warnings "experimental::class"; class Twice :accept_blessed :accept_blessed {}'
+```
+
+The parser registers `accept_blessed` as a class attribute in `class.c`.
+The example in `t/class/constructor.t` uses the colon. We preserve
+`:accept_blessed` in 2955 and 2957–2959. The literal check corrects
+only that exact prefix in the English of 2957.
+
+In 2956, `sv_reftype_id(referent)` examines the target of the
+reference. `DoS` means target. In 2958 we try `class tuq`, literally
+a house or lineage of classes, for an inheritance hierarchy.
+
+For 2961 a script is a Unicode writing system. The related section of
+`pod/perlre.pod` illustrates this with Latin and Cyrillic. We use
+`ghItlhmeH Ho'DoS` for a writing system. `pIqaD` would narrow the
+sense to Klingon writing. Keep the two occurrences of the position
+marker so the reader can find the boundary in the pattern.
+
+For 2962 the name of the first parameter triggers the deprecated
+inference. The action is to declare the predicate explicitly. In 2963
+an earlier clause accepts everything. In 2964 the diagnostic identifies
+an earlier clause without asserting that it accepts every input.

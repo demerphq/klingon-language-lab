@@ -6,3 +6,9 @@ Hut'on mIr	n	byte string	Proposed • XPerl 1093, 1309
 ngutlh mIr	n	character string	Proposed • contrast with Hut'on mIr
 ngutlh mI'	n	character code (numeric code point)	Proposed • XPerl 1223, 1349
 nab	n	subroutine	yIghun • user-defined subroutines
+DuvwI'	n	iterator (thing that advances)	Proposed • XPerl 2944
+lIngwI'	n	generator (producer)	Proposed • XPerl 2945
+ngoq Sep	n	lexical scope (region of code)	Proposed • XPerl 2950
+DoS	n	referent (target of a reference)	Proposed • XPerl 2956
+nobmeH pong	n	formal parameter name	Proposed • XPerl 2962
+chovwI'	n	predicate (evaluator)	Proposed • XPerl 2962

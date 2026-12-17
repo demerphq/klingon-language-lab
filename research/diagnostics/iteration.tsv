@@ -1,0 +1,24 @@
+id	case	status	proposal
+2942	.	proposed	Qugh: muj regex UTF-8 Quv ngeqlu'bogh.
+2943	.	proposed	De' mIr choHlu'pu' pagh DaH 'oH naw'laH pagh. 'ay' jonlu'bogh laDlaH pagh.
+2944	.	proposed	lujpu' DuvwI'. DaH Duvqa'laHbe'.
+2945	.	proposed	step — DuvwI' pagh lIngwI' poQlu'.
+2946	.	proposed	step — chuvtaHmo' ghu'lISmey, latlh nob net chaw'be'.
+2947	.	proposed	Qugh: inthash Daq tetlh QIHlu'pu'.
+2948	.	proposed	Qugh: ghu'lISmey nuDtaHvIS vay', inthash wa'chaw choHlu'pu'.
+2949	.	proposed	Qugh: inthash wa'chaw tInmoHqa'laH pagh.
+2950	.	proposed	ngoq SepvaD multi maq net chaw'be'.
+2951	.	proposed	muj mu'mey Qur. Qurvam yIpab: [my|state|our] [async] [multi] sub|method NAME
+2952	.	proposed	package nab %{package_name} So' ngoq Sep nab &%{lexical_name}.
+2953	.	proposed	ngoq Sep nab &%{name} tu'lu'mo' package nab %{name} maq net chaw'be'. wa' pong yIchoH pagh "our sub %{name}" yIlo'.
+2954	.	proposed	lujpu' async Qu'. not wanI'vam tu' vay': %{failure}
+2955	.	proposed	CONSTRUCT — De' SIqwI'vaD bless lo'lu'pu'chugh, %{stash}Daq :accept_blessed poQlu'.
+2956	.	proposed	CONSTRUCT — %{stash}vaD %{expected} Segh DoS poQlu'. %{actual} Segh DoS noblu'.
+2957	.	proposed	wa' class Dellu'DI' wa'logh neH :accept_blessed maq net chaw'.
+2958	.	proposed	class tuqDaq meychuqbe' :accept_blessed DoS Seghmey.
+2959	.	proposed	:accept_blessed — DoS Segh %{type} Sovbe'lu'.
+2960	.	proposed	field — method HevwI'vaD neH $self pollu'.
+2961	.	proposed	regex — wa' ghItlhmeH Ho'DoS lo'bogh 'ay'Daq (*ACCEPT) lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2962	.	proposed	$subject 'oH %{name} nobmeH pong wa'DIch'e'. meqvammo' dispatch chovwI' DamoHlu'. notlh mIwvam. :predicate yIlo' 'ej nab yImaq.
+2963	.	proposed	tlhegh %{line} — Hoch laj 'ay'vetlh. vaj not dispatch 'ay'vam wIvlu'.
+2964	.	proposed	%{name} — tlhegh %{line}Daq 'ay' tu'lu'mo' not multi 'ay'vam wIvlu'.
