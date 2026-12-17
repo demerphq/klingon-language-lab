@@ -1,0 +1,48 @@
+id	case	status	proposal
+1019	.	proposed	-%{option} — Doch nobnISlu'bogh tu'lu'be'.
+1020	.	proposed	-I — ta tetlh pong noblu'be'.
+1105	.	proposed	Perl_hv_rand_set() rItpu' vay'. 'ach Perlvam chenmoHlu'DI', vay'pu' ngaQHa'moHwI'mey tlha'meH mIw wIvmeH mI' jan chellu'be'.
+1175	.	proposed	-%{option} joqwI' — ngoq bobcho' pong poQlu'.
+1176	.	proposed	-%{option} — ngoq noblu'be'.
+1177	.	proposed	PERL5OPT — joqwI' -%{option} lo' net tuch.
+1196	.	proposed	-mname tlha'laHbe' '%{arg1}'.
+1214	.	proposed	PERL_SIGNALS — "%{arg1}" lo' net tuch.
+1219	.	proposed	Unicode joqwI' ngutlh '%{arg1}' Sovbe' Perl.
+1221	.	proposed	joqwI' -%{arg1} Sovbe' Perl (-h Dalo'chugh joqwI'mey Dalo'laHbogh cha' Perl).
+1297	.	proposed	'ellu'bogh De'Daq Perl ngoq tu'lu'be'.\n
+1351	.	proposed	ngoq gherlu'taHvIS neH builtin::import rIt net chaw'.
+1355	.	proposed	ngoq gherlu'taHvIS neH export_lexically rIt net chaw'.
+1379	.	proposed	mIwvam ta'meH ngoq tu'lu'be': %{operation}
+1386	.	proposed	perl: ghuHmoHlu': '$ENV{PERL_HASH_SEED}'Daq wa'maH jav pat mI' Degh 'oHbe'bogh ngutlh tu'lu'. raS'IS 'ay' neH cherlu'.\n
+1444	.	proposed	Perlvam gherlu'DI' taint mIw chellu'be'. jIHajmo' -t pagh -T joqwI' vIlo'Qo'.
+1468	.	proposed	Perl 5.30 taghlu'DI' $%{arg2} lajbe'choH Perl.
+1484	.	proposed	#! tlheghDaq -%{arg2} DalaHbe' Perl.
+1485	.	proposed	joqwI' -%{arg2} Sovbe' Perl (-h Dalo'chugh joqwI'mey Dalo'laHbogh cha' Perl)
+1558	.	proposed	-C joqwI' — lughbe' mI' '%{arg2}'.\n
+1559	.	proposed	perl: ghuHmoHlu': Huj '$ENV{PERL_PERTURB_KEYS}' De': '%{arg2}'\n
+1601	.	proposed	lughbe' Segh vey %{sym}.
+1624	.	proposed	-%{arg2} joqwI' — lughbe' ngoq bobcho' pong %{arg1}. ':' mob ngaS.
+1638	.	proposed	"-%{option}" joqwI' lo'meH paSqu'.
+1641	.	proposed	Unicode joqwI' De' 'ay' %{arg1} Sovbe' Perl.
+1680	.	proposed	%{name} — builtin nab 'oH 'e' ghovbe' Perl.
+1722	.	proposed	builtin Segh vey "%{bundle}" lajbe' Perl %{version}.
+1824	malloc_options	proposed	#! tlheghDaq "-%{switch}" tu'lu'. $ENV{PERL_MALLOC_OPT} lo'lu'DI' ra'meH tlheghDaq lo'nISlu' je.
+1824	other	proposed	#! tlheghDaq "-%{switch}" tu'lu'. ra'meH tlheghDaq lo'nISlu' je.
+1892	.	proposed	lughbe' Segh mI' ghantoH. mI' 'oHbe'bogh De' ngaS.
+1893	.	proposed	lughbe' Segh mI' Dol.
+2372	.	proposed	Segh mI' De' mIr '%{arg1}'Daq lughbe'bogh De' tu'lu'. '%{arg2}' buSHa' Perl.
+2612	alpha_without_decimal	proposed	lughbe' Segh mI' ghantoH. alpha tu'lu' 'ach vI' tu'lu'be'.
+2612	component_too_long	proposed	lughbe' Segh mI' ghantoH. cha' vI'mey jojDaq qaSlaH wej mI' Degh 'ach qaSlaHbe' loS.
+2612	dotted_decimal_needs_v	proposed	lughbe' Segh mI' ghantoH. Segh mI' wavchugh vI'mey, 'v' 'oHnIS ngutlh wa'DIch'e'.
+2612	dotted_decimal_parts	proposed	lughbe' Segh mI' ghantoH. Segh mI' wavchugh vI'mey, rav wej 'ay' poQlu'.
+2612	fractional_part_required	proposed	lughbe' Segh mI' ghantoH. vI' tlha'nIS mI'.
+2612	leading_zero	proposed	lughbe' Segh mI' ghantoH. taghmeH 0 lo' net tuch.
+2612	misplaced_underscore	proposed	lughbe' Segh mI' ghantoH. Daq lughbe'Daq _ tu'lu'.
+2612	multiple_underscores	proposed	lughbe' Segh mI' ghantoH. wa' _ neH lo' net chaw'.
+2612	negative_version	proposed	lughbe' Segh mI' ghantoH. Dop Segh mI'.
+2612	non_numeric_data	proposed	lughbe' Segh mI' ghantoH. mI' 'oHbe'bogh De' ngaS.
+2612	trailing_decimal	proposed	lughbe' Segh mI' ghantoH. Qav vI'.
+2612	underscore_before_decimal	proposed	lughbe' Segh mI' ghantoH. vI' nung _.
+2612	underscore_not_allowed	proposed	lughbe' Segh mI' ghantoH. _ lo' net tuch.
+2612	version_required	proposed	lughbe' Segh mI' ghantoH. Segh mI' poQlu'.
+2612	zero_before_decimal	proposed	lughbe' Segh mI' ghantoH. vI' nungnIS 0.
