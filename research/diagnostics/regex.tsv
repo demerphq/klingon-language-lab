@@ -1,91 +1,91 @@
 id	case	status	proposal
-2523	.	proposed	regex — ( tlhejbogh ) tu'lu'be'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2524	.	proposed	regex — [ tlhejbogh ] tu'lu'be'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2525	.	proposed	regex — ) tlhejbogh ( tu'lu'be'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2526	generic_construct/argument	proposed	regex — rInbe' '(*...'vaD Doch noblu'bogh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2526	generic_construct/construct	proposed	regex — rInbe' '(*...' Qur. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2526	named_verb/argument	proposed	regex — rInbe' wot ghantoHvaD Doch noblu'bogh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2526	named_verb/construct	proposed	regex — rInbe' wot ghantoH. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2527	.	proposed	regex — 'Iq poSbogh '(' Deghmey. jaQqu' ghommey. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2528	generic_construct	proposed	regex — '(*...)' — '(' '*' je jojDaq pagh tu'nISlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2528	named_verb	proposed	regex — '(*VERB...)' — '(' '*' je jojDaq pagh tu'nISlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2529	.	proposed	regex — mu' ngutlh 'oHnIS ghom pong ngutlh wa'DIch'e'. mI' ngutlh 'oH net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2530	.	proposed	regex — pongvam ghajbogh ghom tu'lu'be'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2531	.	proposed	regex — '(?...)' — '(' '?' je jojDaq pagh tu'nISlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2532	named_capture	proposed	regex — rInbe' (?P<... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2532	named_recursion	proposed	regex — rInbe' (?P>... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2533	.	proposed	regex — rInbe' (?... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2534	.	proposed	regex — rInbe' (?&... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2535	.	proposed	regex — rInbe' (?%{sequence_opener}... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2536	.	proposed	regex — rInbe' (?(%{condition_opener}... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2537	.	proposed	regex — rInbe' (%{lookaround}... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2538	.	proposed	regex — ghomvam tu'lu'be' 'ach perlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2539	.	proposed	regex — lughbe' ghom per. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2540	.	proposed	regex — cha'logh "%{modifier}" lo' net chaw'. wejlogh lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2541	.	proposed	regex — cha'logh "%{modifier}" lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2542	.	proposed	regex — "%{first}" "%{second}" je lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2543	.	proposed	regex — "-" tlha' "%{modifier}" net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2544	.	proposed	regex — \\%{escape}{} — '}' Hutlh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2545	.	proposed	regex — chIm \\%{escape}{}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2546	.	proposed	regex — De' polmeH Daqvo' chellu'bogh ngutlh ghom Sachpu'bogh pIHlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2547	.	proposed	regex — '(?[ ])' qoDDaq naQbe' ngoq 'ay'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2548	.	proposed	regex — (?[...]) — pab Qagh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2549	.	proposed	regex — De' 'ay' nungnIS SImmeH Degh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2550	.	proposed	regex — cha' Doch poQbogh SImmeH Degh '%{operator}' pIHbe'lu'. nung pagh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2551	.	proposed	regex — ngutlhvam pIHbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2552	.	proposed	regex — (?[... — ']' pIHbe'lu'. 'oH tlha'be' ')'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2553	.	proposed	regex — ')' pIHbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2554	.	proposed	regex — '(' pIHbe'lu'. 'oH nungbe' SImmeH Degh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2555	.	proposed	regex — {,} qoDDaq lughbe' vangqa'meH mI'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2556	.	proposed	regex — {,} qoDDaq %{limit} juS vangqa'meH mI'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2557	.	proposed	regex — vangqa'meH mI' tlha' latlh vangqa'meH mI'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2558	.	proposed	regex — vangqa'meH mI' nung pagh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2559	.	proposed	regex — '(*%{verb}' rInmoHnIS ':'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2560	generic_construct	proposed	regex — '(*...)' Qur '%{verb}' Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2560	named_verb	proposed	regex — wot ghantoH '%{verb}' Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2561	.	proposed	regex — wot ghantoH '%{verb}'vaD Doch nobnISlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2562	.	proposed	regex — Unicode DI'on SammeH ghantoHHomDaq choHwI' '%{modifier}' lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2563	.	proposed	regex — (%{sequence}...) Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2564	.	proposed	regex — rInbe' %{sequence}... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2565	.	proposed	regex — naDev '{' lo' net tuch ('{' nungbe'chugh '\\'). Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2566	.	proposed	regex — chIm \\%{escape}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2567	.	proposed	regex — \\%{escape} tlha'nIS '{' pagh wa' ngutlh ghajbogh Unicode DI'on pong. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2568	.	proposed	regex — ghom perlu' 'ach ghom tu'lu'be' pagh wej SoQ. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2569	.	proposed	regex — rInbe' \\g... ghantoH. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2570	.	proposed	regex — rInbe' \\g{...} ghantoH. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2571	.	proposed	regex — ghom 0 per net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2572	.	proposed	regex — \\N{U+...} — lughbe' mI' (0–9, A–F). Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2573	.	proposed	regex — \\N{} — { } Hutlh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2574	.	proposed	regex — ngutlh ghomDaq ngutlh pong pernIS \\N: \\N{...} Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2575	.	proposed	regex — naDev wa' ngutlh neH 'oSnIS \\N{}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2576	.	proposed	regex — pagh ngutlh 'oS \\N{}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2577	.	proposed	regex — (?(DEFINE)....) — He pIm wIvmeH ngoq lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2578	.	proposed	regex — rInbe' He wIvmeH (?(condition)... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2579	.	proposed	regex — (?(condition)... — 'Iq Hemey. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2580	.	proposed	regex — He wIvmeH ghu' Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2581	.	proposed	regex — naQbe' (? Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2582	.	proposed	regex — He wIvmeH ghu' (?(...)) Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2583	.	proposed	regex — Unicode DI'on SammeH ghantoHHomDaq '%{operation}' lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2584	.	proposed	regex — lookahead/lookbehind — \\K lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2585	.	proposed	regex — DaH \\C lo'laHbe' Perl. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2586	.	proposed	regex — Unicode DI'on SammeH ghantoHHomDaq vangqa'meH '*' lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2587	.	proposed	regex — Unicode DI'on SammeH ghantoHHomDaq '\\%{escape_char}%{following_char}' lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2588	.	proposed	regex — [] — chuqna' 'oHbe' "%{range}"'e'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2589	.	proposed	regex — [] — lughbe' chuq "%{range}". Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2590	.	proposed	regex — /x lo'lu'DI' neH [] qoDDaq tlhegh choHbogh logh chIm ngutlh ghItlh net chaw'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2591	.	proposed	regex — wej mI' ngutlhmey neH lupoQlu' (0–7). Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2592	.	proposed	regex — ngutlh ghomDaq \\%{escape_char} Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2593	.	proposed	regex — ']' pIHlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2594	.	proposed	regex — ghantoHvam lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2597	.	proposed	regex — wej (?%{sequence_char}...) QapmoHlaH Perl. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2598	invalid_character	proposed	regex — \\w ngutlh 'oH \\x{%{codepoint}}'e' 'ach pongDaq lo' net tuch. Daq per <-- HERE: %{identifier_before}<-- HERE %{identifier_after} Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2598	too_long	proposed	regex — tIqqu' pong. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2599	.	proposed	regex — veH Segh '%{bound_type}' Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2600	complemented	proposed	regex — POSIX ngutlh ghom [:^%{class_name}:] Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2600	positive	proposed	regex — POSIX ngutlh ghom [:%{class_name}:] Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2601	.	proposed	regex — tuchDaq lo'lu'meH POSIX [%{delimiter} %{delimiter}] pollu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2602	.	proposed	regex — (?[...]) — wej Unicode De' mIr DI'onmey lo'laH Perl. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2603	.	proposed	regex — cha' ngutlh pagh latlh ngaSbogh mIr ngaSchugh ngutlh ghom, ghomvetlh yoymoH net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2523	.	proposed	regex - ( tlhejbogh ) tu'lu'be'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2524	.	proposed	regex - [ tlhejbogh ] tu'lu'be'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2525	.	proposed	regex - ) tlhejbogh ( tu'lu'be'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2526	generic_construct/argument	proposed	regex - rInbe' '(*...'vaD Doch noblu'bogh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2526	generic_construct/construct	proposed	regex - rInbe' '(*...' Qur. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2526	named_verb/argument	proposed	regex - rInbe' wot ghantoHvaD Doch noblu'bogh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2526	named_verb/construct	proposed	regex - rInbe' wot ghantoH. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2527	.	proposed	regex - 'Iq poSbogh '(' Deghmey. jaQqu' ghommey. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2528	generic_construct	proposed	regex - '(*...)' - '(' '*' je jojDaq pagh tu'nISlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2528	named_verb	proposed	regex - '(*VERB...)' - '(' '*' je jojDaq pagh tu'nISlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2529	.	proposed	regex - mu' ngutlh 'oHnIS ghom pong ngutlh wa'DIch'e'. mI' ngutlh 'oH net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2530	.	proposed	regex - pongvam ghajbogh ghom tu'lu'be'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2531	.	proposed	regex - '(?...)' - '(' '?' je jojDaq pagh tu'nISlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2532	named_capture	proposed	regex - rInbe' (?P<... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2532	named_recursion	proposed	regex - rInbe' (?P>... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2533	.	proposed	regex - rInbe' (?... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2534	.	proposed	regex - rInbe' (?&... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2535	.	proposed	regex - rInbe' (?%{sequence_opener}... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2536	.	proposed	regex - rInbe' (?(%{condition_opener}... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2537	.	proposed	regex - rInbe' (%{lookaround}... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2538	.	proposed	regex - ghomvam tu'lu'be' 'ach perlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2539	.	proposed	regex - lughbe' ghom per. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2540	.	proposed	regex - cha'logh "%{modifier}" lo' net chaw'. wejlogh lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2541	.	proposed	regex - cha'logh "%{modifier}" lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2542	.	proposed	regex - "%{first}" "%{second}" je lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2543	.	proposed	regex - "-" tlha' "%{modifier}" net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2544	.	proposed	regex - \\%{escape}{} - '}' Hutlh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2545	.	proposed	regex - chIm \\%{escape}{}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2546	.	proposed	regex - De' polmeH Daqvo' chellu'bogh ngutlh ghom Sachpu'bogh pIHlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2547	.	proposed	regex - '(?[ ])' qoDDaq naQbe' ngoq 'ay'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2548	.	proposed	regex - (?[...]) - pab Qagh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2549	.	proposed	regex - De' 'ay' nungnIS SImmeH Degh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2550	.	proposed	regex - cha' Doch poQbogh SImmeH Degh '%{operator}' pIHbe'lu'. nung pagh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2551	.	proposed	regex - ngutlhvam pIHbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2552	.	proposed	regex - (?[... - ']' pIHbe'lu'. 'oH tlha'be' ')'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2553	.	proposed	regex - ')' pIHbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2554	.	proposed	regex - '(' pIHbe'lu'. 'oH nungbe' SImmeH Degh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2555	.	proposed	regex - {,} qoDDaq lughbe' vangqa'meH mI'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2556	.	proposed	regex - {,} qoDDaq %{limit} juS vangqa'meH mI'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2557	.	proposed	regex - vangqa'meH mI' tlha' latlh vangqa'meH mI'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2558	.	proposed	regex - vangqa'meH mI' nung pagh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2559	.	proposed	regex - '(*%{verb}' rInmoHnIS ':'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2560	generic_construct	proposed	regex - '(*...)' Qur '%{verb}' Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2560	named_verb	proposed	regex - wot ghantoH '%{verb}' Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2561	.	proposed	regex - wot ghantoH '%{verb}'vaD Doch nobnISlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2562	.	proposed	regex - Unicode DI'on SammeH ghantoHHomDaq choHwI' '%{modifier}' lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2563	.	proposed	regex - (%{sequence}...) Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2564	.	proposed	regex - rInbe' %{sequence}... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2565	.	proposed	regex - naDev '{' lo' net tuch ('{' nungbe'chugh '\\'). Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2566	.	proposed	regex - chIm \\%{escape}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2567	.	proposed	regex - \\%{escape} tlha'nIS '{' pagh wa' ngutlh ghajbogh Unicode DI'on pong. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2568	.	proposed	regex - ghom perlu' 'ach ghom tu'lu'be' pagh wej SoQ. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2569	.	proposed	regex - rInbe' \\g... ghantoH. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2570	.	proposed	regex - rInbe' \\g{...} ghantoH. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2571	.	proposed	regex - ghom 0 per net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2572	.	proposed	regex - \\N{U+...} - lughbe' mI' (0-9, A-F). Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2573	.	proposed	regex - \\N{} - { } Hutlh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2574	.	proposed	regex - ngutlh ghomDaq ngutlh pong pernIS \\N: \\N{...} Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2575	.	proposed	regex - naDev wa' ngutlh neH 'oSnIS \\N{}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2576	.	proposed	regex - pagh ngutlh 'oS \\N{}. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2577	.	proposed	regex - (?(DEFINE)....) - He pIm wIvmeH ngoq lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2578	.	proposed	regex - rInbe' He wIvmeH (?(condition)... Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2579	.	proposed	regex - (?(condition)... - 'Iq Hemey. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2580	.	proposed	regex - He wIvmeH ghu' Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2581	.	proposed	regex - naQbe' (? Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2582	.	proposed	regex - He wIvmeH ghu' (?(...)) Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2583	.	proposed	regex - Unicode DI'on SammeH ghantoHHomDaq '%{operation}' lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2584	.	proposed	regex - lookahead/lookbehind - \\K lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2585	.	proposed	regex - DaH \\C lo'laHbe' Perl. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2586	.	proposed	regex - Unicode DI'on SammeH ghantoHHomDaq vangqa'meH '*' lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2587	.	proposed	regex - Unicode DI'on SammeH ghantoHHomDaq '\\%{escape_char}%{following_char}' lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2588	.	proposed	regex - [] - chuqna' 'oHbe' "%{range}"'e'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2589	.	proposed	regex - [] - lughbe' chuq "%{range}". Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2590	.	proposed	regex - /x lo'lu'DI' neH [] qoDDaq tlhegh choHbogh logh chIm ngutlh ghItlh net chaw'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2591	.	proposed	regex - wej mI' ngutlhmey neH lupoQlu' (0-7). Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2592	.	proposed	regex - ngutlh ghomDaq \\%{escape_char} Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2593	.	proposed	regex - ']' pIHlu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2594	.	proposed	regex - ghantoHvam lo' net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2597	.	proposed	regex - wej (?%{sequence_char}...) QapmoHlaH Perl. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2598	invalid_character	proposed	regex - \\w ngutlh 'oH \\x{%{codepoint}}'e' 'ach pongDaq lo' net tuch. Daq per <-- HERE: %{identifier_before}<-- HERE %{identifier_after} Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2598	too_long	proposed	regex - tIqqu' pong. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2599	.	proposed	regex - veH Segh '%{bound_type}' Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2600	complemented	proposed	regex - POSIX ngutlh ghom [:^%{class_name}:] Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2600	positive	proposed	regex - POSIX ngutlh ghom [:%{class_name}:] Sovbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2601	.	proposed	regex - tuchDaq lo'lu'meH POSIX [%{delimiter} %{delimiter}] pollu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2602	.	proposed	regex - (?[...]) - wej Unicode De' mIr DI'onmey lo'laH Perl. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2603	.	proposed	regex - cha' ngutlh pagh latlh ngaSbogh mIr ngaSchugh ngutlh ghom, ghomvetlh yoymoH net tuch. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
 2604	caret_before_colon	proposed	POSIX ngutlh ghom 'oHbe' 'e' pIH Perl. ':' tlha'nIS '^'.
 2604	missing_opening_bracket	proposed	POSIX ngutlh ghom 'oHbe' 'e' pIH Perl. '[' lo'lu'be' taghlu'DI'.
 2604	missing_opening_colon	proposed	POSIX ngutlh ghom 'oHbe' 'e' pIH Perl. ':' lo'nISlu' taghlu'DI'.

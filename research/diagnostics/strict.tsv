@@ -4,7 +4,7 @@ id	case	status	proposal
 1747	scalar	proposed	"strict refs" lo'lu'taHvIS SCALAR De' SIqwI' DalaHbe' mu' mob ("%{word}").
 2043	complete	proposed	"strict refs" lo'lu'taHvIS nab De' SIqwI' DalaHbe' De' mIr ("%{value}").
 2043	truncated	proposed	"strict refs" lo'lu'taHvIS nab De' SIqwI' DalaHbe' De' mIr ("%{value}"...).
-2245	.	proposed	%{arg1} — Doch nobnISlu'bogh tu'lu'be'.
+2245	.	proposed	%{arg1} - Doch nobnISlu'bogh tu'lu'be'.
 2307	complete	proposed	package %{package_name} lo'taHvIS, method %{method_name} rIt 'e' nIDlu' (%{argument_preview}). method tu'lu'be'. (chaq package DalI' 'e' DalIjpu'?)
 2307	truncated	proposed	package %{package_name} lo'taHvIS, method %{method_name} rIt 'e' nIDlu' (%{argument_preview} ...). method tu'lu'be'. (chaq package DalI' 'e' DalIjpu'?)
 2425	array/complete	proposed	"strict refs" lo'lu'taHvIS ARRAY De' SIqwI' DalaHbe' De' mIr ("%{value}").
@@ -15,7 +15,7 @@ id	case	status	proposal
 2425	scalar/truncated	proposed	"strict refs" lo'lu'taHvIS SCALAR De' SIqwI' DalaHbe' De' mIr ("%{value}"...).
 2425	symbol/complete	proposed	"strict refs" lo'lu'taHvIS Degh De' SIqwI' DalaHbe' De' mIr ("%{value}").
 2425	symbol/truncated	proposed	"strict refs" lo'lu'taHvIS Degh De' SIqwI' DalaHbe' De' mIr ("%{value}"...).
-2440	.	proposed	HochvaD Degh "%{var_name}" lo'meH package pong ghItlhnISlu' ("my %{var_name}" Damaq 'e' DalIj'a'?)
+2440	.	proposed	Degh "%{var_name}" lo'laHbogh Hoch Dalo'meH package pong DaghItlhnIS ("my %{var_name}" Damaq 'e' DalIj'a'?)
 2615	.	proposed	"strict subs" lo'lu'taHvIS mu' mob "%{word}" lo' net tuch.
 2631	*/parser	proposed	 %{file}, tlhegh %{line}.\n
 2631	*/source	proposed	 %{file}, tlhegh %{line}

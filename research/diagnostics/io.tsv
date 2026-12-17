@@ -3,36 +3,36 @@ id	case	status	proposal
 1011	.	proposed	Dop 'aDmeH mI'.
 1012	.	proposed	De' mIr HurDaq 'oH Daqvam'e'.
 1062	.	proposed	ta pong SuqmeH mIw Sovbe' Perl.
-1097	.	proposed	PerlIO_find_layer — vangtaHvIS nab, Perl_load_module rItqa'lu'.
+1097	.	proposed	PerlIO_find_layer - vangtaHvIS nab, Perl_load_module rItqa'lu'.
 1118	.	proposed	taw chIm mughlaHbe' Perl.
 1174	.	proposed	De' woDmeH He ngeb chenmoHlaHbe' Perl.
-1178	.	proposed	chdir — %{directory} ghoSlaHbe' Perl.
+1178	.	proposed	chdir - %{directory} ghoSlaHbe' Perl.
 1181	cwd_changed	proposed	%{path} choH rInmoHlaHbe' Perl. choHpu' DaH ta tetlh lo'lu'bogh.
 1181	work_file_missing	proposed	%{path} choH rInmoHlaHbe' Perl. vummeH ta tu'lu'be'. ta tetlh DachoHpu''a'?
 1182	.	proposed	%{original} pong choHlaHbe' Perl. pong chu' %{backup}. meq: %{error}. tavam juS Perl.
 1183	.	proposed	:utf8 ta SeHwI' lo'lu'DI', %{arg1}() lo' net tuch.
 1207	.	proposed	ta choHmeH vummeH ta %{arg1} SoQmoHlaHbe' Perl: %{arg2}
-1215	negative_integer	proposed	$/ — Dol mI' Dop SIqbogh De' SIqwI' cher net tuch.
-1215	zero	proposed	$/ — pagh SIqbogh De' SIqwI' cher net tuch.
-1224	.	proposed	get_layers — '%{arg1}' noblu'bogh Sovbe' Perl.
+1215	negative_integer	proposed	$/ - Dol mI' Dop SIqbogh De' SIqwI' cher net tuch.
+1215	zero	proposed	$/ - pagh SIqbogh De' SIqwI' cher net tuch.
+1224	.	proposed	get_layers - '%{arg1}' noblu'bogh Sovbe' Perl.
 1240	.	proposed	lo'meH mIw: class->find(name[,load])
-1295	.	proposed	open — 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
-1308	.	proposed	lstat() nungbogh stat — lstat 'oHbe'.
-1445	.	proposed	-l _ nungbogh stat — lstat 'oHbe'.
+1295	.	proposed	open - 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
+1308	.	proposed	lstat() nungbogh stat - lstat 'oHbe'.
+1445	.	proposed	-l _ nungbogh stat - lstat 'oHbe'.
 1451	.	proposed	perl ngoq ta "%{file}" poSmoHlaHbe' Perl: %{error}\n
-1460	.	proposed	open '%{arg2}&' — 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
-1461	.	proposed	open '>%{arg2}' — 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
-1462	.	proposed	open '<%{arg2}' — 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
+1460	.	proposed	open '%{arg2}&' - 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
+1461	.	proposed	open '>%{arg2}' - 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
+1462	.	proposed	open '<%{arg2}' - 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
 1463	.	proposed	%{arg2} choH rInmoHlaHbe' Perl. vummeH ta '%{arg3}' pong choHlaHbe'. pong chu' '%{arg4}'. meq: %{arg5}
-1472	.	proposed	$/ — Segh %{ref_type} De' SIqwI' cher net tuch.
-1489	.	proposed	PerlIO Hutlhbogh perl — "%{arg2}" lo'laHbe'.
-1490	.	proposed	open(,':%{arg2}') — 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
-1562	.	proposed	%{arg2} — vangtaHvIS nab, nabvetlh rItqa'lu'.
+1472	.	proposed	$/ - Segh %{ref_type} De' SIqwI' cher net tuch.
+1489	.	proposed	PerlIO Hutlhbogh perl - "%{arg2}" lo'laHbe'.
+1490	.	proposed	open(,':%{arg2}') - 'Iq Dochmey lunoblu'bogh. wa' neH chaw'lu'.
+1562	.	proposed	%{arg2} - vangtaHvIS nab, nabvetlh rItqa'lu'.
 1563	.	proposed	lo'meH mIw: Cygwin::%{arg2}(pathname, [absolute])
 1598	.	proposed	lughbe' ta SeHwI': %{newsv}
-1605	.	proposed	open() — mIw '%{arg1}' Sovbe' Perl.
+1605	.	proposed	open() - mIw '%{arg1}' Sovbe' Perl.
 1606	.	proposed	IO patlhmey (rurbogh '%{arg1}') lo'laHbe' Perl.
-1625	.	proposed	PerlIO patlh nab tetlh — %{arg1} Hut'on tu'lu'. %{arg2} pIH perl. rapbe'.
+1625	.	proposed	PerlIO patlh nab tetlh - %{arg1} Hut'on tu'lu'. %{arg2} pIH perl. rapbe'.
 1626	.	proposed	PerlIO patlh Dol (%{arg1}) mach law' Dol pIHbogh perlvam (%{arg2}) mach puS.
 1657	.	proposed	ta tetlh taw ngaDbe'. pay' choHpu' DaH ta tetlh lo'lu'bogh.
 1695	.	proposed	%{arg1} poSmoHlaHbe' Perl. ta tetlh SeHwI' 'oHtaHmo', ta SeHwI' mojlaHbe'.
@@ -45,28 +45,28 @@ id	case	status	proposal
 2061	.	proposed	ta SeHwI' lo'lu'DI' Qapbe' -T -B je.
 2062	.	proposed	ta tetlh nab "%{arg1}" rItlu'. patvamDaq Qapbe' nabvam.
 2075	.	proposed	De' SIqwI' poSmoHlaHbe' Perl.
-2076	.	proposed	open — De' 'och lo'meH ra'meH mu' Hutlhlu'.
+2076	.	proposed	open - De' 'och lo'meH ra'meH mu' Hutlhlu'.
 2077	.	proposed	cha' lurghmey ghajbogh De' 'och poSmoHlaHbe' Perl.
 2078	.	proposed	tlhegh chu' taghmeH ngutlh ngaS ta pong. Qapbe' %{arg1}.
 2079	.	proposed	ta SeHwI' STD%{arg1} poSmoHqa'lu'. DaH %{arg2} 'oH. laDmeH neH lo'lu'.
 2080	.	proposed	ta SeHwI' STDIN poSmoHqa'lu'. DaH %{arg1} 'oH. ghItlhmeH neH lo'lu'.
 2086	.	proposed	ghuH: ta SeHwI' %{arg1} SoQmoHchu'laHbe' Perl: %{arg2}
 2087	.	proposed	ghuH: ta SeHwI' SoQmoHchu'laHbe' Perl: %{arg1}
-2089	.	proposed	-l — ta SeHwI' %{arg1} lo'lu'.
-2090	.	proposed	-l — ta SeHwI' lo'lu'.
-2091	.	proposed	exec — "%{arg1}" chu'laHbe' Perl: %{arg2}
+2089	.	proposed	-l - ta SeHwI' %{arg1} lo'lu'.
+2090	.	proposed	-l - ta SeHwI' lo'lu'.
+2091	.	proposed	exec - "%{arg1}" chu'laHbe' Perl: %{arg2}
 2167	.	proposed	ghaytanHa' mu'tlheghvam ta' Perl.
 2168	.	proposed	\t(exec() DaghItlhDI' system() DaHech'a'?)\n
-2180	.	proposed	PerlIO patlh Delbogh %{arg4} — lughbe' chevmeH ngutlh %{arg1}%{arg2}%{arg3}.
-2181	.	proposed	PerlIO patlh "%{arg1}" — SoQbe' Dochmey lunoblu'bogh tetlh.
+2180	.	proposed	PerlIO patlh Delbogh %{arg4} - lughbe' chevmeH ngutlh %{arg1}%{arg2}%{arg3}.
+2181	.	proposed	PerlIO patlh "%{arg1}" - SoQbe' Dochmey lunoblu'bogh tetlh.
 2182	.	proposed	PerlIO patlh "%{arg1}" Sovbe' Perl.
 2183	.	proposed	De' 'ay' laD neH net chaw'. 'oH choH 'e' nIDlu'.
 2184	.	proposed	De' mIr HurDaq 'oH Daqvam'e'.
 2219	.	proposed	nav HeH juS ghItlh.
-2220	.	proposed	%{arg1}() — socket Quv 'ay' Qav teqlu'.
-2221	anonymous	proposed	lstat() — ta SeHwI' lo'lu'.
-2221	named	proposed	lstat() — ta SeHwI' %{handle_name} lo'lu'.
-2222	.	proposed	chdir() — ta SeHwI' %{arg1} poSmoHlu'pu'be'.
+2220	.	proposed	%{arg1}() - socket Quv 'ay' Qav teqlu'.
+2221	anonymous	proposed	lstat() - ta SeHwI' lo'lu'.
+2221	named	proposed	lstat() - ta SeHwI' %{handle_name} lo'lu'.
+2222	.	proposed	chdir() - ta SeHwI' %{arg1} poSmoHlu'pu'be'.
 2223	.	proposed	%{arg1}() nIDlu'. open() lo'taHvIS SeHwI' %{arg2} poSmoHlu'pu'.
 2224	.	proposed	%{arg1}() nIDlu'. lughbe' ta tetlh SeHwI' %{arg2}.
 2322	.	proposed	Qapbe' fork. 5 lup pIq nIDqa' Perl.
@@ -74,42 +74,42 @@ id	case	status	proposal
 2323	output	proposed	ghItlhmeH neH ta SeHwI' %{name} poSmoHlu'.
 2324	input	proposed	laDmeH neH ta SeHwI' poSmoHlu'.
 2324	output	proposed	ghItlhmeH neH ta SeHwI' poSmoHlu'.
-2325	closed/filehandle/named/call	proposed	%{operation}() — SoQmoHlu'pu'bogh ta SeHwI' %{handle_name} lo'lu'.
-2325	closed/filehandle/named/operator	proposed	%{operation} — SoQmoHlu'pu'bogh ta SeHwI' %{handle_name} lo'lu'.
-2325	closed/filehandle/unnamed/call	proposed	%{operation}() — SoQmoHlu'pu'bogh ta SeHwI' lo'lu'.
-2325	closed/filehandle/unnamed/operator	proposed	%{operation} — SoQmoHlu'pu'bogh ta SeHwI' lo'lu'.
-2325	closed/socket/named/call	proposed	%{operation}() — SoQmoHlu'pu'bogh socket %{handle_name} lo'lu'.
-2325	closed/socket/named/operator	proposed	%{operation} — SoQmoHlu'pu'bogh socket %{handle_name} lo'lu'.
-2325	closed/socket/unnamed/call	proposed	%{operation}() — SoQmoHlu'pu'bogh socket lo'lu'.
-2325	closed/socket/unnamed/operator	proposed	%{operation} — SoQmoHlu'pu'bogh socket lo'lu'.
-2325	unopened/filehandle/named/call	proposed	%{operation}() — poSmoHlu'pu'be'bogh ta SeHwI' %{handle_name} lo'lu'.
-2325	unopened/filehandle/named/operator	proposed	%{operation} — poSmoHlu'pu'be'bogh ta SeHwI' %{handle_name} lo'lu'.
-2325	unopened/filehandle/unnamed/call	proposed	%{operation}() — poSmoHlu'pu'be'bogh ta SeHwI' lo'lu'.
-2325	unopened/filehandle/unnamed/operator	proposed	%{operation} — poSmoHlu'pu'be'bogh ta SeHwI' lo'lu'.
-2325	unopened/socket/named/call	proposed	%{operation}() — poSmoHlu'pu'be'bogh socket %{handle_name} lo'lu'.
-2325	unopened/socket/named/operator	proposed	%{operation} — poSmoHlu'pu'be'bogh socket %{handle_name} lo'lu'.
-2325	unopened/socket/unnamed/call	proposed	%{operation}() — poSmoHlu'pu'be'bogh socket lo'lu'.
-2325	unopened/socket/unnamed/operator	proposed	%{operation} — poSmoHlu'pu'be'bogh socket lo'lu'.
+2325	closed/filehandle/named/call	proposed	%{operation}() - SoQmoHlu'pu'bogh ta SeHwI' %{handle_name} lo'lu'.
+2325	closed/filehandle/named/operator	proposed	%{operation} - SoQmoHlu'pu'bogh ta SeHwI' %{handle_name} lo'lu'.
+2325	closed/filehandle/unnamed/call	proposed	%{operation}() - SoQmoHlu'pu'bogh ta SeHwI' lo'lu'.
+2325	closed/filehandle/unnamed/operator	proposed	%{operation} - SoQmoHlu'pu'bogh ta SeHwI' lo'lu'.
+2325	closed/socket/named/call	proposed	%{operation}() - SoQmoHlu'pu'bogh socket %{handle_name} lo'lu'.
+2325	closed/socket/named/operator	proposed	%{operation} - SoQmoHlu'pu'bogh socket %{handle_name} lo'lu'.
+2325	closed/socket/unnamed/call	proposed	%{operation}() - SoQmoHlu'pu'bogh socket lo'lu'.
+2325	closed/socket/unnamed/operator	proposed	%{operation} - SoQmoHlu'pu'bogh socket lo'lu'.
+2325	unopened/filehandle/named/call	proposed	%{operation}() - poSmoHlu'pu'be'bogh ta SeHwI' %{handle_name} lo'lu'.
+2325	unopened/filehandle/named/operator	proposed	%{operation} - poSmoHlu'pu'be'bogh ta SeHwI' %{handle_name} lo'lu'.
+2325	unopened/filehandle/unnamed/call	proposed	%{operation}() - poSmoHlu'pu'be'bogh ta SeHwI' lo'lu'.
+2325	unopened/filehandle/unnamed/operator	proposed	%{operation} - poSmoHlu'pu'be'bogh ta SeHwI' lo'lu'.
+2325	unopened/socket/named/call	proposed	%{operation}() - poSmoHlu'pu'be'bogh socket %{handle_name} lo'lu'.
+2325	unopened/socket/named/operator	proposed	%{operation} - poSmoHlu'pu'be'bogh socket %{handle_name} lo'lu'.
+2325	unopened/socket/unnamed/call	proposed	%{operation}() - poSmoHlu'pu'be'bogh socket lo'lu'.
+2325	unopened/socket/unnamed/operator	proposed	%{operation} - poSmoHlu'pu'be'bogh socket lo'lu'.
 2326	named/call	proposed	\t(ta tetlh SeHwI' %{handle_name} Dalo'taHvIS %{operation}() Dalo' 'e' DanID'a'?)\n
 2326	named/operator	proposed	\t(ta tetlh SeHwI' %{handle_name} Dalo'taHvIS ta waHmeH %{operation} Dalo' 'e' DanID'a'?)\n
 2326	unnamed/call	proposed	\t(ta tetlh SeHwI' Dalo'taHvIS %{operation}() Dalo' 'e' DanID'a'?)\n
 2326	unnamed/operator	proposed	\t(ta tetlh SeHwI' Dalo'taHvIS ta waHmeH %{operation} Dalo' 'e' DanID'a'?)\n
-2327	.	proposed	spawn — "%{arg1}" chu'laHbe' Perl: %{arg2}
+2327	.	proposed	spawn - "%{arg1}" chu'laHbe' Perl: %{arg2}
 2328	.	proposed	PM Qu' taghlu': flag=%{arg1}, mytype=%{arg2}
 2329	.	proposed	Full Screen Qu' taghlu': flag=%{arg1}, mytype=%{arg2}
 2330	.	proposed	"%{arg1}" laDtaHvIS Qagh Perl: %{arg2}
-2331	.	proposed	"%{arg2}" — %{arg1} tlheghDaq 'Iq Dochmey lunoblu'bogh.
-2332	.	proposed	Qapbe' %{arg1}. ngoq ta `%{arg2}' — ARGV[0] 'oH `%{arg3}''e'.
-2333	.	proposed	Qapbe' %{arg1}. `%{arg2}' — ARGV[0] 'oH `%{arg3}''e'. (ta chu'laHbogh Perl neH nej. Sambe'.)
+2331	.	proposed	"%{arg2}" - %{arg1} tlheghDaq 'Iq Dochmey lunoblu'bogh.
+2332	.	proposed	Qapbe' %{arg1}. ngoq ta `%{arg2}' - ARGV[0] 'oH `%{arg3}''e'.
+2333	.	proposed	Qapbe' %{arg1}. `%{arg2}' - ARGV[0] 'oH `%{arg3}''e'. (ta chu'laHbogh Perl neH nej. Sambe'.)
 2334	.	proposed	Qapbe' %{arg1} "%{arg2}": %{arg3}\n
-2335	exec	proposed	exec — "%{target}" chu'laHbe' Perl: %{error}
-2335	spawn	proposed	spawn — "%{target}" chu'laHbe' Perl: %{error}
+2335	exec	proposed	exec - "%{target}" chu'laHbe' Perl: %{error}
+2335	spawn	proposed	spawn - "%{target}" chu'laHbe' Perl: %{error}
 2341	.	proposed	De' lI'lu'meH 'ej De' lablu'meH 'och poQlu'. VMSPIPE.COM SamlaHbe' Perl.
-2342	.	proposed	"%{arg1}" — De' 'och cherlaHbe' Perl: %{arg2}
-2343	.	proposed	waitpid — Qu' %{arg1} chenmoHbe'pu' Qu' %{arg2}.
-2344	.	proposed	exec — "%{arg1}" chu'laHbe' Perl: %{arg2}
+2342	.	proposed	"%{arg1}" - De' 'och cherlaHbe' Perl: %{arg2}
+2343	.	proposed	waitpid - Qu' %{arg1} chenmoHbe'pu' Qu' %{arg2}.
+2344	.	proposed	exec - "%{arg1}" chu'laHbe' Perl: %{arg2}
 2345	.	proposed	Qapbe' spawn: %{arg1}
-2368	.	proposed	%{arg2} — %{arg1} — lughbe' \\0: %{arg3}\\0%{arg4}
+2368	.	proposed	%{arg2} - %{arg1} - lughbe' \\0: %{arg3}\\0%{arg4}
 2616	.	proposed	'no feature "bareword_filehandles"' lo'lu'DI', mu' mob "%{filehandle}" lo' net tuch ta SeHwI' permeH.
 2671	.	proposed	ghuH: ta SeHwI' %{handle} SoQmoHchu'laHbe' Perl.\n
-2688	.	proposed	stdout — Hoch De' ghItlhlaHbe' Perl: %{error}\n
+2688	.	proposed	stdout - Hoch De' ghItlhlaHbe' Perl: %{error}\n

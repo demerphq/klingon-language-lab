@@ -1,22 +1,22 @@
 id	case	status	proposal
 1006	.	proposed	De' SIqwI' 'oHbe' De' 'ay''e' noblu'bogh.
-1015	.	proposed	unpack — lughbe' UTF-8 De' mIr.
-1016	.	proposed	pack — lughbe' UTF-8 De' mIr.
+1015	.	proposed	unpack - lughbe' UTF-8 De' mIr.
+1016	.	proposed	pack - lughbe' UTF-8 De' mIr.
 1065	.	proposed	mI' Dop tatlh FETCHSIZE.
 1081	.	proposed	nab De' SIqwI' 'oHbe'.
 1093	.	proposed	Hut'on mIr tatlhbe' RNG nobwI' rand_bytes().
 1094	.	proposed	Hut'onmey tatlh RNG nobwI' rand_bytes(). muj mI'chaj.
 1172	*	proposed	%{reference_type} De' SIqwI' 'oHbe' De' 'ay''e' noblu'bogh.
 1206	*	proposed	%{reference_type} De' SIqwI' poQ export_lexically.
-1210	.	proposed	unpack '%{arg1}' — lughbe' UTF-8 De' mIr.
-1223	.	proposed	%{arg1} — ngutlh mI' > 255.
+1210	.	proposed	unpack '%{arg1}' - lughbe' UTF-8 De' mIr.
+1223	.	proposed	%{arg1} - ngutlh mI' > 255.
 1266	.	proposed	De' SIqwI' poQ export_lexically.
 1298	.	proposed	XSUB De' SIqwI' 'oHbe'.
 1309	.	proposed	Hut'on mIrDaq U0 lo'lu'.
 1349	.	proposed	ngutlh mI' > 255.
-1350	.	proposed	$/ — ngutlh mI' > 255.
-1408	.	proposed	'use source::encoding "ascii"' — ASCII ngutlhmey neH lo' net chaw'. 0x%{character} lo' net chaw'be'.
-1642	.	proposed	vec — ngutlh mI' > 0xFF. ngutlh mIrvetlh lo' net chaw'be'.
-1917	.	proposed	mod2fname — De' SIqwI' 'oHbe' Doch'e' noblu'bogh.
-1918	.	proposed	mod2fname — vay'mey De' SIqwI' 'oHbe' Doch'e' noblu'bogh.
-1919	.	proposed	mod2fname — vay'mey chIm De' SIqwI' noblu'.
+1350	.	proposed	$/ - ngutlh mI' > 255.
+1408	.	proposed	'use source::encoding "ascii"' - ASCII ngutlhmey neH lo' net chaw'. 0x%{character} lo' net chaw'be'.
+1642	.	proposed	vec - ngutlh mI' > 0xFF. ngutlh mIrvetlh lo' net chaw'be'.
+1917	.	proposed	mod2fname - De' SIqwI' 'oHbe' Doch'e' noblu'bogh.
+1918	.	proposed	mod2fname - vay'mey De' SIqwI' 'oHbe' Doch'e' noblu'bogh.
+1919	.	proposed	mod2fname - vay'mey chIm De' SIqwI' noblu'.

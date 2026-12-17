@@ -1,55 +1,55 @@
 id	case	status	proposal
-1027	.	proposed	unpack — mI' Segh tlha'nIS '/'.
-1028	.	proposed	unpack — De' mIr HurDaq '@' tu'lu'.
-1029	.	proposed	unpack — 'P'vaD Hut'on mI' ghItlhnISlu'.
-1030	.	proposed	unpack — De' mIr HurDaq 'x' tu'lu'.
-1037	.	proposed	pack — '-' Degh Hutlhbogh Dol mI'mey neH HISmoHlaH Perl.
-1052	.	proposed	pack — mI'mey Dop HISmoHlaHbe' Perl.
-1060	.	proposed	unpack — length/code tlha' latlh mI'. wa'logh neH Hut'on mI' yIper.
+1027	.	proposed	unpack - mI' Segh tlha'nIS '/'.
+1028	.	proposed	unpack - De' mIr HurDaq '@' tu'lu'.
+1029	.	proposed	unpack - 'P'vaD Hut'on mI' ghItlhnISlu'.
+1030	.	proposed	unpack - De' mIr HurDaq 'x' tu'lu'.
+1037	.	proposed	pack - '-' Degh Hutlhbogh Dol mI'mey neH HISmoHlaH Perl.
+1052	.	proposed	pack - mI'mey Dop HISmoHlaHbe' Perl.
+1060	.	proposed	unpack - length/code tlha' latlh mI'. wa'logh neH Hut'on mI' yIper.
 1075	.	proposed	ghantoHDaq meychuqbe' [] pagh ().
-1079	.	proposed	unpack — Dop '/' mI'.
-1082	.	proposed	formline — chIm muchmeH ghantoH.
+1079	.	proposed	unpack - Dop '/' mI'.
+1082	.	proposed	formline - chIm muchmeH ghantoH.
 1083	.	proposed	tIqqu' mI' muchmeH mIw gher'ID.
 1089	.	proposed	tInqu' pack ghantoH Qur.
-1132	.	proposed	unpack — lojpu'DI' De' mIr length/code lo'lu'.
-1133	.	proposed	pack/unpack — tInqu' vangqa'meH mI'.
-1185	.	proposed	%{arg3} — %{arg2} Seghmey tlha'DI' neH '%{arg1}' lo' net chaw'.
-1187	.	proposed	%{arg1} — '/' tlha'bogh vangqa'meH mI' lo' net tuch.
-1197	.	proposed	%{arg2} — ghomvamDaq pIm Hut'onmey Qur. '%{arg1}' lo' net tuch.
-1198	.	proposed	%{arg2} — '%{arg1}' Segh tlha' '<' 'ej 'oH tlha' '>' 'e' chaw'be' Perl.
-1209	.	proposed	%{arg1} — muchmeH De' mIrDaq Dol mI' veH juSlu'pu'.
+1132	.	proposed	unpack - lojpu'DI' De' mIr length/code lo'lu'.
+1133	.	proposed	pack/unpack - tInqu' vangqa'meH mI'.
+1185	.	proposed	%{arg3} - %{arg2} Seghmey tlha'DI' neH '%{arg1}' lo' net chaw'.
+1187	.	proposed	%{arg1} - '/' tlha'bogh vangqa'meH mI' lo' net tuch.
+1197	.	proposed	%{arg2} - ghomvamDaq pIm Hut'onmey Qur. '%{arg1}' lo' net tuch.
+1198	.	proposed	%{arg2} - '%{arg1}' Segh tlha' '<' 'ej 'oH tlha' '>' 'e' chaw'be' Perl.
+1209	.	proposed	%{arg1} - muchmeH De' mIrDaq Dol mI' veH juSlu'pu'.
 1213	.	proposed	ghantoHDaq ghom rInmoHbogh '%{arg1}' tu'be'lu'.
-1242	.	proposed	pack — '%%' lo' net tuch.
-1243	.	proposed	unpack — De' mIr HurDaq 'X' tu'lu'.
-1260	.	proposed	va_list — sv_vcatpvfn() — wej Dochmey lunoblu'bogh Qur choHlaH Perl.
-1262	.	proposed	pack — '/' tlha'nIS ngoq. Dach.
-1263	.	proposed	unpack — '/' tlha'nIS ngoq. Dach.
-1313	.	proposed	unpack — rInbe' Dol mI' HIS.
-1450	.	proposed	pack — De' mIr HurDaq '%{character}' tu'lu'.
-1506	.	proposed	%{arg2} — [] qoDDaq chuq perlu'DI' '*' lo' net tuch.
-1507	.	proposed	%{arg3} — lughbe' '%{arg2}' Segh.
-1508	.	proposed	%{arg3} — [] qoDDaq chuq perlu'DI' '%{arg2}' lo' net tuch.
-1509	.	proposed	%{arg2} — De' mIr HurDaq 'X' tu'lu'.
-1510	.	proposed	%{arg2} — () ghom tagh mI'.
-1511	.	proposed	%{arg2} — jaQqu' () ghommey ngaSbogh ghommey.
-1512	.	proposed	%{arg2} — [] qoDDaq lughbe' Dol mI'.
-1513	.	proposed	unpack — lughbe' '%{arg2}' Segh.
-1515	.	proposed	pack — lughbe' '%{arg2}' Segh.
-1635	*	proposed	%{arg1} — %%n lo'meH Doch noblu'be'.
-1635	printf	proposed	printf — %%n lo'meH Doch noblu'be'.
-1635	sprintf	proposed	sprintf — %%n lo'meH Doch noblu'be'.
-1670	.	proposed	pack — %{arg1} HISmoHlaHbe' Perl.
-1723	.	proposed	printf — '%{format}' lo'lu'DI' %{value} muchlaHbe' Perl.
-1724	.	proposed	pack — '%{format}' lo'lu'DI' %{value} ngaSmoHlaHbe' Perl.
+1242	.	proposed	pack - '%%' lo' net tuch.
+1243	.	proposed	unpack - De' mIr HurDaq 'X' tu'lu'.
+1260	.	proposed	va_list - sv_vcatpvfn() - wej Dochmey lunoblu'bogh Qur choHlaH Perl.
+1262	.	proposed	pack - '/' tlha'nIS ngoq. Dach.
+1263	.	proposed	unpack - '/' tlha'nIS ngoq. Dach.
+1313	.	proposed	unpack - rInbe' Dol mI' HIS.
+1450	.	proposed	pack - De' mIr HurDaq '%{character}' tu'lu'.
+1506	.	proposed	%{arg2} - [] qoDDaq chuq perlu'DI' '*' lo' net tuch.
+1507	.	proposed	%{arg3} - lughbe' '%{arg2}' Segh.
+1508	.	proposed	%{arg3} - [] qoDDaq chuq perlu'DI' '%{arg2}' lo' net tuch.
+1509	.	proposed	%{arg2} - De' mIr HurDaq 'X' tu'lu'.
+1510	.	proposed	%{arg2} - () ghom tagh mI'.
+1511	.	proposed	%{arg2} - jaQqu' () ghommey ngaSbogh ghommey.
+1512	.	proposed	%{arg2} - [] qoDDaq lughbe' Dol mI'.
+1513	.	proposed	unpack - lughbe' '%{arg2}' Segh.
+1515	.	proposed	pack - lughbe' '%{arg2}' Segh.
+1635	*	proposed	%{arg1} - %%n lo'meH Doch noblu'be'.
+1635	printf	proposed	printf - %%n lo'meH Doch noblu'be'.
+1635	sprintf	proposed	sprintf - %%n lo'meH Doch noblu'be'.
+1670	.	proposed	pack - %{arg1} HISmoHlaHbe' Perl.
+1723	.	proposed	printf - '%{format}' lo'lu'DI' %{value} muchlaHbe' Perl.
+1724	.	proposed	pack - '%{format}' lo'lu'DI' %{value} ngaSmoHlaHbe' Perl.
 2054	.	proposed	format "%{arg1}" rI'lu'pu' 'ach tu'lu'be'.
 2055	.	proposed	nav nach format "%{arg1}" rI'lu'pu' 'ach tu'lu'be'.
-2207	.	proposed	unpack '%{arg1}' — veH juSpu' ngutlh mI'. mI'vamvaD wa' Hut'on neH pol Perl.
-2209	.	proposed	%{arg2} '%{arg1}' — veH juSpu' ngutlh mI'. mI'vamvaD wa' Hut'on neH pol Perl.
-2210	.	proposed	%{arg1} — lughbe' ',' Segh.
-2211	.	proposed	%{arg3} — '%{arg2}' tlha' '%{arg1}'. cha'logh choHmeH ngutlhvam ghItlhlu'.
-2212	.	proposed	pack 'c' — veH juSpu' ngutlh mI'. mI' chu': rav -128 'aqroS 127.
-2213	.	proposed	pack 'C' — veH juSpu' ngutlh mI'. mI'vamvaD wa' Hut'on neH pol Perl.
-2214	.	proposed	pack 'W' — veH juSpu' ngutlh mI'. mI'vamvaD wa' Hut'on neH pol Perl.
+2207	.	proposed	unpack '%{arg1}' - veH juSpu' ngutlh mI'. mI'vamvaD wa' Hut'on neH pol Perl.
+2209	.	proposed	%{arg2} '%{arg1}' - veH juSpu' ngutlh mI'. mI'vamvaD wa' Hut'on neH pol Perl.
+2210	.	proposed	%{arg1} - lughbe' ',' Segh.
+2211	.	proposed	%{arg3} - '%{arg2}' tlha' '%{arg1}'. cha'logh choHmeH ngutlhvam ghItlhlu'.
+2212	.	proposed	pack 'c' - veH juSpu' ngutlh mI'. mI' chu': rav -128 'aqroS 127.
+2213	.	proposed	pack 'C' - veH juSpu' ngutlh mI'. mI'vamvaD wa' Hut'on neH pol Perl.
+2214	.	proposed	pack 'W' - veH juSpu' ngutlh mI'. mI'vamvaD wa' Hut'on neH pol Perl.
 2215	.	proposed	De' 'ay' ru' Quv ngaSmoHmeH pack lo' 'e' nID vay'.
-2216	.	proposed	pack 'u' — tIqqu' tlhegh. 'aqroS 63.
+2216	.	proposed	pack 'u' - tIqqu' tlhegh. 'aqroS 63.
 2426	.	proposed	not rIn muchmeH tlhegh lo'qa'lu'bogh (~~, @# je).

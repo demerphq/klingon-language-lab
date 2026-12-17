@@ -15,30 +15,30 @@ id	case	status	proposal
 2818	.	proposed	qaStaHvIS %{operation}
 2819	.	proposed	gher'IDDaj lon Qu' lIngwI'.
 2820	.	proposed	Qu' lajQo'meH Qagh QIn poQlu'. undef 'oHlaHbe'.
-2821	.	proposed	XPerl::Task->deferred — tetlh poQnISlu'.
+2821	.	proposed	XPerl::Task->deferred - tetlh poQnISlu'.
 2822	.	retain	%{operation}: %{message} (libuv %{uv_name}, %{uv_status})
 2823	.	proposed	pat Qu' rInDI' %{uv_status} Qaylu' 'ach libuv Qagh De' tu'lu'be' (XPerl::Async::IO::UV yIchenmoHqa').
-2824	.	proposed	%{operation} — %{resource} 'aqroS %{limit} juSlu'pu' (DaH %{used} lo'lu', %{requested} tlhoblu').
+2824	.	proposed	%{operation} - %{resource} 'aqroS %{limit} juSlu'pu' (DaH %{used} lo'lu', %{requested} tlhoblu').
 2826	.	proposed	Qu' SeHbogh Perl gho HurDaq cede lo' net tuch. ngoqvam QapmoHbe' Qu' pagh pat nab rI'qa'lu'bogh qoDDaq Qap ngoqvam (sort ngoq 'ay' rur).
-2827	.	proposed	De' 'och — ghu'lISmey ngaSlaHbogh 'och mI' permeH Dol mI' poQlu'. rav 1.
+2827	.	proposed	De' 'och - ghu'lISmey ngaSlaHbogh 'och mI' permeH Dol mI' poQlu'. rav 1.
 2828	.	proposed	Qu' loSlu'taHvIS Dor poH.
-2829	.	proposed	Qu' loSmeH poH — mI' poQlu'. rav 0. Inf, -Inf, NaN ghap lo' net tuch.
-2830	.	proposed	De' 'och — %{limit_name} 'aqroS (%{limit}) juSlu'pu'.
+2829	.	proposed	Qu' loSmeH poH - mI' poQlu'. rav 0. Inf, -Inf, NaN ghap lo' net tuch.
+2830	.	proposed	De' 'och - %{limit_name} 'aqroS (%{limit}) juSlu'pu'.
 2831	.	proposed	lughbe' De' 'och DuH %{option}.
 2832	.	proposed	Hut'onmey toghbogh 'ochmeyvaD Hut'on mIrmey lupoQlu'.
 2833	.	proposed	QInmey tetlhvo' ghItlhmeH QapnIS run.
 2834	.	proposed	ghoqchuyvamvaD QInmey tetlhvo' ghItlhbogh jan tu'lu'pu'.
-2835	.	proposed	%{operation} — lughbe' DuH %{option}.
-2836	.	proposed	%{operation} — ghoqchuyvamvaD De' polbogh laDwI' tu'lu'pu'.
-2837	.	proposed	%{operation} — DaH De' pollu'bogh laDtaH latlh.
-2838	.	proposed	%{operation} — rInbe' De' 'ay'. 'ay' nung Hut'on mI'Daj.
-2839	.	proposed	%{operation} — chuq DelmeH Dol mI' poQlu'. rav 0.
-2840	.	proposed	%{operation} — chevmeH Hut'on mIr chImbe' poQlu'.
-2841	.	proposed	%{operation} — %{expected} Hut'on pIHlu' 'ach EOF SIchlu'DI' %{transferred} Hut'on neH Qaylu'pu'.
+2835	.	proposed	%{operation} - lughbe' DuH %{option}.
+2836	.	proposed	%{operation} - ghoqchuyvamvaD De' polbogh laDwI' tu'lu'pu'.
+2837	.	proposed	%{operation} - DaH De' pollu'bogh laDtaH latlh.
+2838	.	proposed	%{operation} - rInbe' De' 'ay'. 'ay' nung Hut'on mI'Daj.
+2839	.	proposed	%{operation} - chuq DelmeH Dol mI' poQlu'. rav 0.
+2840	.	proposed	%{operation} - chevmeH Hut'on mIr chImbe' poQlu'.
+2841	.	proposed	%{operation} - %{expected} Hut'on pIHlu' 'ach EOF SIchlu'DI' %{transferred} Hut'on neH Qaylu'pu'.
 2842	.	proposed	Qu' ghom chenmoHbogh run poQ Qu' ghom.
 2843	.	proposed	DaH jeSwI' chu' lajbe' Qu' ghom.
 2844	.	proposed	Qu' ghomvaD nab rI'qa'lu'meH ngoq De' SIqwI' poQlu'.
-2845	.	proposed	Qu' chu' chenmoHbogh Qu' ghom lIngwI' — Qu'vetlh tatlhnIS lIngwI'.
+2845	.	proposed	Qu' chu' chenmoHbogh Qu' ghom lIngwI' - Qu'vetlh tatlhnIS lIngwI'.
 2846	.	proposed	lughbe' async Say'moHmeH Sep DuH.
 2847	.	proposed	DaH vu'wI' lajbe' async Say'moHmeH Sep.
 2848	.	proposed	async Say'moHmeH SepvaD nab rI'qa'lu'meH ngoq De' SIqwI' poQlu'.
@@ -48,21 +48,21 @@ id	case	status	proposal
 2853	.	proposed	Qapbe'taH Qu' SeHwI'.
 2854	.	proposed	loSchuq Qu'mey. gho luchenmoH.
 2855	.	proposed	lIngwI' De' 'ay'mey nobmeH yield lo'laHbe' async Qu'.
-2856	.	proposed	Qu' mImmeH poH — rav 0.
+2856	.	proposed	Qu' mImmeH poH - rav 0.
 2857	.	proposed	wej rIn Qu'.
 2858	.	proposed	poH veH cherlu'taHvIS I/O qon net tuch.
 2859	.	proposed	poH veH cherlu'taHvIS I/O Dotlh nuD net tuch.
 2860	.	proposed	run SoQmoHlu'taHvIS I/O Dotlh nuD net tuch.
 2861	.	proposed	chabal poH veH cherlu'chugh, poH DorDI' Qagh ja'meH QIn poQlu'.
-2862	.	proposed	async I/O — ERROR_ASYNC_IO_TIMEOUT ghantoH pIHlu'. Qaylu'pu'bogh QIn lajbe' Perl.
+2862	.	proposed	async I/O - ERROR_ASYNC_IO_TIMEOUT ghantoH pIHlu'. Qaylu'pu'bogh QIn lajbe' Perl.
 2863	.	proposed	ta SeHwI'mey bejlaHbe' wanI' pat.
 2864	.	proposed	I/O chabalmey ngeHlaHbe' wanI' pat.
-2865	.	proposed	prepare_expiry — qa'meH vay'pu' De' SIqwI' pagh undef tatlhnIS.
-2866	.	proposed	prepare_expiry — DaH Dorbogh Qu'mey tetlhDaq qa'meH pervam tu'lu'be'.
-2867	.	proposed	prepare_expiry — qa'meH Qagh QIn poQlu'.
+2865	.	proposed	prepare_expiry - qa'meH vay'pu' De' SIqwI' pagh undef tatlhnIS.
+2866	.	proposed	prepare_expiry - DaH Dorbogh Qu'mey tetlhDaq qa'meH pervam tu'lu'be'.
+2867	.	proposed	prepare_expiry - qa'meH Qagh QIn poQlu'.
 2868	.	proposed	I/O pat wanI' '%{kind}' pIHbe'lu'.
 2869	.	proposed	wanI'mey bejtaHvIS wanI' pat, 'oH SoQmoHlu'.
-2870	.	proposed	run — XPerl::Task poQlu'.
+2870	.	proposed	run - XPerl::Task poQlu'.
 2871	.	proposed	qaStaHvIS run latlh run tagh net tuch.
 2872	.	proposed	runvam rInmoHlaHbogh Qu' Qaprup tu'lu'be'.
 2873	.	proposed	Perl SeghvamDaq libuv pat tu'lu'be'.
@@ -73,12 +73,12 @@ id	case	status	proposal
 2878	.	proposed	libuv pat ghaj latlh OS SIrgh.
 2879	.	proposed	mevchoH libuv pat toy'wI'.
 2880	.	proposed	libuv pat chenmoHlu'DI' 'ej QapmoHlu'DI' libuv 1.53.0 neH poQlu'.
-2881	.	proposed	libuv pat — lojpu' ngu'meH per Hoch.
+2881	.	proposed	libuv pat - lojpu' ngu'meH per Hoch.
 2882	.	proposed	lughbe' libuv mIw poH veH.
 2883	.	proposed	libuv pat mIw Sovbe'lu'.
-2884	.	proposed	libuv — chabal per pagh bejmeH per lo'qa'lu'.
+2884	.	proposed	libuv - chabal per pagh bejmeH per lo'qa'lu'.
 2885	.	proposed	bejmeH libuv ghItlhmeH chabal poQlu'.
-2886	.	proposed	loSmeH libuv mIw — 'aqroS 10ms.
+2886	.	proposed	loSmeH libuv mIw - 'aqroS 10ms.
 2887	.	proposed	lughbe' libuv wanI' loSmeH poH.
 2888	.	proposed	qaStaHvIS run libuv pat cherqa' net tuch.
 2889	.	proposed	ngIQtaH libuv pat gho: %{reason}

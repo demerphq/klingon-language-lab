@@ -1,25 +1,25 @@
 id	case	status	proposal
-1023	.	proposed	vay'pu' ngaQHa'moHwI' — 2**31 Hut'on tIn law' ngaQHa'moHwI' tIn puS net poQ.
+1023	.	proposed	vay'pu' ngaQHa'moHwI' - 2**31 Hut'on tIn law' ngaQHa'moHwI' tIn puS net poQ.
 1047	.	proposed	De' SIqwI' 'oHbe'chugh, HoSmoHqa'laHbe' Perl.
 1049	.	proposed	De' SIqwI' 'oHbe'chugh, pujmoHlaHbe' Perl.
 1059	.	proposed	De' SIqwI' nobbe' velqa' chenmoHmeH method.
-1084	.	proposed	export_lexically — mob ghu'lISmey mI'.
+1084	.	proposed	export_lexically - mob ghu'lISmey mI'.
 1087	.	proposed	overload lo'lu'DI', DoS naw'meH mIwvaD De' SIqwI' noblu'be'.
-1088	.	proposed	overload lo'bogh qr — REGEXP nobbe'.
+1088	.	proposed	overload lo'bogh qr - REGEXP nobbe'.
 1101	.	proposed	overload lo'be'bogh DolvaD smartmatch lo'lu'chugh, Dol qoD So'Ha'lu'.
 1201	.	proposed	%{arg1} SIqbogh De' SIqwI' typeglob mojmoHlaHbe' Perl.
 1257	.	proposed	tie lo'lu'pu'mo' @DB::args cherlaHbe' Perl.
-1435	handler_returned_undefined	proposed	SIrlop(%{constant}) — &{$^H{%{overload_type}}} rItlu'DI' undef noblu'.
-1435	overload_type_not_defined	proposed	SIrlop(%{constant}) — undef 'oH $^H{%{overload_type}}'e'.
+1435	handler_returned_undefined	proposed	SIrlop(%{constant}) - &{$^H{%{overload_type}}} rItlu'DI' undef noblu'.
+1435	overload_type_not_defined	proposed	SIrlop(%{constant}) - undef 'oH $^H{%{overload_type}}'e'.
 1435	unknown	proposed	SIrlop(%{constant}) Sovbe' Perl.
 1532	.	proposed	Hoch laghlu'taHvIS 0x%{arg2} laghmeH nab rItlaHbe' Perl.\n
-1538	.	proposed	%{arg3} — %{arg2} De' mIr mojmoHlaHbe' Perl.
-1589	binary/no_overloaded_magic/no_overloaded_magic	proposed	"%{operation}" — method tu'lu'be'.\n\tpoS Doch — overload mIw Hutlh.\n\tnIH Doch — overload mIw Hutlh.
-1589	binary/no_overloaded_magic/overloaded	proposed	"%{operation}" — method tu'lu'be'.\n\tpoS Doch — overload mIw Hutlh.\n\tnIH Doch — overload lo'bogh package %{right_package}Daq tu'lu'.
-1589	binary/overloaded/no_overloaded_magic	proposed	"%{operation}" — method tu'lu'be'.\n\tpoS Doch — overload lo'bogh package %{left_package}Daq tu'lu'.\n\tnIH Doch — overload mIw Hutlh.
-1589	binary/overloaded/overloaded	proposed	"%{operation}" — method tu'lu'be'.\n\tpoS Doch — overload lo'bogh package %{left_package}Daq tu'lu'.\n\tnIH Doch — overload lo'bogh package %{right_package}Daq tu'lu'.
-1589	unary/no_overloaded_magic/*	proposed	"%{operation}" — method tu'lu'be'. overload mIw Hutlh Doch noblu'bogh.
-1589	unary/overloaded/*	proposed	"%{operation}" — method tu'lu'be'. overload lo'bogh package %{left_package}Daq Doch noblu'bogh tu'lu'.
+1538	.	proposed	%{arg3} - %{arg2} De' mIr mojmoHlaHbe' Perl.
+1589	binary/no_overloaded_magic/no_overloaded_magic	proposed	"%{operation}" - method tu'lu'be'.\n\tpoS Doch - overload mIw Hutlh.\n\tnIH Doch - overload mIw Hutlh.
+1589	binary/no_overloaded_magic/overloaded	proposed	"%{operation}" - method tu'lu'be'.\n\tpoS Doch - overload mIw Hutlh.\n\tnIH Doch - overload lo'bogh package %{right_package}Daq tu'lu'.
+1589	binary/overloaded/no_overloaded_magic	proposed	"%{operation}" - method tu'lu'be'.\n\tpoS Doch - overload lo'bogh package %{left_package}Daq tu'lu'.\n\tnIH Doch - overload mIw Hutlh.
+1589	binary/overloaded/overloaded	proposed	"%{operation}" - method tu'lu'be'.\n\tpoS Doch - overload lo'bogh package %{left_package}Daq tu'lu'.\n\tnIH Doch - overload lo'bogh package %{right_package}Daq tu'lu'.
+1589	unary/no_overloaded_magic/*	proposed	"%{operation}" - method tu'lu'be'. overload mIw Hutlh Doch noblu'bogh.
+1589	unary/overloaded/*	proposed	"%{operation}" - method tu'lu'be'. overload lo'bogh package %{left_package}Daq Doch noblu'bogh tu'lu'.
 1755	array	proposed	ARRAY De' SIqwI' DalaHbe' undef.
 1755	filehandle	proposed	ta SeHwI' De' SIqwI' DalaHbe' undef.
 1755	hash	proposed	HASH De' SIqwI' DalaHbe' undef.
@@ -28,29 +28,29 @@ id	case	status	proposal
 1755	symbol	proposed	Degh De' SIqwI' DalaHbe' undef.
 1757	method_not_found	proposed	package "%{package}"Daq "%{operator}" qa'meH method "%{method_name}" SamlaHbe' Perl.
 1757	stub_found	proposed	package "%{package}"Daq "%{operator}" qa'meH method "%{method_name}" nejDI' Perl, nab maqlu'pu'bogh neH Sam. ngoq Hutlh.
-1801	.	proposed	vay'pu' vuSlu'pu'bogh — ngaQHa'moHwI' '%{key}' tuchlu'bogh naw' 'e' nIDlu'.
-1802	.	proposed	vay'pu' vuSlu'pu'bogh — ngaQHa'moHwI' '%{key}' tuchlu'bogh teq 'e' nIDlu'.
-1829	.	proposed	dispatch — 'Iq De' 'ay'mey jonlu'bogh.
-1861	.	proposed	dispatch ghantoH — DoS rItlaHbogh Perl tu'lu'be'.
+1801	.	proposed	vay'pu' vuSlu'pu'bogh - ngaQHa'moHwI' '%{key}' tuchlu'bogh naw' 'e' nIDlu'.
+1802	.	proposed	vay'pu' vuSlu'pu'bogh - ngaQHa'moHwI' '%{key}' tuchlu'bogh teq 'e' nIDlu'.
+1829	.	proposed	dispatch - 'Iq De' 'ay'mey jonlu'bogh.
+1861	.	proposed	dispatch ghantoH - DoS rItlaHbogh Perl tu'lu'be'.
 2074	.	proposed	vay'pu' field taghlu'DI' mob ghu'lISmey mI'.
 2110	.	proposed	vay'mey jonHa'lu'pu'bogh ghu'lISmey mI' cher 'e' nIDlu'.
-2112	.	proposed	substr — lvalue DameH De' SIqwI' lo' 'e' nIDlu'.
+2112	.	proposed	substr - lvalue DameH De' SIqwI' lo' 'e' nIDlu'.
 2185	.	proposed	'' pong lo'lu'chu' bless rItlu'DI' (package main pIH Perl).
 2186	.	proposed	SIrlop nab %{arg1} teqlu'.
-2189	.	proposed	srand() — De' SIqwI' noblu'. De' mIr mojmeH overload mIw Hutlh.
-2192	.	proposed	pong Hutlhbogh vay'pu' — mob ghu'lISmey mI'.
-2193	.	proposed	splice() — vay'mey veH juS Daq mI'.
+2189	.	proposed	srand() - De' SIqwI' noblu'. De' mIr mojmeH overload mIw Hutlh.
+2192	.	proposed	pong Hutlhbogh vay'pu' - mob ghu'lISmey mI'.
+2193	.	proposed	splice() - vay'mey veH juS Daq mI'.
 2204	.	proposed	vay'mey Daq mI' DameH De' SIqwI' "%{arg1}" lo'lu'.
 2239	.	proposed	typeglobvaD undef noblu'.
 2241	.	proposed	pujchoHpu' De' SIqwI'.
 2242	.	proposed	pujbe' De' SIqwI'.
 2424	.	proposed	GLOB De' SIqwI' 'oHbe'.
-2441	.	proposed	dispatch ghantoH — chovwI' 'oHbe' nab rItlu'bogh'e'.
+2441	.	proposed	dispatch ghantoH - chovwI' 'oHbe' nab rItlu'bogh'e'.
 2610	.	proposed	vay'pu'vaD De' noblu'DI' mob ghu'lISmey mI'.
 2611	.	proposed	mobHa'bogh mI' poQlu' tetlh ghu'lISmey toghlu'DI'. 'ach De' SIqwI' tu'lu'.
 2752	.	proposed	Dotlh ngo' De' SIqwI'mey ratlhtaH 'ach Heghpu' Dol chu'. DoS ngo'vaD bless lo'Ha'lu'pu'.
 2756	.	proposed	%{limit} veH lujuS vay'pu' ngaQHa'moHwI'mey.
-2789	method	proposed	multi method %{name} — pagh 'ay' wIvlaH Perl.
-2789	sub	proposed	multi sub %{name} — pagh 'ay' wIvlaH Perl.
+2789	method	proposed	multi method %{name} - pagh 'ay' wIvlaH Perl.
+2789	sub	proposed	multi sub %{name} - pagh 'ay' wIvlaH Perl.
 2793	method	proposed	naQbe' multi method %{name}.
 2793	sub	proposed	naQbe' multi sub %{name}.

@@ -1,9 +1,9 @@
 id	case	status	proposal
-1404	.	proposed	%{name} — yapbe' Dochmey lunoblu'bogh.
-1405	.	proposed	%{name} — 'Iq Dochmey lunoblu'bogh.
-1500	too_few	proposed	%{function} — yapbe' Dochmey lunoblu'bogh.
-1500	too_many	proposed	%{function} — 'Iq Dochmey lunoblu'bogh.
-2431	too_few/exact	proposed	nab '%{name}' — yapbe' Dochmey lunoblu'bogh (%{actual_count}). %{expected_count} poQlu'.
-2431	too_few/minimum	proposed	nab '%{name}' — yapbe' Dochmey lunoblu'bogh (%{actual_count}). rav %{expected_count}.
-2431	too_many/exact	proposed	nab '%{name}' — 'Iq Dochmey lunoblu'bogh (%{actual_count}). %{expected_count} poQlu'.
-2431	too_many/maximum	proposed	nab '%{name}' — 'Iq Dochmey lunoblu'bogh (%{actual_count}). 'aqroS %{expected_count}.
+1404	.	proposed	%{name} - yapbe' Dochmey lunoblu'bogh.
+1405	.	proposed	%{name} - 'Iq Dochmey lunoblu'bogh.
+1500	too_few	proposed	%{function} - yapbe' Dochmey lunoblu'bogh.
+1500	too_many	proposed	%{function} - 'Iq Dochmey lunoblu'bogh.
+2431	too_few/exact	proposed	nab '%{name}' - yapbe' Dochmey lunoblu'bogh (%{actual_count}). %{expected_count} poQlu'.
+2431	too_few/minimum	proposed	nab '%{name}' - yapbe' Dochmey lunoblu'bogh (%{actual_count}). rav %{expected_count}.
+2431	too_many/exact	proposed	nab '%{name}' - 'Iq Dochmey lunoblu'bogh (%{actual_count}). %{expected_count} poQlu'.
+2431	too_many/maximum	proposed	nab '%{name}' - 'Iq Dochmey lunoblu'bogh (%{actual_count}). 'aqroS %{expected_count}.

@@ -33,8 +33,8 @@ For example, substituting `yield_from` gives
 
 | Draft | Literal reading |
 | --- | --- |
-| `yield_from — yapbe' Dochmey lunoblu'bogh.` | The things supplied are insufficient. |
-| `yield_from — 'Iq Dochmey lunoblu'bogh.` | The things supplied are too numerous. |
+| `yield_from - yapbe' Dochmey lunoblu'bogh.` | The things supplied are insufficient. |
+| `yield_from - 'Iq Dochmey lunoblu'bogh.` | The things supplied are too numerous. |
 
 The verbs [yap](https://lists.kli.org/archives/list/tlhingan-hol%40lists.kli.org/thread/35TADKVVKHE5H3YFBJGROW2GP4THIMMV/)
 and ['Iq](https://lists.kli.org/archives/list/tlhingan-hol%40lists.kli.org/thread/CIRORBUYVVC7MP6R4KIFMBE5MV2IDD4S/)

@@ -11,14 +11,14 @@ are literal Perl names. We are particularly interested in whether
 the reader can recover the direction of an operation and distinguish
 a requirement from a warning.
 
-1. copy — yapbe' Dochmey lunoblu'bogh.
-2. copy — 'Iq Dochmey lunoblu'bogh.
-3. $/ — pagh SIqbogh De' SIqwI' cher net tuch.
+1. copy - yapbe' Dochmey lunoblu'bogh.
+2. copy - 'Iq Dochmey lunoblu'bogh.
+3. $/ - pagh SIqbogh De' SIqwI' cher net tuch.
 4. log.txt choH rInmoHlaHbe' Perl. vummeH ta tu'lu'be'. ta tetlh DachoHpu''a'?
 5. ta SeHwI' STDOUT poSmoHqa'lu'. DaH IN 'oH. laDmeH neH lo'lu'.
 6. ta SeHwI' STDIN poSmoHqa'lu'. DaH LOG 'oH. ghItlhmeH neH lo'lu'.
-7. read() — SoQmoHlu'pu'bogh ta SeHwI' LOG lo'lu'.
-8. read() — poSmoHlu'pu'be'bogh ta SeHwI' LOG lo'lu'.
+7. read() - SoQmoHlu'pu'bogh ta SeHwI' LOG lo'lu'.
+8. read() - poSmoHlu'pu'be'bogh ta SeHwI' LOG lo'lu'.
 9. lughbe' UTF-8 ngutlh C2 41. taghmeH Hut'on 0xC2 tlha' 0x41. taHmeH Hut'on 'oHbe'. 2 poQlu'. 1 tu'lu'.
 10. ngutlh mI' 0x110000 ngaSbe' Unicode. Perl latlh mIw poQlu'mo', Hoch patDaq QaplaHbe'.
 11. ngutlh mI' 0x110000 ngaSbe' Unicode. chaq latlh patDaq Qapbe'.

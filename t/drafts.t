@@ -24,4 +24,16 @@ like $@, qr/Duplicate 123/, 'one decision per case';
 batch('second', "123\tb\tunread\tother");
 eval { Klingon::Drafts::read_cases($tmp) };
 like $@, qr/invalid proposal/, 'unknown status';
+
+my $drafts = Klingon::Drafts::read_cases('research');
+my @wide;
+for my $id (sort keys %$drafts) {
+    for my $case (sort keys %{$drafts->{$id}}) {
+        push @wide, "$id/$case" if $drafts->{$id}{$case}{text} =~ /[^\x00-\x7f]/;
+    }
+}
+is_deeply \@wide, [], 'Klingon templates work on byte-oriented stderr';
+like $drafts->{2440}{'.'}{text}, qr/"%\{var_name\}".*"my %\{var_name\}"/,
+    'strict vars identifies the variable twice';
+like $drafts->{2268}{'.'}{text}, qr/!=~ .* !~/, 'mistyped and suggested operators';
 done_testing;

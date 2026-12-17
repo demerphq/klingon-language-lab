@@ -16,13 +16,13 @@ id	case	status	proposal
 2716	.	proposed	taghlaHbe'
 2717	.	proposed	mejpu'. ghIq loSlu'pu'
 2719	.	proposed	Qagh Da ghuH.
-2775	.	proposed	SipHash — Hut'on mIr nobnISlu'.
-2776	.	proposed	SipHash — vangqa'meH mI'meyvaD Dol mI'mey poQlu'. Dop net tuch.
-2777	.	proposed	SipHash — tlhoy tIn vangqa'meH mI'.
-2778	.	proposed	SipHash — 16 Hut'on neH ngaSnIS raS'IS.
-2779	.	proposed	Jump hash — HaySInmey toghmeH wa'maH pat Dol mI' poQlu'. 0 juSnIS.
-2780	.	proposed	Jump hash — 'Iq HaySInmey.
-2781	.	proposed	Jump hash — Hut'on mIr 'oHnIS De' mIr ngaQHa'moHwI''e'.
-2782	.	proposed	Jump hash — ngaQHa'moHwI'vaD wa'maH pat Dol mI' poQlu'. + pagh - lo' net tuch.
-2783	.	proposed	Jump hash — tlhoy tIn ngaQHa'moHwI'.
-2849	.	proposed	XPerl::JSON — %{option} lo'meH %{backend} poQlu'.
+2775	.	proposed	SipHash - Hut'on mIr nobnISlu'.
+2776	.	proposed	SipHash - vangqa'meH mI'meyvaD Dol mI'mey poQlu'. Dop net tuch.
+2777	.	proposed	SipHash - tlhoy tIn vangqa'meH mI'.
+2778	.	proposed	SipHash - 16 Hut'on neH ngaSnIS raS'IS.
+2779	.	proposed	Jump hash - HaySInmey toghmeH wa'maH pat Dol mI' poQlu'. 0 juSnIS.
+2780	.	proposed	Jump hash - 'Iq HaySInmey.
+2781	.	proposed	Jump hash - Hut'on mIr 'oHnIS De' mIr ngaQHa'moHwI''e'.
+2782	.	proposed	Jump hash - ngaQHa'moHwI'vaD wa'maH pat Dol mI' poQlu'. + pagh - lo' net tuch.
+2783	.	proposed	Jump hash - tlhoy tIn ngaQHa'moHwI'.
+2849	.	proposed	XPerl::JSON - %{option} lo'meH %{backend} poQlu'.

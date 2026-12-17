@@ -1,57 +1,57 @@
 id	case	status	proposal
-1031	.	proposed	msgsnd — tlhoy wIl Doch noblu'bogh.
+1031	.	proposed	msgsnd - tlhoy wIl Doch noblu'bogh.
 1043	.	proposed	joqwI'mey lo'lu'DI', QaplaHbe' waitpid.
-1044	.	proposed	kill — mI' 'oHnIS Qu' per'e'.
+1044	.	proposed	kill - mI' 'oHnIS Qu' per'e'.
 1125	.	proposed	Perl 5.30 taghlu'DI', dump() ghItlhmeH CORE::dump() ghItlhnISlu'.
 1126	.	proposed	exec? *Seghvetlh* De'wI' pat jIHbe'!
 1145	.	proposed	UTC pImmeH De' tu'lu'be'. UTC 'oH naDev poH'e' 'e' pIH Perl.
 1173	.	proposed	dump lo'laHbe' Perl.
-1179	.	proposed	exec — %{path} chu'laHbe' Perl.
+1179	.	proposed	exec - %{path} chu'laHbe' Perl.
 1180	.	proposed	Seghvam vangmeH nab tu'lu'be': %{hook}
 1192	.	proposed	Qapbe' fork: %{arg1}
 1249	.	proposed	SeHwI' lo'taHvIS Perl, ngoq bobcho' pong wIl SuqlaHbe'.
 1268	.	proposed	perl SeghvamDaq nab "%{function}" ta'meH ngoq tu'lu'be'.
 1285	.	proposed	QIn tetlh Hutlhlu'taHvIS Qorwagh jan ghu' Suqlu'chugh, PM ngaQmoHlu'.
-1300	.	proposed	OS2::pipe() — QIn 'och 'oHbe'chugh, QIn laDmeH mIw lo' net tuch.
-1301	.	proposed	OS2::pipe() — chIm 'och pong.
-1302	.	proposed	OS2::pipeCntl() — 'och 'oHbe'.
+1300	.	proposed	OS2::pipe() - QIn 'och 'oHbe'chugh, QIn laDmeH mIw lo' net tuch.
+1301	.	proposed	OS2::pipe() - chIm 'och pong.
+1302	.	proposed	OS2::pipeCntl() - 'och 'oHbe'.
 1352	.	proposed	effective gid lo'choHlaHbe' Perl.
 1353	.	proposed	effective uid lo'choHlaHbe' Perl.
 1356	.	proposed	effective gid lo' 'e' mevlaHbe' Perl.
 1357	.	proposed	effective uid lo' 'e' mevlaHbe' Perl.
 1381	.	proposed	lo'meH mIw: OS2::pipe(pszName, 'call', write [, timeout= 0xFFFFFFFF, buffsize = 8192])
 1384	.	proposed	CRTL environ laDlaHbe' Perl.\n
-1385	.	proposed	lo'wI' "%{name}" — UIC %{uic} nob getpwnam. lughbe'.
+1385	.	proposed	lo'wI' "%{name}" - UIC %{uic} nob getpwnam. lughbe'.
 1471	.	proposed	prctl() lo'taHvIS Perl, $0 cherlaHbe': %{arg2}
 1557	execute/unavailable	proposed	%{target} chu'laHbe' Perl.
 1557	find/dot_not_in_path	proposed	PATH lo'taHvIS Perl, %{target} SamlaHbe'. '.' ngaSbe' PATH.
 1557	find/ordinary	proposed	PATH lo'taHvIS Perl, %{target} SamlaHbe'.
-1565	.	proposed	OS2::SysInfoFor() — mI' %{arg2} pIHbe' Perl.
-1566	.	proposed	OS2::_headerInfo() — tInqu'ghachvam pIHbe' Perl: %{arg2}
-1567	.	proposed	OS2::mytype(which) — which=%{arg2} Sovbe' Perl.
-1568	.	proposed	OS2::pipe() — OpenMode lo'meH `%{arg2}' noblu'. Sovbe' Perl.
-1569	.	proposed	OS2::pipe() — connect lo'meH `%{arg2}' noblu'. Sovbe' Perl.
-1570	.	proposed	OS2::pipeCntl() — `%{arg2}' noblu'. Sovbe' Perl.
-1571	.	proposed	OS2::pipeCntl() — `%{arg2}' lo'meH wait De' noblu'be'.
+1565	.	proposed	OS2::SysInfoFor() - mI' %{arg2} pIHbe' Perl.
+1566	.	proposed	OS2::_headerInfo() - tInqu'ghachvam pIHbe' Perl: %{arg2}
+1567	.	proposed	OS2::mytype(which) - which=%{arg2} Sovbe' Perl.
+1568	.	proposed	OS2::pipe() - OpenMode lo'meH `%{arg2}' noblu'. Sovbe' Perl.
+1569	.	proposed	OS2::pipe() - connect lo'meH `%{arg2}' noblu'. Sovbe' Perl.
+1570	.	proposed	OS2::pipeCntl() - `%{arg2}' noblu'. Sovbe' Perl.
+1571	.	proposed	OS2::pipeCntl() - `%{arg2}' lo'meH wait De' noblu'be'.
 1572	.	proposed	SIG%{arg2}(%{arg3}) Hevmo' mev Perl.\n
-1659	.	proposed	%{arg2} — lughbe' Doch noblu'bogh 'aDmeH mI'. %{arg3} tu'lu'. %{arg4} poQlu'.
+1659	.	proposed	%{arg2} - lughbe' Doch noblu'bogh 'aDmeH mI'. %{arg3} tu'lu'. %{arg4} poQlu'.
 1660	.	proposed	'aqroS (%{arg2}) juS loStaHbogh rI'meH QIn mI'.
 1677	.	retain	OS2::_headerInfo(%{arg2},%{arg3},%{arg4},%{arg5}) Qagh: %{arg6}
-1678	.	proposed	OS2::pipe() — wait-for-connect — 'Iq Dochmey lunoblu'bogh: %{arg2}
-1679	.	proposed	OS2::pipe() — mI' %{arg2} lughbe'. -1 yIlo' pagh 1vo' 254Daq mI' yIwIv.
+1678	.	proposed	OS2::pipe() - wait-for-connect - 'Iq Dochmey lunoblu'bogh: %{arg2}
+1679	.	proposed	OS2::pipe() - mI' %{arg2} lughbe'. -1 yIlo' pagh 1vo' 254Daq mI' yIwIv.
 1689	.	proposed	rI'meH QIn pong "%{arg1}" ghovbe' Perl.
 1810	.	proposed	prime_env_itervaD QIn ngeHpu' Qu' %{process} Sovbe'lu'bogh: %{message}
 1886	.	proposed	fork() tu'lu'be'.
 1895	.	proposed	lo'meH mIw: Haiku::debug_printf($format,...)
 1896	.	proposed	lo'meH mIw: Haiku::debugger($format,...)
 1897	.	retain	%{arg1}: %{arg2}
-1899	.	proposed	join — Qu'vam loStaH vay'.
-1904	.	proposed	detach — Qu'vam loStaH vay'.
+1899	.	proposed	join - Qu'vam loStaH vay'.
+1904	.	proposed	detach - Qu'vam loStaH vay'.
 1907	.	proposed	ngoq bobcho' '%{arg1}' lI'taHvIS Perl, qaS Qagh: %{arg2}
-1908	.	proposed	DOS — Segh cherlaHbe' Perl.
+1908	.	proposed	DOS - Segh cherlaHbe' Perl.
 1910	.	proposed	PM tu'lu'be'law'. $ENV{PERL_ASIF_PM} tu'lu'be'chugh DLL %{arg1} lI'be' Perl.
 1911	.	proposed	OS/2 SeghvamDaq Qapbe' %{arg1}.%{arg2}.
-1914	.	proposed	DOS — file_type ta'meH ngoq tu'lu'be'.
+1914	.	proposed	DOS - file_type ta'meH ngoq tu'lu'be'.
 1915	.	proposed	Qagh maq DosAllocMem: %{arg1}
 1921	.	proposed	tlhoy tIq INSTALL_PREFIX: `%{arg1}'
 1922	.	proposed	%{arg1}: EXE/DLL pong pojlaHbe' Perl: '%{arg2}'
@@ -60,26 +60,26 @@ id	case	status	proposal
 1925	.	proposed	lughbe' PERLLIB_PREFIX.
 1926	.	proposed	lughbe' %{arg1}.
 1927	.	proposed	QIn tetlh tu'lu'be'.
-1928	.	proposed	QUIT — mevtaH...
+1928	.	proposed	QUIT - mevtaH...
 1930	.	proposed	Qapbe' DosError(%{arg1}): %{arg2}
-1932	.	proposed	OS2::Errors2Drive() — ngutlh 'oHbe' '%{arg1}''e' noblu'bogh.
+1932	.	proposed	OS2::Errors2Drive() - ngutlh 'oHbe' '%{arg1}''e' noblu'bogh.
 1933	.	proposed	Qapbe' DosSuppressPopUps(%{arg1}): %{arg2}
 1949	.	proposed	IV mojlaHbe' mI'.
-1970	.	proposed	perl:os2:pthread_key_create — yapbe' qawHaq.
-1971	.	proposed	%{arg2}, tlhegh %{arg3} — mevmoH VMS Qagh (status=%{arg1}).
+1970	.	proposed	perl:os2:pthread_key_create - yapbe' qawHaq.
+1971	.	proposed	%{arg2}, tlhegh %{arg3} - mevmoH VMS Qagh (status=%{arg1}).
 1973	.	proposed	%{arg1} ta'meH ngoq tu'lu'be'!\n
 1988	.	proposed	nab %{function} ta'meH ngoq tu'lu'be'.
 1995	.	proposed	tlhoy Hajlu'mo' crypt() ta'meH ngoq tu'lu'be'.
-2063	.	proposed	POSIX getpgrp — vay' nob net tuch.
-2064	.	proposed	setpgrp — vay' nob net tuch.
+2063	.	proposed	POSIX getpgrp - vay' nob net tuch.
+2064	.	proposed	setpgrp - vay' nob net tuch.
 2066	.	proposed	De'wI'vamDaq System V IPC ta'meH ngoq tu'lu'be'.
-2067	.	proposed	syscall — 'Iq Dochmey lunoblu'bogh.
-2068	.	proposed	syscall — yapbe' Dochmey lunoblu'bogh.
-2376	.	proposed	detach — taghlaHbe'pu' Qu'.
-2377	.	proposed	detach — Qu' chevlu'pu'.
+2067	.	proposed	syscall - 'Iq Dochmey lunoblu'bogh.
+2068	.	proposed	syscall - yapbe' Dochmey lunoblu'bogh.
+2376	.	proposed	detach - taghlaHbe'pu' Qu'.
+2377	.	proposed	detach - Qu' chevlu'pu'.
 2378	.	proposed	PM lo' 'e' mevDI' Perl, mIw %{arg1} pIHbe'.
 2379	.	proposed	Qapbe' DevCloseDC(): %{arg1}
-2380	.	proposed	ngoq bobcho' `%{arg1}' — SeHwI' %{arg2} lo'taHvIS Perl, DLL pong SamlaHbe', rc=%{arg3}=%{arg4}
+2380	.	proposed	ngoq bobcho' `%{arg1}' - SeHwI' %{arg2} lo'taHvIS Perl, DLL pong SamlaHbe', rc=%{arg3}=%{arg4}
 2381	.	proposed	DLL `%{arg1}' lI'laHbe' Perl. chaq QaghmoH ngoq bobcho' `%{arg2}'.
 2423	.	proposed	patvamDaq %%ENVvaD tetlh noblaHbe' Perl.
 2427	.	proposed	setreuid tu'lu'be'.
@@ -92,11 +92,11 @@ id	case	status	proposal
 2685	.	retain	ghuH: DosSetExceptionHandler rc=%{status}=%{status_hex}\n
 2687	.	proposed	BEGIN/ENDLIBPATH cherlu'DI' qaS Qagh: %{error}\n
 2691	.	proposed	@INC 'ay' "%{path}" unix taw mojmoHlaHbe' Perl.\n
-2694	.	proposed	ra'meH tlhegh — < tlha'be' laDmeH ta.
-2695	.	proposed	ra'meH tlhegh — > tlha'be' ghItlhmeH ta.
-2696	.	proposed	ra'meH tlhegh — > pagh >> tlha'be' ghItlhmeH ta.
-2697	.	proposed	ra'meH tlhegh — 2> pagh 2>> tlha'be' ghItlhmeH ta.
-2698	.	proposed	ra'meH tlhegh — 'ochvo' De' HevmeH ra'meH mu' tu'lu'be'.
+2694	.	proposed	ra'meH tlhegh - < tlha'be' laDmeH ta.
+2695	.	proposed	ra'meH tlhegh - > tlha'be' ghItlhmeH ta.
+2696	.	proposed	ra'meH tlhegh - > pagh >> tlha'be' ghItlhmeH ta.
+2697	.	proposed	ra'meH tlhegh - 2> pagh 2>> tlha'be' ghItlhmeH ta.
+2698	.	proposed	ra'meH tlhegh - 'ochvo' De' HevmeH ra'meH mu' tu'lu'be'.
 2699	.	proposed	ra'meH tlheghDaq nItebHa' '|' '>' je lo' net tuch.
 2700	.	proposed	laDmeH 'och (pong: %{pipe}) poSmoHqa'laHbe' Perl cha' mI' pat lo'taHvIS.
 2701	.	proposed	stdin lo'meH laDmeH ta %{path} poSmoHlaHbe' Perl.
@@ -109,28 +109,28 @@ id	case	status	proposal
 2800	.	proposed	De' ru' tamtaHvIS Perl, rI'meH QInmey botlaHbe'.
 2801	.	proposed	rI'meH QIn De' ru' choHHa'laHbe' Perl.
 2802	.	proposed	rI'meH QIn jangmeH nab ru' cherqa'laHbe' Perl.
-2906	.	proposed	fork — Qapbe' puq Qu' vangmeH nab %{hook}.
+2906	.	proposed	fork - Qapbe' puq Qu' vangmeH nab %{hook}.
 2907	.	proposed	puq Qu' %{pid} chenmoHDI' fork, Qapbe' vav Qu' vangmeH nab %{hook}.
-2908	.	proposed	XPerl::Fork::at_fork — mob Dochmey lunoblu'bogh mI'.
-2909	.	proposed	XPerl::Fork::at_fork — fork vangmeH nab Segh '%{kind}' Sovbe' Perl.
-2910	.	proposed	XPerl::Fork::at_fork — ngoq De' SIqwI' 'oHbe' fork vangmeH nab '%{kind}''e'.
+2908	.	proposed	XPerl::Fork::at_fork - mob Dochmey lunoblu'bogh mI'.
+2909	.	proposed	XPerl::Fork::at_fork - fork vangmeH nab Segh '%{kind}' Sovbe' Perl.
+2910	.	proposed	XPerl::Fork::at_fork - ngoq De' SIqwI' 'oHbe' fork vangmeH nab '%{kind}''e'.
 2911	.	proposed	puq Qu' %{pid} chenmoHDI' fork, Qapbe' vav Qu' vangmeH nab %{hook}: %{error}
 2912	.	proposed	fork lonlu'taHvIS Qapbe' vav Qu' vangmeH nab %{hook}: %{error}
 2913	.	proposed	vangtaHvIS fork %{phase} nabmey, fork lo'qa' net tuch.
-2915	child	proposed	FORK_CHILD — nab %{sub} lulo' %{first} %{second} je. fork ta'lu'DI', wa'logh neH vang nab.
-2915	exit	proposed	FORK_EXIT — nab %{sub} lulo' %{first} %{second} je. fork ta'lu'DI', wa'logh neH vang nab.
-2915	parent	proposed	FORK_PARENT — nab %{sub} lulo' %{first} %{second} je. fork ta'lu'DI', wa'logh neH vang nab.
-2915	prepare	proposed	FORK_PREPARE — nab %{sub} lulo' %{first} %{second} je. fork ta'lu'DI', wa'logh neH vang nab.
-2916	.	proposed	fork — Qapbe' puq Qu' %{pid} mevmeH nab %{hook}.
-2917	.	proposed	fork — Qapbe' puq Qu' %{pid} mevmeH nab %{hook}: %{error}
+2915	child	proposed	FORK_CHILD - nab %{sub} lulo' %{first} %{second} je. fork ta'lu'DI', wa'logh neH vang nab.
+2915	exit	proposed	FORK_EXIT - nab %{sub} lulo' %{first} %{second} je. fork ta'lu'DI', wa'logh neH vang nab.
+2915	parent	proposed	FORK_PARENT - nab %{sub} lulo' %{first} %{second} je. fork ta'lu'DI', wa'logh neH vang nab.
+2915	prepare	proposed	FORK_PREPARE - nab %{sub} lulo' %{first} %{second} je. fork ta'lu'DI', wa'logh neH vang nab.
+2916	.	proposed	fork - Qapbe' puq Qu' %{pid} mevmeH nab %{hook}.
+2917	.	proposed	fork - Qapbe' puq Qu' %{pid} mevmeH nab %{hook}: %{error}
 2918	.	proposed	puq Qu' %{pid} mevmeH Dotlh chIllu' (%{lost_by}).
 2919	.	proposed	XPerl::Fork::Process Dol pIH %{function}.
-2920	.	proposed	%{function} — mob wIvmey noblu'bogh mI'.
-2921	.	proposed	%{function} — wIv '%{option}' Sovbe' Perl.
-2922	.	proposed	XPerl::Fork::at_fork — pagh Hevlu'chugh SIbI' 'avwI' chaghlu'. 'avwI' noblu'bogh yIpol pagh permanent => 1 yInob.
+2920	.	proposed	%{function} - mob wIvmey noblu'bogh mI'.
+2921	.	proposed	%{function} - wIv '%{option}' Sovbe' Perl.
+2922	.	proposed	XPerl::Fork::at_fork - pagh Hevlu'chugh SIbI' 'avwI' chaghlu'. 'avwI' noblu'bogh yIpol pagh permanent => 1 yInob.
 2923	.	proposed	ngoq De' SIqwI' pIH %{function}.
-2924	.	proposed	%{function} — lughbe' wIv '%{option}' De' noblu'bogh.
+2924	.	proposed	%{function} - lughbe' wIv '%{option}' De' noblu'bogh.
 2925	.	proposed	ghomvaD vay'mey De' SIqwI' pagh undef pIH %{function}.
-2926	.	proposed	puq Qu' — Qapbe' fork_sub ngoq bobcho' %{body}.
+2926	.	proposed	puq Qu' - Qapbe' fork_sub ngoq bobcho' %{body}.
 2927	.	proposed	undef 'oHchugh ghom'e', all => 1 noblu'DI' neH Hoch puq Qu' loS %{function}.
 2928	.	proposed	vav Qu'vaD fork_sub De' ngeHlaHbe' Perl: %{error}

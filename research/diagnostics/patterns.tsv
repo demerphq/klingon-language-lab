@@ -2,58 +2,58 @@ id	case	status	proposal
 1003	.	proposed	regexp choHwI' "/%{modifier}" Sovbe'lu'.
 1017	.	proposed	ghantoH chImmo' reH rI''eghqa'taH nab.
 1058	.	proposed	tammeH ghu' voymeH mIw tu'lu'be'.
-1072	.	proposed	regex — reH rI''eghqa'taH nab.
-1100	.	proposed	(?{...}) — ')' Qav Hutlh.
-1157	.	proposed	\\N{} — '}' Hutlh pagh \\N tlha' '{' nungbe'bogh '\\'.
-1265	.	proposed	regex — choHbe'taHvIS pos, tlhoy EVAL lo'lu'pu'.
-1390	.	proposed	\\N{U+...} — lughbe' mI' (0–9, A–F).
-1396	.	proposed	regexp — "/a" cha'logh lo' net chaw'. wejlogh lo' net tuch.
-1401	.	proposed	regexp — "/%{first}" "/%{second}" je lo' net tuch.
-1403	.	proposed	regexp — cha'logh "/%{modifier}" lo' net tuch.
-1651	.	proposed	regex — choHbe'taHvIS pos, jaQqu'choH ghantoH nabmey rI'chuqbogh.
-1781	.	proposed	regex m/%{arg1}%{arg2}/ — yapbe' logh.
-1782	.	proposed	regex m/%{arg1}%{arg2}/ — rInbe' (?R).
-1784	.	proposed	regex m/%{arg1}%{arg2}/ — QaptaHvIS ngoq, eval ghom lo' net tuch. use re 'eval' yIlo'.
-1786	.	proposed	regex m/%{arg2}%{arg3}/ — 'Iq jonmeH ghommey. 'aqroS %{arg1}.
-1793	.	proposed	regex m/%{arg1}%{arg2}/ — '\\' tlha' pagh.
-1797	.	proposed	regex m/%{arg1}%{arg2}/ — rInbe' (?#...
-1798	.	proposed	regex m/%{arg2}%{arg3}/ — %{arg1} juSchugh lookbehind chuq, QapmoHlaHbe' Perl.
-1800	.	proposed	regex — %{message} Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2151	.	proposed	split — pagh choH /g.
-2234	.	proposed	regex m/%{arg1}/ — pagh ngutlh ngaSbogh 'ay'vaD vangqa'meH mI' pIHbe'lu'.
+1072	.	proposed	regex - reH rI''eghqa'taH nab.
+1100	.	proposed	(?{...}) - ')' Qav Hutlh.
+1157	.	proposed	\\N{} - '}' Hutlh pagh \\N tlha' '{' nungbe'bogh '\\'.
+1265	.	proposed	regex - choHbe'taHvIS pos, tlhoy EVAL lo'lu'pu'.
+1390	.	proposed	\\N{U+...} - lughbe' mI' (0-9, A-F).
+1396	.	proposed	regexp - "/a" cha'logh lo' net chaw'. wejlogh lo' net tuch.
+1401	.	proposed	regexp - "/%{first}" "/%{second}" je lo' net tuch.
+1403	.	proposed	regexp - cha'logh "/%{modifier}" lo' net tuch.
+1651	.	proposed	regex - choHbe'taHvIS pos, jaQqu'choH ghantoH nabmey rI'chuqbogh.
+1781	.	proposed	regex m/%{arg1}%{arg2}/ - yapbe' logh.
+1782	.	proposed	regex m/%{arg1}%{arg2}/ - rInbe' (?R).
+1784	.	proposed	regex m/%{arg1}%{arg2}/ - QaptaHvIS ngoq, eval ghom lo' net tuch. use re 'eval' yIlo'.
+1786	.	proposed	regex m/%{arg2}%{arg3}/ - 'Iq jonmeH ghommey. 'aqroS %{arg1}.
+1793	.	proposed	regex m/%{arg1}%{arg2}/ - '\\' tlha' pagh.
+1797	.	proposed	regex m/%{arg1}%{arg2}/ - rInbe' (?#...
+1798	.	proposed	regex m/%{arg2}%{arg3}/ - %{arg1} juSchugh lookbehind chuq, QapmoHlaHbe' Perl.
+1800	.	proposed	regex - %{message} Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2151	.	proposed	split - pagh choH /g.
+2234	.	proposed	regex m/%{arg1}/ - pagh ngutlh ngaSbogh 'ay'vaD vangqa'meH mI' pIHbe'lu'.
 2296	.	proposed	/g Hutlhlu'chugh pagh choH /c.
-2298	.	proposed	s/// — pagh choH /c.
-2383	disabled	proposed	regex — lI'be' (%{modifier_prefix}%{modifier}). /%{modifier} yIlo'Qo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2383	enabled	proposed	regex — lI'be' (%{modifier_prefix}%{modifier}). /%{modifier} yIlo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2384	disabled	proposed	regex — lI'be' (%{modifier_prefix}c). /gc yIlo'Qo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2384	enabled	proposed	regex — lI'be' (%{modifier_prefix}c). /gc yIlo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2298	.	proposed	s/// - pagh choH /c.
+2383	disabled	proposed	regex - lI'be' (%{modifier_prefix}%{modifier}). /%{modifier} yIlo'Qo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2383	enabled	proposed	regex - lI'be' (%{modifier_prefix}%{modifier}). /%{modifier} yIlo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2384	disabled	proposed	regex - lI'be' (%{modifier_prefix}c). /gc yIlo'Qo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2384	enabled	proposed	regex - lI'be' (%{modifier_prefix}c). /gc yIlo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
 2385	.	proposed	lI'be' (?-p).
 2386	.	proposed	chIm (?). choHwI' Hutlh.
-2387	.	proposed	{n,m} — n > m. meylaHbe' ghantoH.
+2387	.	proposed	{n,m} - n > m. meylaHbe' ghantoH.
 2388	.	proposed	lI'be' qurbogh mIw choHwI' '%{arg1}'.
 2389	.	proposed	pIj De' mIr chIm mey %{arg1}.
 2390	.	proposed	'%{arg1}'vaD /%{arg2} lo'be' Perl. /u lo'.
-2392	octal	proposed	0–7 ghomDaq %{character} tu'lu'be'mo', nom rIn %{escape}. "%{resolved}" lo' Perl.
+2392	octal	proposed	0-7 ghomDaq %{character} tu'lu'be'mo', nom rIn %{escape}. "%{resolved}" lo' Perl.
 2393	.	proposed	\\%{arg1} Sovbe'lu'. choHbe'lu'.
-2394	.	proposed	regex — '{' nungbe' '\\'. choHbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2394	.	proposed	regex - '{' nungbe' '\\'. choHbe'lu'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
 2395	.	proposed	'%{arg1}' nungbe' '\\'.
-2397	.	proposed	0x%{arg1} — ngo' Perl ngutlh rapmoHmeH chut. ja'meH perlbug yIlo';
+2397	.	proposed	0x%{arg1} - ngo' Perl ngutlh rapmoHmeH chut. ja'meH perlbug yIlo';
 2398	invalid	proposed	ngutlh ghom qoDDaq POSIX [%{arg1} %{arg2}] lannISlu'. 'ach pabchu'be' Dochvam.
 2398	recognized	proposed	ngutlh ghom qoDDaq POSIX [%{arg1} %{arg2}] lannISlu'.
 2398	unimplemented	proposed	ngutlh ghom qoDDaq POSIX [%{arg1} %{arg2}] lannISlu'. 'ach DaH Dochvam QapmoHlaHbe' Perl.
 2399	.	proposed	ngutlh ghomDaq pagh ngutlh 'oSmo' \\N{}, 'oH buSHa' Perl.
 2400	.	proposed	ngutlh ghomDaq \\N{}vo' ngutlh wa'DIch neH lo' Perl.
-2401	.	proposed	(?[...]) — \\p{}vo' wa' ngutlh neH ngaSbogh gher'IDmey lo' Perl.
+2401	.	proposed	(?[...]) - \\p{}vo' wa' ngutlh neH ngaSbogh gher'IDmey lo' Perl.
 2402	.	proposed	ngutlh ghomDaq \\%{arg1} Sovbe'lu'. choHbe'lu'.
-2405	.	proposed	[] — chuqna' 'oHbe' "%{arg1}"'e'.
-2406	.	proposed	[] — chuqna' 'oHbe' "%{arg1}"'e'.
-2407	.	proposed	chuq — cha' veHmeyvaD Unicode yIlo' pagh Unicode yIlo'Qo'.
-2408	.	proposed	ASCII ngutlhmey muchlu'bogh — "0-9", "A-Z", "a-z" ghap yIwIv. ghomvetlh qoDDaq ratlhnIS chuq.
-2409	.	proposed	chuq — wa' wa'maH ngutlh ghomvo' Hoch mI' ngutlhmey tIwIv.
+2405	.	proposed	[] - chuqna' 'oHbe' "%{arg1}"'e'.
+2406	.	proposed	[] - chuqna' 'oHbe' "%{arg1}"'e'.
+2407	.	proposed	chuq - cha' veHmeyvaD Unicode yIlo' pagh Unicode yIlo'Qo'.
+2408	.	proposed	ASCII ngutlhmey muchlu'bogh - "0-9", "A-Z", "a-z" ghap yIwIv. ghomvetlh qoDDaq ratlhnIS chuq.
+2409	.	proposed	chuq - wa' wa'maH ngutlh ghomvo' Hoch mI' ngutlhmey tIwIv.
 2410	.	proposed	"%{arg1}" yIghItlhQo'. "%{arg2}" yIghItlh. ghIq yajmeH ngeDqu'.
 2411	.	proposed	QInHom DaghItlh DaneH'a'?\nDaneHchugh, ghuHvam botmeH logh chIm yIchel: " # "\n
 2412	.	proposed	QInHomlIjDaq '#' cha'DIch Dalo' DaneH'a'?\nDaneHchugh, ghuHvam botmeH '\\' yIlan, pagh " ' ghap yIlo'.\n
 2413	.	proposed	QInHomlIjDaq ']' Dalo' DaneH'a'?\nDaneHchugh, ghuHvam botmeH '\\' yIlan, pagh " ' ghap yIlo'.\n
-2484	brace_control	proposed	regex — "\\c{" yIlo'Qo'. "%{control}" yIlo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2484	brace_invalid	proposed	regex — lughbe' "\\c{". Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2484	non_printable	proposed	regex — "\\c" tlha'nIS ASCII ngutlh muchlaHbogh Perl. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2484	brace_control	proposed	regex - "\\c{" yIlo'Qo'. "%{control}" yIlo'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2484	brace_invalid	proposed	regex - lughbe' "\\c{". Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2484	non_printable	proposed	regex - "\\c" tlha'nIS ASCII ngutlh muchlaHbogh Perl. Daq per <-- HERE: m/%{before} <-- HERE %{after}/

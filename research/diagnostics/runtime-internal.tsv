@@ -1,5 +1,5 @@
 id	case	status	proposal
-1913	.	proposed	Qugh: sysinfo — lughbe' pid.
+1913	.	proposed	Qugh: sysinfo - lughbe' pid.
 1959	.	proposed	Qugh: OS2::extLibpath nobmeH De'
 1961	.	proposed	Qugh: %{operation}: rc=%{error}
 1966	.	proposed	Qugh: COND_SIGNAL, rc=%{arg1}
@@ -8,7 +8,7 @@ id	case	status	proposal
 1975	.	proposed	Qugh: %{operation}
 1979	.	proposed	Qugh: %{operation} (%{error})
 1987	.	proposed	Huj SvTYPE [%{type}].
-1990	.	proposed	Qugh: builtin_const — %{arg1} ghovbe' Perl.
+1990	.	proposed	Qugh: builtin_const - %{arg1} ghovbe' Perl.
 1991	.	proposed	Qugh: op 0x%{arg1} jonHa'lu'pu'. rItlu'.\n
 1996	.	proposed	Qugh: DaH avhv_delete lo'laHbe' Perl.
 1997	.	proposed	mevbe' chevmeH gho.
@@ -19,71 +19,71 @@ id	case	status	proposal
 2014	.	proposed	Qugh: goto, type=%{arg1}, ix=%{arg2}
 2016	.	proposed	Qugh: docatch: ix=%{arg1} tuchlu'.
 2038	.	proposed	Qugh: pp_match
-2039	.	proposed	Qugh: pp_match — taghmeH vanmeH je SIqwI'mey, paren=%{arg1}, start=%{arg2}, end=%{arg3}, s=%{arg4}, strend=%{arg5}, len=%{arg6}
+2039	.	proposed	Qugh: pp_match - taghmeH vanmeH je SIqwI'mey, paren=%{arg1}, start=%{arg2}, end=%{arg3}, s=%{arg4}, strend=%{arg5}, len=%{arg6}
 2041	.	proposed	Qugh: pp_iter, type=%{arg1}
 2042	.	proposed	Qugh: pp_subst, pm=%{arg1}, orig=%{arg2}
-2059	.	proposed	Qugh: %{arg1} — PERL_EFF_ACCESS rIt 'e' nIDlu'.
-2060	.	proposed	Qugh: %{arg1} — access() rIt 'e' nIDlu'.
-2375	.	proposed	Qugh: join — taghlaHbe'pu' Qu'.
+2059	.	proposed	Qugh: %{arg1} - PERL_EFF_ACCESS rIt 'e' nIDlu'.
+2060	.	proposed	Qugh: %{arg1} - access() rIt 'e' nIDlu'.
+2375	.	proposed	Qugh: join - taghlaHbe'pu' Qu'.
 2382	.	proposed	qawHaq jonHa'lu'DI', ghom %{arg1} lo'lu'. ghom %{arg2} lo'nISlu'.
-2418	.	proposed	Qugh: xs_builtin_func1_scalar() — opcode %{arg1} lo'meH mIw tu'lu'be'.
-2419	.	proposed	Qugh: xs_builtin_func1_void() — opcode %{arg1} lo'meH mIw tu'lu'be'.
+2418	.	proposed	Qugh: xs_builtin_func1_scalar() - opcode %{arg1} lo'meH mIw tu'lu'be'.
+2419	.	proposed	Qugh: xs_builtin_func1_void() - opcode %{arg1} lo'meH mIw tu'lu'be'.
 2420	.	proposed	Qugh: ghu'lISmey chenmoHqa'taH vay'mo', glob SIqwI' jonHa'laHbe' gp_free.
 2421	.	retain	Qugh: hv_placeholders_p
 2422	.	retain	Qugh: hv_placeholders_set
 2430	.	retain	Qugh: frexp: %{value}
-2595	.	proposed	regex — qaS qoD Qugh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2596	.	proposed	regex — qaS qoD Qagh motlhbe'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
-2613	.	proposed	Qugh: sysconf — pagesize Sovbe' Perl.
+2595	.	proposed	regex - qaS qoD Qugh. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2596	.	proposed	regex - qaS qoD Qagh motlhbe'. Daq per <-- HERE: m/%{before} <-- HERE %{after}/
+2613	.	proposed	Qugh: sysconf - pagesize Sovbe' Perl.
 2637	extended/absent	proposed	%{file}: %{line}: Qugh: %{message}; errno=%{errno}, $^E=%{extended_errno}\n
 2637	extended/present	proposed	%{file}: %{line}: Qugh: %{message}; errno=%{errno}, $^E=%{extended_errno}\nrItlu': %{caller_file}: %{caller_line}\n
 2637	plain/absent	proposed	%{file}: %{line}: Qugh: %{message}; errno=%{errno}\n
 2637	plain/present	proposed	%{file}: %{line}: Qugh: %{message}; errno=%{errno}\nrItlu': %{caller_file}: %{caller_line}\n
 2638	.	proposed	patlh ghurHa'moHlaHbe' Perl.
 2639	.	proposed	Qapbe' duplocale.
-2640	.	proposed	parse_LC_ALL_string — De' noblu'bogh pIHbe' Perl.
+2640	.	proposed	parse_LC_ALL_string - De' noblu'bogh pIHbe' Perl.
 2641	.	proposed	Qagh maq _configthreadlocale.
 2642	.	proposed	HochvaD Sep lISmeH De' lo'choHlaHbe' Perl.
 2643	.	proposed	POSIX 2008 C locale Dol chenmoHlaHbe' Perl.
 2644	.	proposed	'dummy_trial tu' Perl. pIHbe'.
-2645	.	proposed	%{key} — De' 'ay' nob my_localeconv() 'e' pIH Perl. nobbe'.
+2645	.	proposed	%{key} - De' 'ay' nob my_localeconv() 'e' pIH Perl. nobbe'.
 2646	.	proposed	Sep lISmeH De' Segh %{category} Sovbe' Perl.
 2647	.	proposed	ngutlh ghom %{class} Sovbe' Perl.
 2648	.	proposed	DaH %{category} Sep lISmeH De' lo'lu'bogh SamlaHbe' Perl.
-2649	.	proposed	my_localeconv — Doch noblu'bogh pIHbe' Perl: %{item}
+2649	.	proposed	my_localeconv - Doch noblu'bogh pIHbe' Perl: %{item}
 2650	.	proposed	Qapbe' setlocale(%{locale}).
-2651	.	proposed	Qapbe' uselocale(0x%{object}). LC_ALL — '%{locale}' pIH Perl.
-2652	.	proposed	(%{caller_line}vo' rItlu'): bool_setlocale_2008_i — Sep lISmeH De' chu' lo'choHlaHbe' Perl.
-2653	.	proposed	%{category} — '%{expected}' pIH Perl. '%{actual}' tu'.
-2654	.	proposed	'%{value}' — REPLACEMENT_CHARACTER pIHbe' Perl.\n%{locale}
-2655	.	proposed	Sep lISmeH De' '%{locale}' — ALT_DIGITS '%{digits}' pojtaHvIS Perl, chevmeH ngutlh SamlaHbe'.
+2651	.	proposed	Qapbe' uselocale(0x%{object}). LC_ALL - '%{locale}' pIH Perl.
+2652	.	proposed	(%{caller_line}vo' rItlu'): bool_setlocale_2008_i - Sep lISmeH De' chu' lo'choHlaHbe' Perl.
+2653	.	proposed	%{category} - '%{expected}' pIH Perl. '%{actual}' tu'.
+2654	.	proposed	'%{value}' - REPLACEMENT_CHARACTER pIHbe' Perl.\n%{locale}
+2655	.	proposed	Sep lISmeH De' '%{locale}' - ALT_DIGITS '%{digits}' pojtaHvIS Perl, chevmeH ngutlh SamlaHbe'.
 2656	.	proposed	'aDmeH mI' SImHa' Perl.\n"%{constructed}" SachmoHmeH "%{entry}" chelchu'be'. poQlu': %{needed}, tu'lu': %{capacity}
-2657	.	proposed	%{item} — pagh nob nl_langinfo. Sep lISmeH De'vam pIH Perl: \n'%{expected_locale}'. Dochvam tu'bej:\n'%{actual_locale}'\n codeset='%{codeset}'; radix='%{radix}'; January='%{january}'; strtod(1,5)=%{comma_number}, strtod(1.5)=%{dot_number}\n
+2657	.	proposed	%{item} - pagh nob nl_langinfo. Sep lISmeH De'vam pIH Perl: \n'%{expected_locale}'. Dochvam tu'bej:\n'%{actual_locale}'\n codeset='%{codeset}'; radix='%{radix}'; January='%{january}'; strtod(1,5)=%{comma_number}, strtod(1.5)=%{dot_number}\n
 2658	*	proposed	lughbe' Sep lISmeH De' Segh Delbogh '%{value}'.\n
 2658	contains_lc_all	proposed	LC_ALL ngaS '%{value}'. naDev 'oH lo' net tuch.\n
 2658	incomplete	proposed	Hoch Sep lISmeH De' Segh ngaSbe' '%{value}'.\n
-2658	no_equals	proposed	'%{value}' — name=value chevmeH '=' poQlu'.\n
+2658	no_equals	proposed	'%{value}' - name=value chevmeH '=' poQlu'.\n
 2658	unknown_category	proposed	Segh '%{value}' Sovbe' Perl.\n
-2659	both	proposed	%{category} (%{category_number}) — Sep lISmeH De' choHlaHbe' Perl. DaH '%{current}' lo'lu'. '%{failed}' lo'laHbe'. \nrItlu': %{file}: %{proxy_line}\nrItlu': %{file}: %{immediate_line}
-2659	immediate	proposed	%{category} (%{category_number}) — Sep lISmeH De' choHlaHbe' Perl. DaH '%{current}' lo'lu'. '%{failed}' lo'laHbe'. \nrItlu': %{file}: %{immediate_line}
-2659	none	proposed	%{category} (%{category_number}) — Sep lISmeH De' choHlaHbe' Perl. DaH '%{current}' lo'lu'. '%{failed}' lo'laHbe'.\x20
-2659	proxy	proposed	%{category} (%{category_number}) — Sep lISmeH De' choHlaHbe' Perl. DaH '%{current}' lo'lu'. '%{failed}' lo'laHbe'. \nrItlu': %{file}: %{proxy_line}
+2659	both	proposed	%{category} (%{category_number}) - Sep lISmeH De' choHlaHbe' Perl. DaH '%{current}' lo'lu'. '%{failed}' lo'laHbe'. \nrItlu': %{file}: %{proxy_line}\nrItlu': %{file}: %{immediate_line}
+2659	immediate	proposed	%{category} (%{category_number}) - Sep lISmeH De' choHlaHbe' Perl. DaH '%{current}' lo'lu'. '%{failed}' lo'laHbe'. \nrItlu': %{file}: %{immediate_line}
+2659	none	proposed	%{category} (%{category_number}) - Sep lISmeH De' choHlaHbe' Perl. DaH '%{current}' lo'lu'. '%{failed}' lo'laHbe'.\x20
+2659	proxy	proposed	%{category} (%{category_number}) - Sep lISmeH De' choHlaHbe' Perl. DaH '%{current}' lo'lu'. '%{failed}' lo'laHbe'. \nrItlu': %{file}: %{proxy_line}
 2666	.	proposed	Qugh: restartop\n
 2670	.	proposed	Qugh: top_env, v=%{value}\n
 2672	.	proposed	lughbe' $^M Daq lISlu'bogh!\n
 2673	.	proposed	Qapbe' teHmeH waH (%{reason}?): %{assertion} %{file}:%{line}\n
-2674	.	proposed	qawHaq lI'be'bogh mIr — lughbe' SIqwI' 0x%{pointer} Daq.\n
-2675	.	proposed	qawHaq lI'be'bogh mIr — 0x%{pointer}Daq lughbe' "next" SIqwI' 0x%{next} Daq.\n
+2674	.	proposed	qawHaq lI'be'bogh mIr - lughbe' SIqwI' 0x%{pointer} Daq.\n
+2675	.	proposed	qawHaq lI'be'bogh mIr - 0x%{pointer}Daq lughbe' "next" SIqwI' 0x%{next} Daq.\n
 2679	.	proposed	Qugh: Qu' chenmoHlu'pu'. Huj patlh mI'Daj %{thread}.\n\r
 2680	.	proposed	Qugh: Qu' mI' %{thread} lo'qa' 'e' nIDlu' (state='%{state}').\n\r
 2682	.	proposed	Qugh: lughbe' ExceptionHandler Daq. teHbe' %{stack} <= %{handler} < %{limit}\n
 2683	.	proposed	lughbe' ExceptionHandler Daq: %{actual} != %{expected}\n
 2686	.	proposed	Qugh: EMX backdoor init: DosRequestMutexSem Qagh: %{status}=%{status_hex}\n
 2689	.	proposed	Qugh: top_env\n
-2690	.	proposed	Qugh: perl_run — restartop\n
-2692	.	proposed	Qugh: call_list — restartop\n
+2690	.	proposed	Qugh: perl_run - restartop\n
+2692	.	proposed	Qugh: call_list - restartop\n
 2693	.	proposed	Qugh: POPSTACK\n
-2705	.	proposed	nab %{function} — lughbe' nobmeH De'. ta %{file}, tlhegh %{line}\n
+2705	.	proposed	nab %{function} - lughbe' nobmeH De'. ta %{file}, tlhegh %{line}\n
 2707	.	proposed	Qugh: pat poH mung mughlaHbe' Perl. filetime mojlaHbe'.\n
 2708	.	proposed	Qugh: TlsAlloc
 2709	.	proposed	Qugh: Qapbe' pthread_key_create.\n

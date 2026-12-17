@@ -4,8 +4,8 @@ id	case	status	proposal
 1211	command_line_switch	proposed	setuid lo'lu'taHvIS -%{switch} lo' net tuch.
 1211	stdin	proposed	setuid lo'lu'taHvIS ngoq laDmeH stdin lo' net tuch.
 1287	.	proposed	suidscript tuchlu'.
-1293	.	proposed	(suid) fd — ngoq ta pong tu'lu'be'.\n
-1486	.	proposed	(suid) fd — lughbe' ngoq ta pong "%{arg2}" pab.\n
+1293	.	proposed	(suid) fd - ngoq ta pong tu'lu'be'.\n
+1486	.	proposed	(suid) fd - lughbe' ngoq ta pong "%{arg2}" pab.\n
 1487	command_line_switch	proposed	setgid lo'lu'taHvIS -%{switch} lo' net tuch.
 1487	stdin	proposed	setgid lo'lu'taHvIS ngoq laDmeH stdin lo' net tuch.
 1488	command_line_switch	proposed	(suid) fdscript lo'lu'taHvIS -%{switch} lo' net tuch.
@@ -15,44 +15,44 @@ id	case	status	proposal
 1803	setuid	proposed	setuid lo'lu'taHvIS Qob De' poQbogh %{operation}.
 1803	taint_mode	proposed	-T lo'lu'taHvIS Qob De' poQbogh %{operation}.
 1803	taint_warning	proposed	-t lo'lu'taHvIS Qob De' poQbogh %{operation}.
-1804	setgid/*	proposed	setgid lo'lu'taHvIS %%ENV %{operation} je — wa' DoS luSIq.
-1804	setgid/generic	proposed	setgid lo'lu'taHvIS %%ENV latlh De' polmeH Daq je — wa' DoS luSIq.
-1804	setuid/*	proposed	setuid lo'lu'taHvIS %%ENV %{operation} je — wa' DoS luSIq.
-1804	setuid/generic	proposed	setuid lo'lu'taHvIS %%ENV latlh De' polmeH Daq je — wa' DoS luSIq.
-1804	taint_mode/*	proposed	-T lo'lu'taHvIS %%ENV %{operation} je — wa' DoS luSIq.
-1804	taint_mode/generic	proposed	-T lo'lu'taHvIS %%ENV latlh De' polmeH Daq je — wa' DoS luSIq.
-1804	taint_warning/*	proposed	-t lo'lu'taHvIS %%ENV %{operation} je — wa' DoS luSIq.
-1804	taint_warning/generic	proposed	-t lo'lu'taHvIS %%ENV latlh De' polmeH Daq je — wa' DoS luSIq.
-1805	setgid	proposed	setgid lo'lu'taHvIS %%ENV %%%{operation} je — wa' DoS luSIq.
-1805	setuid	proposed	setuid lo'lu'taHvIS %%ENV %%%{operation} je — wa' DoS luSIq.
-1805	taint_mode	proposed	-T lo'lu'taHvIS %%ENV %%%{operation} je — wa' DoS luSIq.
-1805	taint_warning	proposed	-t lo'lu'taHvIS %%ENV %%%{operation} je — wa' DoS luSIq.
+1804	setgid/*	proposed	setgid lo'lu'taHvIS %%ENV %{operation} je - wa' DoS luSIq.
+1804	setgid/generic	proposed	setgid lo'lu'taHvIS %%ENV latlh De' polmeH Daq je - wa' DoS luSIq.
+1804	setuid/*	proposed	setuid lo'lu'taHvIS %%ENV %{operation} je - wa' DoS luSIq.
+1804	setuid/generic	proposed	setuid lo'lu'taHvIS %%ENV latlh De' polmeH Daq je - wa' DoS luSIq.
+1804	taint_mode/*	proposed	-T lo'lu'taHvIS %%ENV %{operation} je - wa' DoS luSIq.
+1804	taint_mode/generic	proposed	-T lo'lu'taHvIS %%ENV latlh De' polmeH Daq je - wa' DoS luSIq.
+1804	taint_warning/*	proposed	-t lo'lu'taHvIS %%ENV %{operation} je - wa' DoS luSIq.
+1804	taint_warning/generic	proposed	-t lo'lu'taHvIS %%ENV latlh De' polmeH Daq je - wa' DoS luSIq.
+1805	setgid	proposed	setgid lo'lu'taHvIS %%ENV %%%{operation} je - wa' DoS luSIq.
+1805	setuid	proposed	setuid lo'lu'taHvIS %%ENV %%%{operation} je - wa' DoS luSIq.
+1805	taint_mode	proposed	-T lo'lu'taHvIS %%ENV %%%{operation} je - wa' DoS luSIq.
+1805	taint_warning	proposed	-t lo'lu'taHvIS %%ENV %%%{operation} je - wa' DoS luSIq.
 1806	setgid	proposed	setgid lo'lu'taHvIS Qob %{operation}.
 1806	setuid	proposed	setuid lo'lu'taHvIS Qob %{operation}.
 1806	taint_mode	proposed	-T lo'lu'taHvIS Qob %{operation}.
 1806	taint_warning	proposed	-t lo'lu'taHvIS Qob %{operation}.
-1807	setgid	proposed	setgid lo'lu'taHvIS %{operation} — Qob ta tetlh.
-1807	setuid	proposed	setuid lo'lu'taHvIS %{operation} — Qob ta tetlh.
-1807	taint_mode	proposed	-T lo'lu'taHvIS %{operation} — Qob ta tetlh.
-1807	taint_warning	proposed	-t lo'lu'taHvIS %{operation} — Qob ta tetlh.
+1807	setgid	proposed	setgid lo'lu'taHvIS %{operation} - Qob ta tetlh.
+1807	setuid	proposed	setuid lo'lu'taHvIS %{operation} - Qob ta tetlh.
+1807	taint_mode	proposed	-T lo'lu'taHvIS %{operation} - Qob ta tetlh.
+1807	taint_warning	proposed	-t lo'lu'taHvIS %{operation} - Qob ta tetlh.
 1808	setgid	proposed	setgid lo'lu'taHvIS Qob $ENV{%{operation}}.
 1808	setuid	proposed	setuid lo'lu'taHvIS Qob $ENV{%{operation}}.
 1808	taint_mode	proposed	-T lo'lu'taHvIS Qob $ENV{%{operation}}.
 1808	taint_warning	proposed	-t lo'lu'taHvIS Qob $ENV{%{operation}}.
-2103	.	proposed	LC_CTYPE — Sep lISmeH De' '%{locale}' lo'laHbe' Perl. chaq mevchoH pagh jangbe'choH.\n
+2103	.	proposed	LC_CTYPE - Sep lISmeH De' '%{locale}' lo'laHbe' Perl. chaq mevchoH pagh jangbe'choH.\n
 2104	specified	proposed	Sep lISmeH De' Segh %{category} Sovbe' Perl. %{locale} cherlaHbe'.
 2104	unspecified	proposed	Sep lISmeH De' Segh %{category} Sovbe' Perl.
-2117	binary	proposed	cha' mI' pat — 'aqroS juS Dol mI'.
-2117	hexadecimal	proposed	wa'maH jav mI' pat — 'aqroS juS Dol mI'.
-2117	octal	proposed	chorgh mI' pat — 'aqroS juS Dol mI'.
-2190	.	proposed	srand() — 'aqroS juS Dol mI'. bIngDaq 32 San'on neH lo' Perl.
+2117	binary	proposed	cha' mI' pat - 'aqroS juS Dol mI'.
+2117	hexadecimal	proposed	wa'maH jav mI' pat - 'aqroS juS Dol mI'.
+2117	octal	proposed	chorgh mI' pat - 'aqroS juS Dol mI'.
+2190	.	proposed	srand() - 'aqroS juS Dol mI'. bIngDaq 32 San'on neH lo' Perl.
 2225	.	proposed	tlhoy tIn %{arg1}(%{arg2}).
 2226	.	proposed	tlhoy mach %{arg1}(%{arg2}).
 2227	.	proposed	Qapbe' %{arg1}(%{arg2}).
-2302	.	proposed	wa'maH jav mI' pat vIHbogh vI' — rav SIchbe' qovDa'.
-2303	.	proposed	wa'maH jav mI' pat vIHbogh vI' — 'aqroS juS qovDa'.
-2304	.	proposed	wa'maH jav mI' pat vIHbogh vI' — 'aqroS juS mantissa.
-2306	.	proposed	wa'maH mI' pat — 'aqroS juS Dol mI'.
+2302	.	proposed	wa'maH jav mI' pat vIHbogh vI' - rav SIchbe' qovDa'.
+2303	.	proposed	wa'maH jav mI' pat vIHbogh vI' - 'aqroS juS qovDa'.
+2304	.	proposed	wa'maH jav mI' pat vIHbogh vI' - 'aqroS juS mantissa.
+2306	.	proposed	wa'maH mI' pat - 'aqroS juS Dol mI'.
 2316	.	proposed	UTF-8 lo'be'mo' Sep lISmeH De', Qapbe' %{arg1}("\\x{%{arg2}}"). "\\x{%{arg3}}" wIv Perl.
 2317	.	proposed	UTF-8 lo'be'mo' Sep lISmeH De', Qapbe' fc("\\x{1E9E}"). "\\x{17F}\\x{17F}" wIv Perl.
 2318	.	proposed	UTF-8 lo'be'mo' Sep lISmeH De', Qapbe' fc("\\x{1DF95}"). "\\x{17F}\\x{17F}" wIv Perl.
@@ -63,11 +63,11 @@ id	case	status	proposal
 2352	.	proposed	UTF-8 lo'be'chugh Sep lISmeH De', lughbe' (?[ ]) lo'meH mIw. UTF-8 lo'lu' 'e' pIH Perl.
 2367	single_byte/absent	proposed	chaq pIm ngutlhmeyvam qechmey qechmey pIHbogh Perl je: %{characters}.\n
 2367	single_byte/present	proposed	chaq pIm ngutlhmeyvam qechmey qechmey pIHbogh Perl je: %{characters}. ngoq ghom: %{codeset}.\n
-2367	utf8/absent	proposed	Sep lISmeH De' '%{locale}' — ngutlhmeyvam qechmey pIHbe' Perl: %{characters}. qechmey pIHbogh lo' Perl.\n
-2367	utf8/present	proposed	Sep lISmeH De' '%{locale}' — ngutlhmeyvam qechmey pIHbe' Perl: %{characters}. qechmey pIHbogh lo' Perl. ngoq ghom: %{codeset}.\n
-2369	.	proposed	%{arg2} — UTF-8 lo'be' Sep lISmeH De'. ngutlh tIn (U+%{arg1}) tu'lu'.
-2370	.	proposed	Segh mI' %{arg1} — 'aqroS juS Dol mI'.
-2371	.	proposed	Segh mI' — 'aqroS juS Dol mI'.
+2367	utf8/absent	proposed	Sep lISmeH De' '%{locale}' - ngutlhmeyvam qechmey pIHbe' Perl: %{characters}. qechmey pIHbogh lo' Perl.\n
+2367	utf8/present	proposed	Sep lISmeH De' '%{locale}' - ngutlhmeyvam qechmey pIHbe' Perl: %{characters}. qechmey pIHbogh lo' Perl. ngoq ghom: %{codeset}.\n
+2369	.	proposed	%{arg2} - UTF-8 lo'be' Sep lISmeH De'. ngutlh tIn (U+%{arg1}) tu'lu'.
+2370	.	proposed	Segh mI' %{arg1} - 'aqroS juS Dol mI'.
+2371	.	proposed	Segh mI' - 'aqroS juS Dol mI'.
 2660	.	proposed	perl: ghuH: Sep lISmeH De' cherlaHbe' Perl.\n
 2662	.	proposed	perl: ghuH: Sep lISmeH De'vam yI'ol:\n%{settings}    patlIjDaq tu'lu''a'? lo'laH'a' patlIj?\n
 2665	fallback	proposed	perl: ghuH: latlh Sep lISmeH De' ("%{name}") lo'choH Perl.\n
@@ -81,7 +81,7 @@ id	case	status	proposal
 2899	.	proposed	ghu'lIS SIq Doj SeHwI'. DaH ghu'lISvetlh ngaS pagh Doj.
 2900	.	proposed	mI' 'oHchugh Doj ngaQHa'moHwI''e', NaN 'oHlaHbe'.
 2901	.	proposed	Segh %{class} Dol pIH Perl.
-2902	.	proposed	XPerl::Heap — nItebHa' cmp keys je lo' net tuch.
-2903	.	proposed	XPerl::Heap — wIv '%{name}' Sovbe' Perl.
-2904	.	proposed	XPerl::Heap — wIv '%{name}' — lughbe' De' 'ay' '%{value}'.
-2905	.	proposed	XPerl::Heap->new — wIv pong De' 'ay' je nobnISlu'. reH cha'mey nobnISlu'.
+2902	.	proposed	XPerl::Heap - nItebHa' cmp keys je lo' net tuch.
+2903	.	proposed	XPerl::Heap - wIv '%{name}' Sovbe' Perl.
+2904	.	proposed	XPerl::Heap - wIv '%{name}' - lughbe' De' 'ay' '%{value}'.
+2905	.	proposed	XPerl::Heap->new - wIv pong De' 'ay' je nobnISlu'. reH cha'mey nobnISlu'.

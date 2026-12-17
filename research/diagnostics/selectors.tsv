@@ -4,27 +4,27 @@ id	case	status	proposal
 1189	filehandle	proposed	lughbe' ta SeHwI' pong.
 1189	hash	proposed	lughbe' vay'pu' pong.
 1189	scalar	proposed	lughbe' vay' pong.
-1681	*	proposed	%{operator} — 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
-1681	bit_and	proposed	San'on and (&) — 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
-1681	bit_or	proposed	San'on or (|) — 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
-1681	bit_xor	proposed	San'on xor (^) — 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
-1681	complement	proposed	San'onmey choHmeH (~) — 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
-1681	ncomplement	proposed	mI' San'onmey choHmeH (~) — 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
-1681	scomplement	proposed	De' mIr San'onmey choHmeH (~) — 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
+1681	*	proposed	%{operator} - 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
+1681	bit_and	proposed	San'on and (&) - 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
+1681	bit_or	proposed	San'on or (|) - 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
+1681	bit_xor	proposed	San'on xor (^) - 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
+1681	complement	proposed	San'onmey choHmeH (~) - 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
+1681	ncomplement	proposed	mI' San'onmey choHmeH (~) - 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
+1681	scomplement	proposed	De' mIr San'onmey choHmeH (~) - 0xFF juSchugh ngutlh mI', ngutlhvetlh ngaSbogh De' mIr nob net tuch.
 2036	*	proposed	%{reference_type} De' SIqwI' 'oHbe'.
 2036	ARRAY	proposed	%{reference_type} De' SIqwI' 'oHbe'.
 2036	HASH	proposed	%{reference_type} De' SIqwI' 'oHbe'.
 2036	SCALAR	proposed	%{reference_type} De' SIqwI' 'oHbe'.
-2088	print	proposed	print — ngutlh tIn tu'lu'.
-2088	program_name	proposed	$0 — ngutlh tIn tu'lu'.
-2088	setenv	proposed	setenv — ngutlh tIn tu'lu'.
-2088	setenv_key_encoding	proposed	setenv ngaQHa'moHwI' — ngutlh tIn tu'lu'. utf8 lo'choH Perl.
-2088	warn	proposed	warn — ngutlh tIn tu'lu'.
+2088	print	proposed	print - ngutlh tIn tu'lu'.
+2088	program_name	proposed	$0 - ngutlh tIn tu'lu'.
+2088	setenv	proposed	setenv - ngutlh tIn tu'lu'.
+2088	setenv_key_encoding	proposed	setenv ngaQHa'moHwI' - ngutlh tIn tu'lu'. utf8 lo'choH Perl.
+2088	warn	proposed	warn - ngutlh tIn tu'lu'.
 2127	*	proposed	chaq QaghmoH ! %{arg1} je patlh.
 2217	*	proposed	%{arg1} qoD De' SIqwI' ratlhtaHvIS untie nIDlu'.
 2618	*/none	proposed	lughbe' UTF-8 ngutlh %{bytes}. yapbe' Hut'onmey. %{available_bytes} tu'lu'. %{expected_bytes} poQlu'.
-2618	*/operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. yapbe' Hut'onmey. %{available_bytes} tu'lu'. %{expected_bytes} poQlu'.
+2618	*/operation	proposed	%{operation} - lughbe' UTF-8 ngutlh %{bytes}. yapbe' Hut'onmey. %{available_bytes} tu'lu'. %{expected_bytes} poQlu'.
 2618	one/none	proposed	lughbe' UTF-8 ngutlh %{bytes}. yapbe' Hut'onmey. 1 tu'lu'. %{expected_bytes} poQlu'.
-2618	one/operation	proposed	%{operation} — lughbe' UTF-8 ngutlh %{bytes}. yapbe' Hut'onmey. 1 tu'lu'. %{expected_bytes} poQlu'.
+2618	one/operation	proposed	%{operation} - lughbe' UTF-8 ngutlh %{bytes}. yapbe' Hut'onmey. 1 tu'lu'. %{expected_bytes} poQlu'.
 2664	*	proposed	perl: ghuH: latlh Sep lISmeH De'vam lo'laHbe' Perl. Qap pagh:\n%{locales}
 2664	one	proposed	perl: ghuH: latlh Sep lISmeH De' %{locales} lo'laHbe' Perl.

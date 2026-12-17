@@ -1,73 +1,73 @@
 id	case	status	proposal
 1650	.	proposed	nab nobmeH tetlhmey waHlu'taH. chu'lu'pu'be'.
-1653	.	proposed	ngutlh tammeH SImmeH Degh — veHmey ngu'laHchu'be' Perl.
+1653	.	proposed	ngutlh tammeH SImmeH Degh - veHmey ngu'laHchu'be' Perl.
 1654	.	proposed	nab nobmeH tetlh lunungnIS nab DI'onmey.
-1692	.	proposed	%{arg1} — lughbe' nab ghantoH: %{protosv}
-1748	.	proposed	ngutlh tammeH SImmeH Degh — lughbe' veHmey "\\N{U+%{min}}-\\N{U+%{max}}".
-1749	.	proposed	ngutlh tammeH SImmeH Degh — lughbe' veHmey "\\x{%{min}}-\\x{%{max}}".
+1692	.	proposed	%{arg1} - lughbe' nab ghantoH: %{protosv}
+1748	.	proposed	ngutlh tammeH SImmeH Degh - lughbe' veHmey "\\N{U+%{min}}-\\N{U+%{max}}".
+1749	.	proposed	ngutlh tammeH SImmeH Degh - lughbe' veHmey "\\x{%{min}}-\\x{%{max}}".
 1775	.	proposed	EOF pawpa', De' mIr vanmeH %{arg1}%{arg2}%{arg3} SamlaHbe' Perl.
 1778	.	proposed	ngutlh %{arg1} ghovbe' Perl. tut %{arg3} retlhDaq Daq per <-- HERE: %{arg2}<-- HERE
 1779	.	proposed	%{arg1}%{arg2} tlha' pong lughbe'.
 1780	.	proposed	mu' le' 'oHbe' CORE::%{arg1}'e'.
 1826	.	proposed	ghantoHDaq ^ lo'lu'pa', ngoq Sep vay' tu'lu'nIS.
-1830	.	proposed	dispatch — ghantoHmey rarmeH ngoqvam lo'laHbe' Perl.
-1831	.	proposed	dispatch — ghantoHmey rarmeH 'ay'vam lo'laHbe' Perl.
-1832	.	proposed	dispatch — ghantoHmey rarlu'DI', jonmeH pong lo'qa' net tuch.
-1833	.	proposed	dispatch — ghantoHmey rarlu'DI', tay'laHbe' cha' jonmeH 'ay'mey. luchevnISlu'.
+1830	.	proposed	dispatch - ghantoHmey rarmeH ngoqvam lo'laHbe' Perl.
+1831	.	proposed	dispatch - ghantoHmey rarmeH 'ay'vam lo'laHbe' Perl.
+1832	.	proposed	dispatch - ghantoHmey rarlu'DI', jonmeH pong lo'qa' net tuch.
+1833	.	proposed	dispatch - ghantoHmey rarlu'DI', tay'laHbe' cha' jonmeH 'ay'mey. luchevnISlu'.
 1834	.	proposed	ghantoH lo'lu'DI', De' jonmeH vay' poQlu'.
-1835	.	proposed	dispatch ghantoH — regex ngoq 'ay'mey lo'laHbe' Perl.
-1836	.	proposed	dispatch ghantoH — jonmeH 'ay'mey chevmeH SIrlop ghItlh chImbe' poQlu'.
-1837	.	proposed	dispatch vay'pu' ghantoH — ngaQHa'moHwI' "%{arg1}" lo'qa'lu'pu'.
+1835	.	proposed	dispatch ghantoH - regex ngoq 'ay'mey lo'laHbe' Perl.
+1836	.	proposed	dispatch ghantoH - jonmeH 'ay'mey chevmeH SIrlop ghItlh chImbe' poQlu'.
+1837	.	proposed	dispatch vay'pu' ghantoH - ngaQHa'moHwI' "%{arg1}" lo'qa'lu'pu'.
 1838	.	proposed	lughbe' Dol field ghantoH.
-1839	.	proposed	Dol — field chang'engmey tlha'nIS ... .
-1840	.	proposed	Dol — chuvbogh De' Hoch HevmeH QavnIS vay'pu'. ... lo' net tuch.
-1841	.	proposed	Dol — chuvbogh De' Hoch HevmeH QavnIS vay'pu'.
-1842	.	proposed	Dol — ... tlha'laHbe' field.
-1843	.	proposed	Dol — SIrlopmey bIHnIS field pongmey'e'.
-1844	.	proposed	Dol field ghantoH — ngaQHa'moHwI' De' 'ay' je chang'engmey poQlu'.
+1839	.	proposed	Dol - field chang'engmey tlha'nIS ... .
+1840	.	proposed	Dol - chuvbogh De' Hoch HevmeH QavnIS vay'pu'. ... lo' net tuch.
+1841	.	proposed	Dol - chuvbogh De' Hoch HevmeH QavnIS vay'pu'.
+1842	.	proposed	Dol - ... tlha'laHbe' field.
+1843	.	proposed	Dol - SIrlopmey bIHnIS field pongmey'e'.
+1844	.	proposed	Dol field ghantoH - ngaQHa'moHwI' De' 'ay' je chang'engmey poQlu'.
 1845	.	proposed	dispatch ghantoHDaq nab rItlu'DI', vay' nob net tuch.
 1846	.	proposed	ghu' waHmeH neH choHlaHbogh regex lo' net chaw'.
-1847	.	proposed	dispatch ghantoH — naDev nab rItlaHbe' Perl.
-1848	.	proposed	dispatch-on ghantoH — NumEq() lo'meH Doch noblu'bogh ghItlhnISlu'chu'.
+1847	.	proposed	dispatch ghantoH - naDev nab rItlaHbe' Perl.
+1848	.	proposed	dispatch-on ghantoH - NumEq() lo'meH Doch noblu'bogh ghItlhnISlu'chu'.
 1849	.	proposed	lughbe' Dol ghantoH.
-1850	.	proposed	vay'mey ghantoH — lughbe' ... Daq.
-1851	.	proposed	vay'mey ghantoH — chuvbogh De' Hoch HevmeH wa' 'ay' neH chaw'lu'.
-1852	.	proposed	vay'mey ghantoH — HeHDaq 'oHnIS ...'e'.
-1853	.	proposed	vay'mey — chuvbogh De' Hoch HevmeH QavnIS 'ay'. ... lo' net tuch.
-1854	.	proposed	vay'pu' ghantoH — wa'logh neH ... lo' net chaw'.
-1855	.	proposed	vay'pu' ghantoH — chuvbogh De' Hoch HevmeH wa' 'ay' neH chaw'lu'.
-1856	.	proposed	vay'pu' ghantoH — ngaQHa'moHwI' De' 'ay' je chang'engmey poQlu'.
-1857	.	proposed	vay'pu' ghantoH — QavnIS ... .
-1858	.	proposed	vay'pu' — chuvbogh De' Hoch HevmeH QavnIS 'ay'. ... lo' net tuch.
-1859	.	proposed	vay'pu' ghantoH — ngaQHa'moHwI'vaD SIrlop, ^ lo'bogh De' 'ay' pagh pagh noblu'DI' nab rItmeH mIw neH chaw'lu'.
-1860	.	proposed	dispatch ghantoH — SImmeH ngoqvam lo'laHbe' Perl.
-1862	.	proposed	dispatch ghantoH — naDev method rItlaHbe' Perl.
-1863	.	proposed	dispatch ghantoH — lughbe' mI' mojmoHmeH mIw.
+1850	.	proposed	vay'mey ghantoH - lughbe' ... Daq.
+1851	.	proposed	vay'mey ghantoH - chuvbogh De' Hoch HevmeH wa' 'ay' neH chaw'lu'.
+1852	.	proposed	vay'mey ghantoH - HeHDaq 'oHnIS ...'e'.
+1853	.	proposed	vay'mey - chuvbogh De' Hoch HevmeH QavnIS 'ay'. ... lo' net tuch.
+1854	.	proposed	vay'pu' ghantoH - wa'logh neH ... lo' net chaw'.
+1855	.	proposed	vay'pu' ghantoH - chuvbogh De' Hoch HevmeH wa' 'ay' neH chaw'lu'.
+1856	.	proposed	vay'pu' ghantoH - ngaQHa'moHwI' De' 'ay' je chang'engmey poQlu'.
+1857	.	proposed	vay'pu' ghantoH - QavnIS ... .
+1858	.	proposed	vay'pu' - chuvbogh De' Hoch HevmeH QavnIS 'ay'. ... lo' net tuch.
+1859	.	proposed	vay'pu' ghantoH - ngaQHa'moHwI'vaD SIrlop, ^ lo'bogh De' 'ay' pagh pagh noblu'DI' nab rItmeH mIw neH chaw'lu'.
+1860	.	proposed	dispatch ghantoH - SImmeH ngoqvam lo'laHbe' Perl.
+1862	.	proposed	dispatch ghantoH - naDev method rItlaHbe' Perl.
+1863	.	proposed	dispatch ghantoH - lughbe' mI' mojmoHmeH mIw.
 1880	.	proposed	dispatch ghantoH DechDI' cha' Deghmey (""), De' polmeH Daqmey De' chel net tuch.
-1881	.	proposed	dispatch-on 'ay' — jonmeH pong %{arg1} lo'qa'lu'pu'.
+1881	.	proposed	dispatch-on 'ay' - jonmeH pong %{arg1} lo'qa'lu'pu'.
 2094	hex	proposed	wa'maH jav mI' pat ngutlh 'oHbe'mo' %{character}'e', %{escape} vanchoH. "%{resolved}" wIv Perl.
 2094	octal	proposed	chorgh mI' pat ngutlh 'oHbe'mo' %{character}'e', %{escape} vanchoH. "%{resolved}" wIv Perl.
-2096	.	proposed	@%{arg2}::ISA — package %{arg1} SamlaHbe' Perl.
-2097	.	proposed	%{arg1}->%{arg2}() — package %{arg3} pong ngaSmo' @%{arg4}::ISA, nej Perl 'ach SamlaHbe'. (chaq DalI' 'e' DalIjpu'?)
+2096	.	proposed	@%{arg2}::ISA - package %{arg1} SamlaHbe' Perl.
+2097	.	proposed	%{arg1}->%{arg2}() - package %{arg3} pong ngaSmo' @%{arg4}::ISA, nej Perl 'ach SamlaHbe'. (chaq DalI' 'e' DalIjpu'?)
 2102	.	proposed	elseif DaqDaq elsif yIghItlh.
-2116	binary	proposed	cha' mI' pat — lughbe'mo' mI' ngutlh '%{digit}', buSHa' Perl.
-2116	hexadecimal	proposed	wa'maH jav mI' pat — lughbe'mo' mI' ngutlh '%{digit}', buSHa' Perl.
-2116	octal	proposed	chorgh mI' pat — lughbe'mo' mI' ngutlh '%{digit}', buSHa' Perl.
+2116	binary	proposed	cha' mI' pat - lughbe'mo' mI' ngutlh '%{digit}', buSHa' Perl.
+2116	hexadecimal	proposed	wa'maH jav mI' pat - lughbe'mo' mI' ngutlh '%{digit}', buSHa' Perl.
+2116	octal	proposed	chorgh mI' pat - lughbe'mo' mI' ngutlh '%{digit}', buSHa' Perl.
 2118	.	proposed	ghu' waHmeH ngoqDaq = tu'lu'. == yIlo'.
 2122	.	proposed	lI'be' %{arg1} ru'moHmeH mIw.
-2124	.	proposed	%{arg3} — nab ghantoH '%{arg1}' tam DI'on 'prototype(%{arg2})'.
+2124	.	proposed	%{arg3} - nab ghantoH '%{arg1}' tam DI'on 'prototype(%{arg2})'.
 2128	.	proposed	chaq QaghmoH mIw SeHmeH Degh (%{arg1}) patlh.
 2129	.	proposed	"%{arg1}" tetlh Dechbe' ( ).
 2132	.	proposed	ghu' waHmeH ngoqDaq mu' mob tu'lu'.
 2134	.	proposed	tlhochchuq nab ghantoHmey:%{function}%{current} %{proposed} je
-2136	.	proposed	BEGIN ngoq 'ay' — nab ghantoH buSHa' Perl.
-2137	.	proposed	BEGIN ngoq 'ay' — DI'on buSHa' Perl.
+2136	.	proposed	BEGIN ngoq 'ay' - nab ghantoH buSHa' Perl.
+2137	.	proposed	BEGIN ngoq 'ay' - DI'on buSHa' Perl.
 2145	.	proposed	chaq QaghmoH San'on SImmeH Degh %{arg1} patlh.
-2146	.	proposed	%{arg1} — $[ lo'lu'. ($] DaHech'a'?)
-2147	.	proposed	stat — vay' moj vay'mey noblu'bogh. (stat %{name} DaHech'a'?)
-2148	.	proposed	stat — vay' moj vay'mey noblu'bogh.
+2146	.	proposed	%{arg1} - $[ lo'lu'. ($] DaHech'a'?)
+2147	.	proposed	stat - vay' moj vay'mey noblu'bogh. (stat %{name} DaHech'a'?)
+2148	.	proposed	stat - vay' moj vay'mey noblu'bogh.
 2149	.	proposed	pagh De' tu'lu'DI', lI'be' %{arg1}.
-2150	.	proposed	sort — DaymeH "%{arg1} %{arg2}" lo'lu'.
+2150	.	proposed	sort - DaymeH "%{arg1} %{arg2}" lo'lu'.
 2152	.	proposed	/%{arg1}/ DaqDaq "%{arg2}" ghItlhlu'chugh qaq 'e' pIH Perl.
 2153	.	proposed	vay'pu' ponglu'be'chugh reH bI'reSvo' tagh each.
 2154	.	proposed	vay'mey ponglu'be'chugh reH bI'reSvo' tagh each.
