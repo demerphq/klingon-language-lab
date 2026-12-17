@@ -6,7 +6,8 @@ use File::Temp qw(tempdir);
 use File::Copy qw(copy);
 
 my $tmp = tempdir(CLEANUP => 1);
-mkdir "$tmp/$_" or die $! for qw(bin research);
+mkdir "$tmp/$_" or die $! for qw(bin research lib lib/Klingon);
+copy("lib/Klingon/Drafts.pm", "$tmp/lib/Klingon/Drafts.pm") or die $!;
 copy('bin/compare-xperl', "$tmp/bin/compare-xperl") or die $!;
 open my $out, '>', "$tmp/research/xperl.jsonl" or die $!;
 print $out encode_json({revision => 'test'}), "\n";

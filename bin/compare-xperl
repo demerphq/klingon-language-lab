@@ -3,6 +3,8 @@ use v5.20;
 use warnings;
 use FindBin qw($Bin);
 use JSON::PP;
+use lib "$Bin/../lib";
+use Klingon::Drafts;
 use open ':std', ':encoding(UTF-8)';
 
 my $mode = shift // 'summary';
@@ -39,17 +41,9 @@ sub cell {
 
 my %draft;
 if ($mode eq 'drafts') {
-    for my $name (qw(arity data)) {
-        open my $fh, '<:encoding(UTF-8)', "$Bin/../research/$name.tsv" or die $!;
-        scalar <$fh>;
-        while (<$fh>) {
-            chomp;
-            my ($id, $case, $status, $text) = split /\t/, $_, -1;
-            die "$name.tsv line $.: invalid proposal\n"
-                unless $id =~ /^\d+$/ && length $case && $status eq 'proposed' && length $text;
-            die "Duplicate $id/$case\n" if exists $draft{"$id/$case"};
-            $draft{"$id/$case"} = $text;
-        }
+    my $rows = Klingon::Drafts::read_cases("$Bin/../research");
+    for my $id (keys %$rows) {
+        $draft{"$id/$_"} = $rows->{$id}{$_}{text} for keys %{$rows->{$id}};
     }
     say join "\t", qw(id case English XPerl proposed);
 }
@@ -82,7 +76,10 @@ while (<$in>) {
         next unless defined $en || defined $tlh;
         if ($mode eq 'drafts') {
             my $text = delete $draft{"$id/$case"} // next;
-            die "$id/$case missing source\n" unless defined $en && defined $tlh;
+            $en //= $templates->{en} if !ref $templates->{en};
+            $en //= $templates->{en}{'*'} if ref $templates->{en};
+            $en = '[see selector tree]' if !defined $en || ref $en;
+            $tlh //= '[missing]';
             say join "\t", $id, $case, map { cell($_) } $en, $tlh, $text;
             next;
         }

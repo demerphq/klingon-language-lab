@@ -1,0 +1,55 @@
+#!/usr/bin/env perl
+use v5.20;
+use warnings;
+use FindBin qw($Bin);
+use lib "$Bin/../lib";
+use Klingon::Drafts;
+use Digest::SHA;
+use JSON::PP;
+
+die "Usage: $0 XPERL_DIRECTORY\n" unless @ARGV == 1;
+my $root = "$Bin/../research";
+my $cases = Klingon::Drafts::read_cases($root);
+open my $snapshot, '<:raw', "$root/xperl.jsonl" or die "Run bin/extract-xperl first: $!";
+my $meta = decode_json(scalar <$snapshot>);
+chdir $ARGV[0] or die "$ARGV[0]: $!";
+for my $name (qw(diag_conf.pl diag_op_conf.pl)) {
+    open my $fh, '<:raw', $name or die "$name: $!";
+    die "Snapshot differs from $name at $meta->{revision}\n"
+        unless Digest::SHA->new(256)->addfile($fh)->hexdigest eq $meta->{sha256}{$name};
+}
+require './regen/diag_lib.pm';
+my $conf = do './diag_conf.pl' or die $@ || $!;
+my $catalog = Diag::Migration::diagnostics($conf);
+my (@sets, $static, $dynamic, $total, $reviewed, $complete, $retained);
+for my $d (sort { $a->{number} <=> $b->{number} } @$catalog) {
+    my $id = $d->{number};
+    my $en = Diag::Migration::template_cases($d, 'en');
+    if (!@$en) { ++$dynamic; next }
+    ++$static;
+    my $tlh = Diag::Migration::template_cases($d, 'tlh');
+    my @target = @$tlh ? @$tlh : @$en;
+    $total += @target;
+    my $draft = delete $cases->{$id} or next;
+    my @edited;
+    for my $row (@target) {
+        my $path = join('/', @{$row->{selectors}}) || '.';
+        my $new = delete $draft->{$path} or die "$id/$path has no decision\n";
+        if ($new->{status} eq 'retain') {
+            die "$id/$path does not match the retained text\n"
+                unless @$tlh && $row->{template} eq $new->{text};
+            ++$retained;
+        }
+        push @edited, { %$row, template => $new->{text} };
+        ++$reviewed;
+    }
+    die "$id has extra cases: " . join(', ', keys %$draft) . "\n" if keys %$draft;
+    ++$complete;
+    push @sets, { number => $id, code => $d->{code}, source_cases => $en, cases => \@edited };
+}
+die "Unknown diagnostic IDs: " . join(', ', keys %$cases) . "\n" if keys %$cases;
+my $doc = { target_language => 'tlh', template_sets => \@sets };
+Diag::Migration::apply_translation_table($catalog, $doc);
+printf STDERR "%d/%d diagnostics, %d/%d cases (%d retained), %d dynamic\n",
+    $complete, $static, $reviewed, $total, $retained // 0, $dynamic;
+print JSON::PP->new->canonical->pretty->utf8->encode($doc);

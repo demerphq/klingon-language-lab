@@ -124,3 +124,26 @@ Start with `bin/compare-xperl show 1006 1035 1087 1120 1172`. These
 examples distinguish a reference, a reference to a particular type,
 and dereferencing. A glossary entry should explain how to express all
 three and distinguish Perl references from references to documentation.
+
+## Making an XPerl worksheet
+
+Use a trusted checkout at the same revision as the extracted corpus.
+
+```sh
+bin/export-xperl ~/git_tree/perldev/xperl > /tmp/perldiag_trans_tlh.json
+```
+
+The exporter checks the hashes of both source catalogues and uses
+XPerl's own worksheet loader in memory. It writes JSON to standard
+output and coverage to standard error. It changes no XPerl files.
+The worksheet contains whole diagnostics, including every Klingon
+selector case. When no Klingon exists, start with the English paths.
+Dynamic messages have no templates to translate.
+
+Add batches to `research/diagnostics/*.tsv` using the header in
+`research/data.tsv`. Write `proposed` for new wording. Use `retain`
+only after reviewing an existing case and copying it verbatim. Escape
+tabs, carriage returns, line feeds and backslashes as `\t`, `\r`,
+`\n` and `\\`. An absent decision leaves the diagnostic pending.
+The exporter rejects incomplete sets, duplicate decisions and stale
+retained text. Case counts refer to stored paths, not runtime branches.
