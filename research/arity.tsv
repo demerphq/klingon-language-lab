@@ -1,0 +1,5 @@
+id	case	status	proposal
+1404	.	proposed	%{name} — yapbe' Dochmey lunoblu'bogh.
+1405	.	proposed	%{name} — 'Iq Dochmey lunoblu'bogh.
+1500	too_few	proposed	%{function} — yapbe' Dochmey lunoblu'bogh.
+1500	too_many	proposed	%{function} — 'Iq Dochmey lunoblu'bogh.

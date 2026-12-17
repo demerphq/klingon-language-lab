@@ -66,3 +66,9 @@ letters. It does not analyse morpheme boundaries. CPAN also has
 [Lingua::Klingon::Collate](https://metacpan.org/release/PNE/Lingua-Klingon-Collate-1.03).
 
 Run `prove t` to test lookup and import in a temporary directory.
+
+## XPerl diagnostics
+
+The [comparative study](research/README.md) describes the multilingual
+corpus, the [word counts](research/terms.tsv) and the first proposed
+translations. These drafts are separate from the dictionary.

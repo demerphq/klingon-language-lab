@@ -1,0 +1,115 @@
+# Translating XPerl diagnostics into Klingon
+
+## First case study
+
+What does a call supply too few of? In XPerl, the same diagnostic can
+describe a missing operand to a unary operator or an argument to a call.
+The number of supplied items matters even when one item contains a
+large amount of data.
+
+Compare these messages side by side with their other translations.
+
+```sh
+bin/compare-xperl show 1404 1405 1500 2431
+bin/compare-xperl show argcheck argelem argdefelem
+```
+
+| Diagnostic | Evidence in XPerl |
+| --- | --- |
+| 1404 and 1405 | The Klingon templates repeat the English. In `op.c`, `Perl_newYIELD_FROMOP` uses both messages for a unary operator. The name may be literal or come from the operation vocabulary. |
+| 1500 | In `pp.c` the comparison uses the argument count. The Klingon draft contrasts little and much data. The Chinese version explicitly refers to what was passed to the function. |
+| 2431 | In `pp.c`, `S_argc_error` distinguishes an exact count from a minimum or maximum. German and Chinese preserve these distinctions. The Klingon templates still contain English words. |
+
+The Turkish versions of 1404 and 1405 describe what was supplied.
+The Chinese versions focus on quantity. Together they suggest a
+paraphrase that counts individual things supplied. The Finnish versions
+also make the operation explicit. We can put its name in a heading so
+that the inserted text need not take a Klingon suffix.
+
+### Proposed wording
+
+[Four draft templates](arity.tsv) use the same pair of predicates.
+For example, substituting `yield_from` gives
+
+| Draft | Literal reading |
+| --- | --- |
+| `yield_from — yapbe' Dochmey lunoblu'bogh.` | The things supplied are insufficient. |
+| `yield_from — 'Iq Dochmey lunoblu'bogh.` | The things supplied are too numerous. |
+
+The verbs [yap](https://lists.kli.org/archives/list/tlhingan-hol%40lists.kli.org/thread/35TADKVVKHE5H3YFBJGROW2GP4THIMMV/)
+and ['Iq](https://lists.kli.org/archives/list/tlhingan-hol%40lists.kli.org/thread/CIRORBUYVVC7MP6R4KIFMBE5MV2IDD4S/)
+supply the contrast. The first takes the negative suffix `-be'`.
+
+In `Dochmey lunoblu'bogh`, the things are the object of giving, so
+`Dochmey` precedes the verb. With an indefinite giver, `lu-` marks
+the plural object and `-lu'` leaves the giver unspecified. The suffix
+`-bogh` makes the clause relative. The entire phrase is the subject
+of the main predicate. See the KLI lessons on
+[relative clauses](https://www.kli.org/duolingo/use-relative-clauses/)
+and [indefinite subjects](https://www.kli.org/duolingo/use-unknown-subjects/).
+
+This is a proposed paraphrase. We have no evidence here that speakers
+use it as a technical term. For independent review, show a reader the
+two lines without the English and ask which input to change. Check
+zero, one and several supplied items. Can the reader tell whether to
+change the number of items or the contents of an item? Would the same
+phrase work for a subroutine call and an operator?
+
+Keep 2431 separate until the wording preserves the actual count and all
+three possible bounds. An actual count of two and an expected count of
+three can mean either exactly three or at least three. Supplying four would
+fix only the latter case for a simple positional call.
+
+## Corpus and method
+
+This analysis uses XPerl revision
+`edbff653281d7ab75fc70c70df553202a8c396c8`. Both source files were clean.
+Run from the Klingon directory with a trusted checkout. The extractor
+executes XPerl's two Perl configuration files.
+
+```sh
+bin/extract-xperl ~/git_tree/perldev/xperl > research/xperl.jsonl
+bin/compare-xperl summary
+bin/compare-xperl queue > /tmp/xperl-review.tsv
+bin/compare-xperl groups > /tmp/xperl-groups.tsv
+bin/compare-xperl terms > research/terms.tsv
+prove t
+```
+
+The local JSON Lines file starts with the revision, source hashes and
+language codes. Each subsequent record contains a diagnostic or an
+operation with the original language variants. The generated corpus
+stays out of Git. The drafts and counts can be reviewed independently.
+
+Of 1,753 diagnostics, 1,730 have templates in all 21 languages, 19 have
+only English and four are dynamic. All 209 Klingon operation entries
+are marked draft. Of their default forms, 102 match English exactly.
+
+The queue compares literal selector paths. A dot denotes an unbranched
+template. Among matching diagnostic paths, 347 identical pairs contain
+a word detected by the filter, 17 other pairs are identical and 1,633
+differ. Another 74 paths appear only in English and eight only in
+Klingon. A wildcard may cover a more specific path in another language.
+These figures describe stored text. Runtime coverage also depends on
+selector resolution and plural rules. The groups report replaces
+placeholder names with a common marker to find repeated English phrasing.
+Check parameter roles before reusing a translation.
+
+[Term counts](terms.tsv) include differing pairs with at least ten
+other languages at the same path. We remove named placeholders and
+count each shared word once per pair. The filter accepts ASCII words
+of at least three letters with an optional initial capital and folds
+that capital. It misses inflected loans such as `referenceDaq`.
+It can also mistake a Klingon word for an English one.
+
+The first count ranks words present in at most one other translation
+of that case. The second counts every eligible pair sharing the word.
+This measures spelling overlap. Languages using different scripts or
+inflections will tend to share fewer spellings. The translations share
+a source and may share mistakes. Use the ranking to find examples,
+then check the Perl meaning and ask speakers to evaluate the wording.
+
+Start with `bin/compare-xperl show 1006 1035 1087 1120 1172`. These
+examples distinguish a reference, a reference to a particular type,
+and dereferencing. A glossary entry should explain how to express all
+three and distinguish Perl references from references to documentation.
