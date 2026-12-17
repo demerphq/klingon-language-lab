@@ -49,3 +49,22 @@ For 2962 the name of the first parameter triggers the deprecated
 inference. The action is to declare the predicate explicitly. In 2963
 an earlier clause accepts everything. In 2964 the diagnostic identifies
 an earlier clause without asserting that it accepts every input.
+
+## Counts and resumption
+
+The [numeric and iterator cases](diagnostics/counts.tsv) use the
+operators to distinguish division by zero from a modulus of zero.
+Finnish makes the calculation of a remainder explicit in 1002. XPerl
+requires `%%` in a template to produce a literal percent sign.
+
+In 2187, infinity alone would miss a case. The repetition operator
+also accepts NaN as an operand and warns that it has no effect.
+See *Non-finite repeat count does nothing* in `pod/perldiag.pod`.
+The German and French versions of 2373 specify loss of precision,
+which is the intended reading of `qarHa'choH mI'`.
+
+For 2812 the Finnish wording uses `tuettu` (supported), whereas
+Turkish and Chinese use the negative. XPerl reports a match it
+cannot suspend. Retaining that restriction matters because it keeps
+the diagnostic from condemning every active match. The draft uses
+`lajlaHbe'bogh Perl` (which Perl cannot accept).

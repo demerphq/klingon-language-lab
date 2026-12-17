@@ -1,0 +1,52 @@
+id	case	status	proposal
+1001	.	proposed	/ — pagh lo'lu'DI' boqHa''egh net tuch.
+1002	.	proposed	%% — mI' chuv SImmeH pagh lo' net tuch.
+1013	.	proposed	Dol mI'mey veH HurDaq mI' mIr DuvwI' tu'lu'.
+1018	.	proposed	pack() — yapbe' qawHaq.
+1026	.	proposed	RNG::Provider Dol 'oHnIS ${^RNG}'e' pagh undef 'oHnIS.
+1053	.	proposed	lujpu'bogh lIngwI' taHmoHqa'laH pagh.
+1056	.	proposed	RNG raS'IS So'lu'bogh lo' net tuch.
+1067	.	proposed	lIngwI' rI'lu'pu'.
+1068	.	proposed	taHqa'meH Dotlh pollu'bogh ghajbe' lIngwI' yevpu'bogh.
+1086	.	proposed	vec — lvalue poQlu'taHvIS yapbe' qawHaq.
+1095	.	proposed	Drand48 (Perl qoD) — loS Hut'on neH ngaSnIS RNG::Seed.
+1096	.	proposed	taghmeH Hut'onmey tatlhbe' RNG::SeedBase::bytes().
+1116	.	proposed	builtin::rand_bytes() — tInqu' Hut'on mI'.
+1117	.	proposed	builtin::rand_bytes() — Dol mI' poQlu'. Dop net tuch.
+1119	.	proposed	lIngwI' Dotlh cherlaH pagh.
+1127	.	proposed	lIngwI' taHqa'meH Dotlh naw'laH pagh.
+1128	.	proposed	generator::running — lIngwI'mey lunobnISlu'.
+1129	.	proposed	lughbe' lIngwI'.
+1130	.	proposed	lughbe' DuvwI' Dotlh.
+1131	.	proposed	iterator->new — ngoq De' SIqwI' poQlu'.
+1143	.	proposed	yield — QaptaHbogh gen HurDaq lo'lu'.
+1165	.	proposed	gen HurDaq %{keyword} lo'lu'.
+1195	.	proposed	gho De' polmeH Daq Da %{arg1} 'e' chaw'be' Perl.
+1239	.	proposed	tetlh tInmoHlu'taHvIS yapbe' qawHaq.
+1258	.	proposed	foreach — gho De' polmeH Daq 24DIch tlha'bogh DaqvaD De' SIqwI' maq net tuch.
+1259	.	proposed	foreach — De' SIqwI' maqchugh vay', gho De' polmeH Daqmey 'aqroS 256.
+1303	.	proposed	tIrbogh De' tInmoHlu'taHvIS yapbe' qawHaq.
+1304	.	proposed	De' mIr tInmoHlu'taHvIS yapbe' qawHaq.
+1533	.	proposed	%{arg3} — %{arg2} Dol mI' mojmoHlaH pagh.
+1534	.	proposed	%{arg3} — %{arg2} mI' mojmoHlaH pagh.
+1819	.	proposed	qawHaq 'Iqqu' poQlu'. yapbe' qawHaq.
+1989	.	proposed	vay'mey tInmoHlu'taHvIS yapbe' qawHaq.
+2187	.	proposed	x — Inf, -Inf, NaN ghap lo'lu'mo' paghlogh vanglu'.
+2188	.	proposed	x — mI' Dop lo'lu'mo' paghlogh vanglu'.
+2236	.	proposed	%{arg2} — mI' 'oHbe' "%{arg1}"'e' noblu'bogh.
+2237	.	proposed	mI' 'oHbe' "%{arg1}"'e' noblu'bogh.
+2238	.	proposed	++ — 0 Da "%{arg1}" noblu'bogh.
+2373	.	proposed	alpha->numify() lo'lu'DI' qarHa'choH mI'.
+2436	.	proposed	perl:??? — yapbe' qawHaq.
+2617	log	proposed	%{value} — %{operation} SImlaH pagh.
+2617	sqrt	proposed	%{value} — %{operation} SImlaH pagh.
+2795	.	proposed	RNG — lughbe' nom QapmeH DelwI'.
+2797	.	proposed	iter() — Hal rI'laHbogh vay' poQlu'.
+2803	.	proposed	ngoq SepDaq taHtaHvIS choH ru' lajlaHbe'bogh Perl, yield lo' net tuch.
+2812	.	proposed	ngoq SepDaq taHtaHvIS regex ghantoH meybogh 'ay' lajlaHbe'bogh Perl, yev net tuch.
+2893	.	proposed	ngoq Sep Say'moHwI' loStaHvIS vay', yield lo' net tuch.
+2929	.	proposed	sort ngoq 'ay'Daq, regex ngoq 'ay'Daq, defer ngoq 'ay'Daq, latlh pat nab rI'qa'lu'bogh qoDDaq je yield lo' net tuch.
+2930	.	proposed	yield_from — wa' lIngwI' neH poQlu'.
+2931	.	proposed	iterator->new — DuvwI' lIngwI' ghap Dabogh ngoq De' SIqwI' lajlaHbe'.
+2940	.	proposed	iter() — tetlh poQlu'DI' neH lo' net chaw'.
+2941	.	proposed	iter() — tetlh poQlu'DI' neH lo' net chaw'.
