@@ -100,3 +100,27 @@ XML fragments 01 through 26. The [Perl glossary](../data/perl.tsv)
 lists exact spellings and optional explanations. Automated checks
 compare those spellings and placeholders across each pair of templates.
 They cannot judge Klingon usage or identify every future Perl literal.
+
+## Packing and formatting
+
+In the [format diagnostics](diagnostics/pack.tsv), letter case is part
+of the instruction. A signed `c` wraps 128 to −128 and unsigned `C`
+wraps 256 to zero. Check the two paths with XPerl.
+
+```sh
+./perl -Ilib -we 'for my $format (qw(c C)) {
+    my $n = $format eq "c" ? 128 : 256;
+    print unpack($format, pack($format, $n)), "\n";
+}'
+```
+
+Chinese 2207 describes truncation to one byte. German *umgebrochen*
+could suggest wrapping a line. The conversion to `U8` in `pp_pack.c`
+and the examples in `pod/perldiag.pod` resolve this. In 1089 English
+capitalizes the first word of the sentence. We use lowercase `pack`
+in the message so readers can search for the built-in.
+
+In 1060 Chinese makes the prohibition on an additional count explicit.
+In 1132 the same length/code pair requests data beyond the end of the
+buffer. Preserve the slash in both messages so readers can identify
+the template syntax.
