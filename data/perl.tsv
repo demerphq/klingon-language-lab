@@ -20,3 +20,7 @@ $self	variable	method HevwI'	invocant in a method	pod/perlclass.pod
 $subject	variable	Dol nuDlu'bogh	name formerly used to infer predicate status	pod/perldispatchon.pod
 :predicate	attribute	chovwI' per	explicitly mark a dispatch predicate	pod/perldispatchon.pod
 multi	keyword	nab Sar wIv	select among alternative implementations	pod/perlmultitut.pod
+:blessed_self	attribute	self ngo' pol	store the conventional object in one scalar field	class.c
+:inherited	attribute	'at	take a field from an ancestor	class.c
+:private	attribute	pegh	keep a field private to its owner	class.c
+TEARDOWN	method	Dol lagh	dismantle an instance	class.c

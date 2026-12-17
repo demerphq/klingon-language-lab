@@ -1,0 +1,93 @@
+id	case	status	proposal
+1033	.	proposed	bless lo'meH class wIv 'e' nIDlu'.
+1034	.	proposed	bless lo'meH package jonHa'lu'pu'bogh wIv 'e' nIDlu'.
+1035	.	proposed	bless lo'meH De' SIqwI' wIv 'e' nIDlu'.
+1039	.	proposed	Dol De' SIqwI'vaD bless lo'laHbe' Perl.
+1040	.	proposed	De' SIqwI' 'oHbe'chugh De' 'ay''e', bless lo'laHbe' Perl.
+1041	.	proposed	Degh tetlh ponglu'be'chugh mro_isa_changed_in() rItlaHbe' Perl.
+1042	.	proposed	Degh tetlh ponglu'be'chugh mro_method_changed_in() rItlaHbe' Perl.
+1045	.	proposed	Degh tetlh ponglu'be'chugh wa' tlheghDaq patlhmoHlaHbe' Perl.
+1048	.	proposed	method nejmeH Degh tetlh ponglu'be'bogh lo'laHbe' Perl.
+1050	.	proposed	vay' 'oHbe'chugh field'e', :writer DI'on chellaHbe' Perl.
+1055	.	proposed	method qoDDaq pagh field taghmeH ngoqDaq neH __CLASS__ lo' net chaw'.
+1057	.	proposed	SoS Segh ghajtaH Seghvam. latlh chel net tuch.
+1066	.	proposed	nobmeH pong ghajtaH De' Daqvam. latlh chel net tuch.
+1085	.	proposed	vay' 'oHchugh De' Daq'e' neH :param DI'on chel net chaw'.
+1098	.	proposed	role lo'lu'DI', :isa lo' net tuch.
+1120	.	proposed	vay'pu' De' SIqwI' pIH class_object_from_hash.
+1121	.	proposed	class pong pIH class_object_from_hash.
+1122	.	proposed	class Dol pIH class_object_to_hash.
+1199	.	proposed	'class' 'role' je HurDaq '%{arg1}' lo' net tuch.
+1216	.	proposed	wa' ghomDaq 'Iq role ('aqroS %{arg1}).
+1217	.	proposed	:does DI'on pojtaHvIS Perl, ngutlhmeyvam pIHbe': %{arg1}
+1218	.	proposed	class :isa DI'on pojtaHvIS Perl, ngutlhmeyvam pIHbe': %{arg1}
+1291	.	proposed	lughbe' DI'on De' mIr.
+1455	.	proposed	field %{field} — De' SIqwI' 'oHnIS De' 'ay''e'.
+1456	.	proposed	field %{field} — lughbe' De' SIqwI' Segh.
+1574	.	proposed	%{stash} Dol chenmoHwI' — mob Dochmey lunoblu'bogh mI'.
+1575	.	proposed	wej naQ class %{stash}. DolDaj chenmoHlaHbe' Perl.
+1576	.	proposed	%{stash} Dol chenmoHwI' — nobmeH pongmeyvam ghovbe' Perl: %{paramnames}
+1577	.	proposed	class %{stash} tu'lu'taH. poSmoHqa' net tuch.
+1578	.	proposed	chImbe'mo' @ISA, class %{stash} chenmoHlaHbe' Perl.
+1579	.	proposed	class poQ :isa DI'on. class 'oHbe' %{superclassname}'e'.
+1580	.	proposed	class DI'on %{name} — De' 'ay' poQlu'.
+1581	.	proposed	class DI'on %{name} ghovbe' Perl.
+1584	.	proposed	role %{stash} tu'lu'taH. poSmoHqa' net tuch.
+1585	.	proposed	class 'oHmo' %{stash}'e', role mojlaHbe'.
+1586	.	proposed	chImbe'mo' @ISA, role %{stash} chenmoHlaHbe' Perl.
+1588	.	proposed	field DI'on %{name} ghovbe' Perl.
+1590	.	proposed	package '%{stashhek}' — 'atmeH mIrDaq gho tu'lu'.
+1591	.	proposed	class '%{classname}' tu'lu'be'!
+1595	.	proposed	package pagh Dol De' SIqwI' tu'lu'be'chugh method "%{meth}" rItlaHbe' Perl.
+1596	.	proposed	De' 'ay' tu'lu'be'chugh method "%{meth}" rItlaHbe' Perl.
+1600	.	proposed	role poQ :does DI'on. role 'oHbe' %{role}'e'.
+1602	.	proposed	method chenmoHlu'bogh perlaHbe' %{value}. lughbe' pong.
+1603	.	proposed	lughbe' mro pong: '%{name}'
+1686	.	proposed	%{arg2} Dol lo'lu'DI', %{arg1} method rItlaHbe' Perl.
+1687	.	proposed	method '%{arg1}'mo' tlhochchuq '%{arg2}' '%{arg3}' je.\n
+1688	.	proposed	pongvetlh lo'lu'taHmo', field %{arg2}vaD :param(%{value}) noblaHbe' Perl.
+1690	.	proposed	Segh %{arg3} De' polmeH Daq %{lexname} — class field "%{arg1}" tu'lu'be'.
+1693	.	proposed	method HurDaq field %{arg1} lo' net tuch.
+1694	.	proposed	%{PL_curstash} method — %{fieldstash} field %{arg1} lo' net tuch.
+1697	.	proposed	Heghpu'bogh Dol '%{arg1}'vaD De' SIqwI' chu' chenmoH DESTROY.
+1730	.	proposed	De' SIqwI'vaD bless lo'lu'pu'be'mo', method "%{method}" rItlaHbe' Perl.
+1740	.	proposed	Segh Dol 'oHbe'mo', method %{name} rItlaHbe' Perl.
+1741	.	proposed	Segh Dol 'oHbe'mo', method rItlaHbe' Perl.
+1772	.	proposed	package %{arg2} lo'taHvIS Perl, Dol method %{arg1} SamlaHbe'.
+1773	.	proposed	package %{arg2} lo'taHvIS Perl, Dol method %{arg1} SamlaHbe'. (chaq DalI' 'e' DalIjpu'?)
+2455	.	proposed	field '%{field}'mo' tlhochchuq '%{role1}' '%{role2}' je.\n
+2456	.	proposed	method '%{method}' poQlu', 'ach nobbe' '%{class}'.\n
+2483	.	proposed	'%{class}' — role boqmoHchu'laHbe' Perl:\n
+2515	.	proposed	class '%{class}' — C3 lo'lu'taHvIS boqmoHlu'DI', tlhochchuq patlhmey.
+2516	.	proposed	DaH '%{class}' ngaS tetlh boqmoHlu'bogh.
+2517	.	proposed	SoS Segh '%{parent}' SIchDI' Perl, Qapbe' boqmeH mIw.
+2518	.	proposed	class '%{class}' chenmoHlaHbe' Perl!
+2519	.	proposed	method qoDDaq neH next::method/next::can/maybe::next::method lo' net chaw'.
+2520	.	proposed	next::method/next::can/maybe::next::method — ngaSbogh method SamlaHbe' Perl.
+2521	.	proposed	%{class} — next::method '%{method}' SamlaHbe' Perl.
+2607	.	proposed	%{class_name} Dol chenmoHwI' — nobmeH pong '%{parameter}' poQlu', 'ach tu'lu'be'.
+2747	.	proposed	:blessed_self — SoS Segh motlh ghajnIS class. wa' vay' field poQlu'. DI'onvaD De' 'ay' nob net tuch.
+2748	.	proposed	SoS Segh motlh ghajchugh class, :blessed_self field poQlu'.
+2749	.	proposed	self ngo' — De' SIqwI' motlh 'oHnIS. Dol chu' class lo'taHvIS bless ta'nISlu'pu'.
+2750	.	proposed	DoS ngo' ghajtaH Dol chu' yInbogh.
+2751	.	proposed	Dol chu' — self ngo' taghlu'pu'bogh tu'lu'be'.
+2753	.	proposed	:blessed_self field ghajtaH Segh. maqpu' pagh 'atpu'.
+2757	.	proposed	CONSTRUCT — class pong pagh De' SIqwI'vaD bless lo'lu'pu'bogh poQlu'.
+2758	.	proposed	class qawHaq taghlu'taHvIS pagh jonHa'lu'taHvIS CONSTRUCT lo' net tuch.
+2759	.	proposed	Dol chenmoHlu'pu'DI', latlh Dochmey nob net tuch.
+2760	.	proposed	CONSTRUCT — Dol patlh mIrDaq class chu' tu'lu'nIS.
+2761	.	proposed	qaStaHvIS CONSTRUCT, choH Dol Segh wIvlu'pu'bogh.
+2762	.	proposed	Segh Dol De' — De' SIqwI' 'oHnIS. bless lo'be'nISlu'pu'.
+2763	.	proposed	class qawHaq taghlu'pu'be'chugh method chu' rItlaHbe' Perl.
+2764	.	proposed	field %{field} — :inherited lo'lu'chugh, qempa' Segh poQlu'. taghmeH ngoq, :param, :private, DI'on De' 'ay' je tuchlu'. :inherited lo'qa' net tuch.
+2765	.	proposed	field %{field} — :private lo'lu'chugh, DI'on De' 'ay' :inherited je tuchlu'. :private lo'qa' net tuch.
+2766	.	proposed	field %{field} 'atlu'bogh maq pagh qempa' Segh.
+2767	.	proposed	field %{field} 'atlu'bogh maq qempa' Seghmey law'. Segh lugh ngu'laHbe' Perl.
+2768	.	proposed	qempa' Segh field %{field} peghlu'mo', 'at net tuch.
+2769	.	proposed	field %{field} 'atlu'bogh — Dol patlh mIrDaq qawHaq ghajbogh Segh tu'lu'be'.
+2770	.	proposed	Segh field ngaSwI' %{owner} — vay'pu' De' SIqwI' 'oHnIS.
+2771	.	proposed	Segh Dol Dotlh qonlu'DI', De' SIqwI' 'oHnIS $self'e'. bless lo'nISlu'pu'.
+2772	.	proposed	field taghlu'taHvIS Segh qawHaq jonHa'lu'pu'.
+2773	.	proposed	qaStaHvIS TEARDOWN, Dol Segh wIvlu'pu'bogh choH net tuch.
+2774	.	proposed	Dol patlh mIrDaq tay'laHbe' class chu' qachmey.
+2786	.	proposed	Segh field Dotlh qonlu'DI', %{owner} luponglu'bogh ghajwI'pu' ngu'laHchu'be' Perl.
