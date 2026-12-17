@@ -6,7 +6,7 @@ use File::Copy qw(copy);
 
 my $tmp = tempdir(CLEANUP => 1);
 mkdir "$tmp/$_" or die $! for qw(bin data);
-copy($_, "$tmp/$_") or die $! for qw(bin/lookup bin/import-boqwi data/local.tsv);
+copy($_, "$tmp/$_") or die $! for qw(bin/lookup bin/import-boqwi data/local.tsv data/computing.tsv);
 
 sub lookup {
     open my $fh, '-|', $^X, "$tmp/bin/lookup", @_ or die $!;
@@ -20,6 +20,8 @@ like lookup('tlh', 'mu’ghom'), qr/\tdictionary\t/, 'curly apostrophe';
 like lookup('en', 'DICTION'), qr/^mu'ghom\t/m, 'English substring';
 like lookup('tlh', 'Qap'), qr/succeed.*win/s, 'distinct senses';
 like lookup('tlh', 'QalwI\' Sut'), qr/swimsuit/, 'phrase';
+is lookup("tlh", "Hut'on mIr"), "", "drafts are opt-in";
+like lookup("--computing", "en", "byte string"), qr/Hut'on mIr.*Proposed/, "proposal attributed";
 my $xml = "$tmp/mem-01-b.xml";
 open my $fh, '>', $xml or die $!;
 for my $word (qw(Qa qa ngab nob)) {

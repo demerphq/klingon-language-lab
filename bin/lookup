@@ -19,14 +19,17 @@ sub sort_key {
     return $word;
 }
 
+my $computing = @ARGV && $ARGV[0] eq "--computing" ? shift : undef;
 my $mode = shift // '';
-die "Usage: $0 tlh WORD | en TEXT | list\n"
+die "Usage: $0 [--computing] tlh WORD | en TEXT | list\n"
     unless ($mode eq 'list' && !@ARGV)
         || ($mode =~ /\A(?:tlh|en)\z/ && @ARGV);
 my $raw = join ' ', @ARGV;
 my $query = normalize(decode('UTF-8', $raw, FB_CROAK));
 my @matches;
-for my $file (qw(local.tsv boqwi.tsv)) {
+my @files = qw(local.tsv boqwi.tsv);
+push @files, "computing.tsv" if $computing;
+for my $file (@files) {
     my $path = "$Bin/../data/$file";
     next if $file eq 'boqwi.tsv' && !-e $path;
     open my $fh, '<', $path or die "$path: $!";

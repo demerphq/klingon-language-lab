@@ -1,0 +1,8 @@
+Klingon	part	English	source
+De' 'ay'	n	value (one data item)	Proposed • XPerl 1006
+De' SIqwI'	n	Perl reference	Proposed • XPerl 1006, 1172
+De' mIr	n	string of data, units unspecified	Proposed • XPerl 1015, 1016
+Hut'on mIr	n	byte string	Proposed • XPerl 1093, 1309
+ngutlh mIr	n	character string	Proposed • contrast with Hut'on mIr
+ngutlh mI'	n	character code (numeric code point)	Proposed • XPerl 1223, 1349
+nab	n	subroutine	yIghun • user-defined subroutines

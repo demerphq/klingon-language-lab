@@ -72,3 +72,11 @@ Run `prove t` to test lookup and import in a temporary directory.
 The [comparative study](research/README.md) describes the multilingual
 corpus, the [word counts](research/terms.tsv) and the first proposed
 translations. These drafts are separate from the dictionary.
+
+Use `bin/lookup --computing en "byte string"` to include the
+[programming vocabulary](data/computing.tsv). The source column marks
+proposed senses separately from terminology used by
+[yIghun](https://metacpan.org/release/MSCHWERN/Lingua-tlhInganHol-yIghun-20090601/view/lib/Lingua/tlhInganHol/yIghun.pm).
+The KLI letter codes in the local dictionary refer to sections of its
+[combined word list](https://www.kli.org/about-klingon/new-klingon-words/all/).
+See also the [qep'a' 26 notes on arithmetic](https://www.kli.org/about-klingon/new-language-information/qepa-chamah-javdich-new-words/).
