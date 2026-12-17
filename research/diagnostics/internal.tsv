@@ -1,0 +1,137 @@
+id	case	status	proposal
+1051	.	proposed	pack — Dol mI' HISmoHlaHbe' Perl.
+1077	.	proposed	regexp — NULL 'oH nobmeH De''e'.
+1114	.	proposed	DuvtaHvIS jonHa'lu'pu'bogh De' 'ay' lo'lu'.
+1123	.	proposed	regexp SIqwI'mey QIHlu'pu'.
+1124	.	proposed	regexp ghunmeH ngoq QIHlu'pu'.
+1134	.	proposed	Qugh: not puq Qu' ngeb taghmeH poH wIvlu'.
+1135	.	proposed	Qugh: pad_free po
+1136	.	proposed	Qugh: pad_sv po
+1137	.	proposed	regexp qawHaq QIHlu'pu'.
+1144	.	proposed	vforkmey qImtaHvIS Perl, tlhochchuq qoD De'mey.
+1166	.	proposed	ngoq mu'mey ghovtaHvIS Perl, qaS qoD Qagh (%{operation}).
+1167	.	proposed	ngoq pab pojtaHvIS Perl, qaS qoD Qagh (%{operation}).
+1168	.	proposed	Qugh: mI' pat %{base} pIHbe' Perl.
+1169	.	proposed	Qugh: puq Qu' popen errno laDlu', n=%{count}
+1170	.	proposed	Qugh: quadmath — lughbe' ghantoH "%{format}".
+1171	.	proposed	Qugh: Qapbe' quadmath_snprintf. ghantoH "%{format}".
+1188	.	proposed	ngoq latlh Qaghmo' choH mu' le' '%{arg1}'.
+1190	.	proposed	Huj %{arg1} velqa'.
+1200	.	proposed	SV Segh %{arg2} — magicfuncs DI'on %{arg1} lo'laHbe' Perl.
+1202	.	proposed	%{arg1} — pa' velqa' pollaHbe' Perl.
+1203	.	proposed	regexp opcode QIHlu'pu': %{arg1} > %{arg2}
+1204	.	proposed	magic Segh \\%{arg1} lo'meH mIw Sovbe' Perl.
+1220	.	proposed	magicfuncs->shape — %{arg1} ghovbe' Perl.
+1222	.	proposed	MagicFunctions->ver — %{arg1} lo'laHbe' Perl.
+1225	.	proposed	Qugh: trie chenmoHtaHvIS Perl, rarwI' Segh %{arg1} %{arg2} Sovbe'.
+1226	.	proposed	Qugh: ck_grep, type=%{arg1}
+1227	.	proposed	Qugh: polpu'bogh tIrwI' Daq mI' %{arg1} QIHlu'pu'.
+1228	.	proposed	Qugh: fold_constants — %{arg1} nob JMPENV_PUSH.
+1229	.	proposed	Qugh: leave_scope — tlhochchuq De'mey %{arg1}.
+1230	.	proposed	Qugh: pad_alloc, %{arg1}!=%{arg2}
+1231	.	proposed	Qugh: pad_free curpad, %{arg1}!=%{arg2}
+1232	.	proposed	Qugh: pad_reset curpad, %{arg1}!=%{arg2}
+1233	.	proposed	Qugh: pad_swipe curpad, %{arg1}!=%{arg2}
+1234	.	proposed	Qugh: sv_insert, midend=%{arg1}, bigend=%{arg2}
+1235	.	proposed	sv_upgrade — Segh %{arg1}vo' Segh %{arg2}Daq ghIr.
+1236	.	proposed	cv %{arg1} — qawHaq ngogh jonHa'lu'be'.
+1238	.	proposed	wa'maH jav mI' pat vIHbogh vI' — qoD Qagh ('aqroS juSlu').
+1286	.	proposed	wa'maH jav mI' pat vIHbogh vI' — qoD Qagh ('ellu'DI').
+1296	.	proposed	re::regnames() — NULL 'oH vay'mey 'ay''e'.
+1299	.	proposed	OP_HELEMEXISTSOR — HASH 'ay' 'oHbe' Doch'e' noblu'bogh.
+1360	.	proposed	Qugh: '_charnames::_get_names_info' SamlaHbe' Perl.
+1361	.	proposed	Qugh: '_charnames::_loose_regcomp_lookup' SamlaHbe' Perl.
+1362	.	proposed	Qugh: lughbe' yoymoHmeH tetlh'e' chenmoHlu'pu'bogh Segh mI'.
+1363	.	proposed	Qugh: PerlIO patlh vay'mey QIHlu'pu'.
+1364	.	proposed	Qugh: del_backref, svp=0
+1365	.	proposed	Qugh: cha'logh qawHaq rap jonHa'lu'.
+1366	.	proposed	Qugh: pay' Qapbe' hv_store().
+1367	.	proposed	Qugh: lughbe' MRO!
+1368	.	proposed	Qugh: magic_killbackrefs — backref AV/SV jonHa'lu'pu'.
+1369	.	proposed	Qugh: my_snprintf — qawHaq ru' veH juSlu'.
+1370	.	proposed	Qugh: cv_clone — pad tu'lu'be'.
+1371	.	proposed	Qugh: strftime tu'lu'be'.
+1372	.	proposed	Qugh: reg_scan_name — svname tu'lu'be'.
+1373	.	proposed	Qugh: op_sibling_splice() — NULL 'oH SoS'e'.
+1374	.	proposed	Qugh: paren_name — vay'pu' 'ay'vaD qawHaq SeHlaHbe' Perl.
+1375	.	proposed	Qugh: NULL nob reg_scan_name.
+1376	.	proposed	Qugh: I32_MAX juS savestack.
+1449	.	proposed	Qugh: tlhoy tIq hv pong (%{length}).
+1458	.	proposed	Qugh: veHmey HurDaq 'oH pad Daq mI' %{offset}'e' (%{low}-%{high}).
+1459	.	proposed	Qugh: veHmey HurDaq 'oH pad Daq mI' %{offset}'e'.
+1464	.	proposed	Qugh: nobmeH tIrwI' SachmoHlaHbe' mIw vorgh: base=%{arg2}, sp=%{arg3}, hwm=%{arg4}\n
+1465	.	proposed	SImmeH Degh %{arg2} Segh ngu'laHbe' Perl. BASEOP 'oH 'e' pIH.\n
+1466	.	proposed	Qugh: %{arg4} tu'lu'be'mo', %{arg2}%{arg3} lo'laHbe' Perl.
+1467	.	proposed	Qugh: _tie_it Hutlhmo' %{arg4}, %{arg2}%{arg3} lo'laHbe' Perl.
+1469	.	proposed	Qugh: nl_langinfo() — Doch %{arg2} pIHbe' Perl.
+1473	.	proposed	Qugh: gen_constant_list — %{arg2} nob JMPENV_PUSH.
+1475	.	proposed	Qugh: [%{arg3}] — De' 'ay' %{arg2} pIHbe' Perl.
+1476	.	proposed	Qugh: newFOROP — pushmark pIH Perl. %{arg2} tu'.
+1477	.	proposed	Qugh: newFOROP — refgen(padxv) pIH Perl. %{arg3}Daq refgen(%{arg2}) tu'.
+1478	.	proposed	Qugh: newFOROP — padsv pIH Perl. %{arg3}Daq %{arg2} tu'.
+1479	.	proposed	Qugh: newFOROP — %{arg2}Daq padsv targ %{arg3} tu'lu'. %{arg4} 'oHbe'.
+1480	.	proposed	Qugh: rv2cv_op_cv — lughbe' joqwI'mey %{arg2}.
+1481	.	proposed	Qugh: custom_op_get_field() — lughbe' field %{arg2}.\n
+1482	.	proposed	Qugh: custom OP %{arg2} qonlaHbe' Perl.
+1483	.	proposed	Qugh: sysconf: %{arg2}
+1491	.	proposed	refcnt_inc: fd %{arg2}: %{arg3} <= 0\n
+1492	.	proposed	refcnt_inc: fd %{arg2} < 0\n
+1493	.	proposed	refcnt_dec: fd %{arg2} >= refcnt_size %{arg3}\n
+1494	.	proposed	refcnt_dec: fd %{arg2}: %{arg3} <= 0\n
+1495	.	proposed	refcnt_dec: fd %{arg2} < 0\n
+1496	.	proposed	refcnt: fd %{arg2} >= refcnt_size %{arg3}\n
+1497	.	proposed	refcnt: fd %{arg2}: %{arg3} <= 0\n
+1498	.	proposed	refcnt: fd %{arg2} < 0\n
+1501	.	proposed	Qugh: lughbe' gimme: %{arg2}\n
+1504	.	proposed	Qugh: vay' %{arg2} jonHa'lu'pu'. velqa' chenmoH 'e' nIDlu'.
+1505	.	proposed	Qugh: nobmeH tIrwI' SachmoHlaHbe' XSUB %{arg2}::%{arg3} (%{arg4}): base=%{arg5}, sp=%{arg6}, hwm=%{arg7}\n
+1514	.	proposed	Qugh: De' mIr vanbogh Daq lujuS Deghmey, m=%{arg2}, marks=%{arg3}, level=%{arg4}
+1516	.	proposed	Qugh: '%{arg2}' — utf8 'aDmeH mI' pIHlu'bogh tu'lu'be', aptr=%{arg3} end=%{arg4} cur=%{arg5}, fromlen=%{arg6}
+1517	.	proposed	Qugh: De' mIr wIl law' De' mIr maqlu'bogh wIl puS, aptr=%{arg2}, aend=%{arg3}, buffer=%{arg4}, todo=%{arg5}
+1518	.	proposed	Qugh: regfree — De' ngoq '%{arg2}'
+1519	.	proposed	Qugh: re_dup_guts — De' ngoq '%{arg2}' Sovbe' Perl.
+1520	.	proposed	Qugh: %{arg2}: %{arg3}: mIw %{arg4} pIHbe' Perl.
+1521	.	proposed	Qugh: regexp opcode QIHlu'pu': %{arg2} > %{arg3}
+1522	.	proposed	Qugh: choHbogh REx opcode %{arg2} pIHbe' Perl.
+1523	.	proposed	Qugh: napbogh REx opcode %{arg2} pIHbe' Perl.
+1524	.	proposed	Qugh: mIw Dubpa' Perl, %{arg2} regnode wIvnIS.
+1525	.	proposed	Qugh: paren_elems_to_push, %{arg2} < 0, maxopenparen: %{arg3} parenfloor: %{arg4}
+1526	.	proposed	Qugh: isFOO_lc() — ngutlh ghom '%{arg2}' pIHbe' Perl.
+1527	.	proposed	Qugh: regstclass %{arg2} Sovbe' Perl.
+1528	.	proposed	Qugh: regrepeat() rItlu'. rarwI' Segh %{arg2}='%{arg3}' ghovbe' Perl.
+1529	.	proposed	Qugh: named_buff — joqwI'mey %{arg2} Sovbe' Perl.
+1530	.	proposed	Qugh: named_buff_iter — joqwI'mey %{arg2} Sovbe' Perl.
+1531	.	proposed	Qugh: named_buff_scalar — joqwI'mey %{arg2} Sovbe' Perl.
+1535	.	proposed	Qugh: vay' %{arg2} jonHa'lu'pu'. De'Daj teq 'e' nIDlu'.
+1536	.	proposed	Qugh: sv_chop ptr=%{arg2}, start=%{arg3}, end=%{arg4}
+1537	.	proposed	Qugh: del_backref, *svp=%{arg2}, sv=%{arg3}
+1539	.	proposed	Qugh: vay' %{arg2} jonHa'lu'pu'. %{arg3}Daq velqa'Daj pol 'e' nIDlu'.
+1540	.	proposed	%{arg3} — Huj %{arg2} velqa'.
+1541	.	proposed	%{arg3} — %{arg2}Daq velqa' pollaHbe' Perl.
+1544	.	proposed	Qugh: INTERPCASEMOD bufptr=%{arg2}, bufend=%{arg3}, *bufptr=%{arg4}
+1545	.	proposed	Qugh: yylex, *s=%{arg2}
+1546	.	proposed	lughbe' infix chelwI' De' (%{arg2}). pong <%{arg3}> laDchu'be'.\n
+1547	.	proposed	Qugh: scan_num, *s=%{arg2}
+1550	.	proposed	Qugh: ngogh mIw lo'lu'DI', utf16_textfilter rItlu' (maxlen=%{arg2}).
+1552	.	proposed	Qugh: to_upper_title_latin1 — '%{arg3}' moj '%{arg2}' 'e' pIHbe' Perl.
+1553	.	proposed	Qugh: realloc %{arg2} — lughbe' qawHaq ghom, %{arg3}!=%{arg4}
+1554	.	proposed	Qugh: free %{arg2} — lughbe' qawHaq ghom, %{arg3}!=%{arg4}
+1555	.	proposed	Qugh: lughbe' free %{arg2}, header->next==NULL
+1556	.	proposed	Qugh: lughbe' free %{arg2}, ->next->prev=%{arg3}, header=%{arg4}, ->prev->next=%{arg5}
+1564	.	proposed	De' pojwI' mI'vam pIHbe' Perl: %{arg2}
+1582	.	proposed	Qugh: role %{rolestash} — field lISmeH De' tu'lu'be'.
+1583	.	proposed	Qugh: role %{rolestash} — proto-role Hutlh.
+1604	.	proposed	Qugh: av_extend_guts() — Dop mI' (%{arg1}).
+1607	.	proposed	Qugh: tlhoy tIq gv pong (%{arg1}).
+1608	.	proposed	Qugh: refcounted_he_value — lughbe' joqwI'mey %{arg1}.
+1609	.	proposed	Qugh: refcounted_he_chain_2hv — lughbe' joqwI'mey %{arg1}.
+1610	.	proposed	Qugh: refcounted_he_fetch_pvn — lughbe' joqwI'mey %{arg1}.
+1611	.	proposed	Qugh: refcounted_he_fetch_sv — lughbe' joqwI'mey %{arg1}.
+1612	.	proposed	Qugh: refcounted_he_new_sv — lughbe' joqwI'mey %{arg1}.
+1613	.	proposed	Qugh: cop_store_label — joqwI' San'onmey 0x%{arg1} lo' net tuch.
+1616	.	proposed	Qugh: set_mro_private_data() — Qapbe' hv_store(): '%{arg1}' %{arg2}
+1617	.	proposed	Qugh: mro_register() — Qapbe' hv_store(): '%{arg1}' %{arg2}
+1619	.	proposed	Qugh: pad_add_name_pvn — joqwI' San'onmey 0x%{arg1} lo' net tuch.
+1620	.	proposed	Qugh: pad_findmy_pvn — joqwI' San'onmey 0x%{arg1} lo' net tuch.
+1621	.	proposed	Qugh: pad_findlex — joqwI' San'onmey 0x%{arg1} lo' net tuch.
+1622	.	proposed	Qugh: lughbe' pagesize %{arg1}.
