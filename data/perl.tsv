@@ -24,3 +24,10 @@ multi	keyword	nab Sar wIv	select among alternative implementations	pod/perlmulti
 :inherited	attribute	'at	take a field from an ancestor	class.c
 :private	attribute	pegh	keep a field private to its owner	class.c
 TEARDOWN	method	Dol lagh	dismantle an instance	class.c
+my	keyword	ngoq SepDaq De' polmeH Daq maq	declare a lexical variable	pod/perlfunc.pod
+defined()	call	undef 'oHbe' 'e' 'ol	test whether a value is defined	pod/perlfunc.pod
+substr	builtin	De' mIr 'ay' wIv	select a portion of a string	pod/perlfunc.pod
+splice()	call	vay'mey ghu'lISmey teq pagh tam	remove or replace array elements	pod/perlfunc.pod
+alarm()	call	ghummeH poH cher	schedule an alarm signal	pod/perlfunc.pod
+sleep()	call	loS	pause execution	pod/perlfunc.pod
+!~	operator	ghantoH meybe' 'e' waH	test for a failed match	pod/perlop.pod
